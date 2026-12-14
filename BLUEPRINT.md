@@ -81,19 +81,19 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Functions
   - [x] Special sequences
 - **7 Further algebraic expressions**
-  - [ ] Multiplying two binomials
-  - [ ] Factorising quadratic expressions
-  - [ ] Completing the square (H)
-  - [ ] Algebraic fractions (H)
-  - [ ] Apply your skills
+  - [x] Multiplying two binomials
+  - [x] Factorising quadratic expressions
+  - [x] Completing the square (H)
+  - [x] Algebraic fractions (H)
+  - [x] Apply your skills
 - **8 Equations**
-  - [ ] Linear equations
-  - [ ] Quadratic equations
-  - [ ] Simultaneous equations
-  - [ ] Using graphs to solve equations
-  - [ ] Using equations and their graphs (F)
-  - [ ] Finding approximate solutions by iteration (H)
-  - [ ] Using equations and graphs to solve problems (H)
+  - [x] Linear equations
+  - [x] Quadratic equations
+  - [x] Simultaneous equations
+  - [x] Using graphs to solve equations
+  - [x] Using equations and their graphs (F)
+  - [x] Finding approximate solutions by iteration (H)
+  - [x] Using equations and graphs to solve problems (H)
 - **14 Algebraic formulae**
   - [ ] Writing formulae
   - [ ] Substituting values into formulae

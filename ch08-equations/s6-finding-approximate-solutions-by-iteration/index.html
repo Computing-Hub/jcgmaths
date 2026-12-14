@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finding approximate solutions by iteration | GCSE Maths</title>
+<meta name="description" content="Iteration and trial and improvement, with a step diagram that shows the values closing in on the solution.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Finding approximate solutions by iteration</h1>
+  <p class="lead">Find approximate solutions of equations using a change of sign, trial and improvement, and iterative formulae.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>An equation that will not factorise</h2>
+      <p>Try to solve <span class="calcline"><i>x</i>³ + <i>x</i> = 20</span>.</p>
+      <p>Factorising does not help. Can you still find <i>x</i>, at least roughly?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Try numbers. <i>x</i> = 2 gives 10 (too small) and <i>x</i> = 3 gives 30 (too big), so the solution is between 2 and 3. Trying 2.5 gives 18.125, and 2.6 gives 20.176, so it is between 2.5 and 2.6. Each trial narrows the gap. This is the idea behind every method on this page.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Feed the answer back in</h3>
+      <p>Choose a starting value and take steps of the rule “next <i>x</i> = √(2<i>x</i> + 8)”.</p>
+      <div id="cobweb"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Change of sign</h4><p>Write the equation as “expression = 0”. If the expression is negative at one value and positive at another, a solution lies between them.</p></div>
+        <div class="rule"><h4>Trial and improvement</h4><p>Narrow the interval one decimal place at a time. To decide between 2.5 and 2.6, test the halfway value 2.55.</p></div>
+        <div class="rule"><h4>Iterative formula</h4><p>A rule such as <span class="calcline"><i>x</i><sub><i>n</i>+1</sub> = √(2<i>x</i><sub><i>n</i></sub> + 8)</span>. Put in a starting value, then keep feeding each answer back in.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> Do not round until the end. Use your calculator’s Ans key so that the full value is carried into the next step, and only round the final answer.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>iteration</strong>: repeating a process, using each answer as the next input</li>
+        <li><strong>converge</strong>: get closer and closer to one value</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a change of sign</h3>
+      <p class="q">Show that <span class="calcline"><i>x</i>³ + 2<i>x</i> − 20 = 0</span> has a solution between 2 and 3.</p>
+      <ol data-steps>
+        <li><i>x</i> = 2: <span class="calcline">8 + 4 − 20 = −8</span></li>
+        <li><i>x</i> = 3: <span class="calcline">27 + 6 − 20 = 13</span></li>
+        <li>The value changes from negative to positive, so the expression is zero somewhere between 2 and 3.<span class="why">The statement about the sign change is needed for the mark.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: using an iterative formula</h3>
+      <p class="q">Use <span class="calcline"><i>x</i><sub><i>n</i>+1</sub> = √(2<i>x</i><sub><i>n</i></sub> + 8)</span> with <i>x</i>₁ = 1 to find <i>x</i>₄ to 2 decimal places.</p>
+      <ol data-steps>
+        <li><i>x</i>₂ = <span class="calcline">√(2 × 1 + 8) = 3.1623</span></li>
+        <li><i>x</i>₃ = <span class="calcline">√(2 × 3.1623 + 8) = 3.7848</span></li>
+        <li><i>x</i>₄ = <span class="calcline">√(2 × 3.7848 + 8) = 3.9458</span>, which is <strong>3.95</strong> to 2 decimal places.<span class="why">The values are heading towards 4.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: trial and improvement</h3>
+      <p class="q">Solve <span class="calcline"><i>x</i>³ + <i>x</i> = 20</span> to 1 decimal place.</p>
+      <ol data-steps>
+        <li>2.5 gives 18.125 (too small). 2.6 gives 20.176 (too big).</li>
+        <li>Test halfway: 2.55 gives 19.131 (too small), so the solution is between 2.55 and 2.6.</li>
+        <li>Every number in that range rounds to <strong>2.6</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-yes">Calculator allowed</span>
+      <p style="margin-top:.8rem">The equation <span class="calcline"><i>x</i>³ + 3<i>x</i> − 10 = 0</span> has a solution between 1 and 2.</p>
+      <ol class="parts" type="a">
+        <li>Show that the equation can be rearranged to <span class="calcline"><i>x</i> = ∛(10 − 3<i>x</i>)</span>. <span class="marks">[1]</span></li>
+        <li>Use <span class="calcline"><i>x</i><sub><i>n</i>+1</sub> = ∛(10 − 3<i>x</i><sub><i>n</i></sub>)</span> with <i>x</i>₁ = 2 to find <i>x</i>₂ and <i>x</i>₃, to 3 decimal places. <span class="marks">[3]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline"><i>x</i>³ = 10 − 3<i>x</i></span>, then take the cube root of both sides.<span class="why">1 mark.</span></li>
+        <li>(b) <i>x</i>₂ = <span class="calcline">∛(10 − 6) = ∛4 = </span><strong>1.587</strong><span class="why">1 method mark for substituting, 1 accuracy mark.</span></li>
+        <li>(b) <i>x</i>₃ = <span class="calcline">∛(10 − 3 × 1.5874) = ∛5.2378 = </span><strong>1.737</strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can use a change of sign to show where a solution lies.</li>
+      <li>I can use trial and improvement to a given accuracy.</li>
+      <li>I can carry out an iteration with my calculator.</li>
+      <li>I can rearrange an equation into an iterative form.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 8, pos: 6, bands: window.SECTION_BANDS });</script>
+</body>
+</html>
