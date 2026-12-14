@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exact values of trigonometric ratios | GCSE Maths</title>
+<meta name="description" content="Exact trigonometric values for 0, 30, 45, 60 and 90 degrees from two special triangles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Exact values of trigonometric ratios</h1>
+  <p class="lead">Know the exact values of sin, cos and tan for 0°, 30°, 45°, 60° and 90°.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>No calculator needed</h2>
+      <p>A calculator gives sin 30° = 0.5 exactly, but sin 60° = 0.8660254…, a decimal that never ends.</p>
+      <p>Is there an exact way to write sin 60°?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Yes: <span class="calcline"><span class="frac"><span>√3</span><span>2</span></span></span>. Cut an equilateral triangle of side 2 in half. The half-triangle has sides 1, √3 and 2, and all the ratios for 30° and 60° can be read straight from it. A square cut along its diagonal does the same for 45°. These exact values are needed on the non-calculator paper.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>The two special triangles</h3>
+      <p>Choose an angle.</p>
+      <div id="exact"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div style="overflow-x:auto"><table style="border-collapse:collapse;margin:.4rem auto;font:500 .95rem ui-monospace,monospace;text-align:center"><tr><th style="border:1.5px solid #1d2733;padding:.3rem .55rem"></th><th style="border:1.5px solid #1d2733;padding:.3rem .55rem">0°</th><th style="border:1.5px solid #1d2733;padding:.3rem .55rem">30°</th><th style="border:1.5px solid #1d2733;padding:.3rem .55rem">45°</th><th style="border:1.5px solid #1d2733;padding:.3rem .55rem">60°</th><th style="border:1.5px solid #1d2733;padding:.3rem .55rem">90°</th></tr><tr><th style="border:1.5px solid #1d2733;padding:.3rem .55rem">sin</th><td style="border:1.5px solid #1d2733;padding:.3rem .55rem">0</td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem"><span class="frac"><span>1</span><span>2</span></span></td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem"><span class="frac"><span>√2</span><span>2</span></span></td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem"><span class="frac"><span>√3</span><span>2</span></span></td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem">1</td></tr><tr><th style="border:1.5px solid #1d2733;padding:.3rem .55rem">cos</th><td style="border:1.5px solid #1d2733;padding:.3rem .55rem">1</td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem"><span class="frac"><span>√3</span><span>2</span></span></td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem"><span class="frac"><span>√2</span><span>2</span></span></td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem"><span class="frac"><span>1</span><span>2</span></span></td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem">0</td></tr><tr><th style="border:1.5px solid #1d2733;padding:.3rem .55rem">tan</th><td style="border:1.5px solid #1d2733;padding:.3rem .55rem">0</td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem"><span class="frac"><span>√3</span><span>3</span></span></td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem">1</td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem">√3</td><td style="border:1.5px solid #1d2733;padding:.3rem .55rem">–</td></tr></table></div>
+      <div class="rules">
+        <div class="rule"><h4>A pattern</h4><p>Reading across, sin goes up from 0 to 1 and cos comes down from 1 to 0.</p></div>
+        <div class="rule"><h4>A link</h4><p><span class="calcline">sin θ = cos (90° − θ)</span>, so sin 30° = cos 60°.</p></div>
+        <div class="rule"><h4>tan 90°</h4><p>It has no value: the triangle would need two parallel sides.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> <span class="calcline"><span class="frac"><span>1</span><span>√3</span></span></span> and <span class="calcline"><span class="frac"><span>√3</span><span>3</span></span></span> are the same number. The second has a rationalised denominator.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>exact value</strong>: a value written without rounding, often using a surd</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: recalling</h3>
+      <p class="q">Write down the exact value of cos 60°.</p>
+      <ol data-steps>
+        <li>From the half-equilateral triangle: adjacent 1, hypotenuse 2.</li>
+        <li><strong><span class="calcline"><span class="frac"><span>1</span><span>2</span></span></span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: a side, no calculator</h3>
+      <p class="q">Hypotenuse 10 cm, angle 30°. Find the opposite side.</p>
+      <ol data-steps>
+        <li><span class="calcline">10 × sin 30° = 10 × <span class="frac"><span>1</span><span>2</span></span></span></li>
+        <li><strong>5 cm</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: an exact length</h3>
+      <p class="q">Hypotenuse 8 cm, angle 60°. Find the exact opposite side.</p>
+      <ol data-steps>
+        <li><span class="calcline">8 × sin 60° = 8 × <span class="frac"><span>√3</span><span>2</span></span></span></li>
+        <li><strong>4√3 cm</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: working backwards</h3>
+      <p class="q">tan θ = 1 and θ is acute. Find θ.</p>
+      <ol data-steps>
+        <li>Opposite and adjacent are equal.</li>
+        <li><strong>45°</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>Write down the exact value of sin 45°. <span class="marks">[1]</span></li>
+        <li>Without a calculator, work out <span class="calcline">6 × cos 60° + 4 × tan 45°</span>. <span class="marks">[2]</span></li>
+        <li>A right-angled triangle has hypotenuse 12 cm and an angle of 30°. Find the exact length of the side adjacent to that angle. <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <strong><span class="calcline"><span class="frac"><span>√2</span><span>2</span></span></span></strong> (or <span class="calcline"><span class="frac"><span>1</span><span>√2</span></span></span>)<span class="why">1 mark.</span></li>
+        <li>(b) <span class="calcline">6 × <span class="frac"><span>1</span><span>2</span></span> + 4 × 1</span><span class="why">1 method mark.</span></li>
+        <li>(b) <strong>7</strong><span class="why">1 accuracy mark.</span></li>
+        <li>(c) <span class="calcline">12 × cos 30° = 12 × <span class="frac"><span>√3</span><span>2</span></span></span><span class="why">1 method mark.</span></li>
+        <li>(c) <strong>6√3 cm</strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can recall the exact values for 0°, 30°, 45°, 60° and 90°.</li>
+      <li>I can work them out from the two special triangles.</li>
+      <li>I can use them to find exact lengths.</li>
+      <li>I can find an angle from an exact value.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 33, pos: 2, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

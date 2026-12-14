@@ -207,15 +207,15 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Pythagoras in three dimensions (H)
   - [x] Using Pythagoras’ theorem to solve problems
 - **33 (F32) Trigonometry**
-  - [ ] Trigonometry in right-angled triangles
-  - [ ] Exact values of trigonometric ratios
-  - [ ] The sine, cosine and area rules (H)
-  - [ ] Solving problems using trigonometry
-  - [ ] Graphs of trigonometric functions (H)
+  - [x] Trigonometry in right-angled triangles
+  - [x] Exact values of trigonometric ratios
+  - [x] The sine, cosine and area rules (H)
+  - [x] Solving problems using trigonometry
+  - [x] Graphs of trigonometric functions (H)
 - **34 (Higher only) Circle theorems**
-  - [ ] Review of parts of a circle
-  - [ ] Circle theorems and proofs
-  - [ ] Applications of circle theorems
+  - [x] Review of parts of a circle
+  - [x] Circle theorems and proofs
+  - [x] Applications of circle theorems
 
 ### Probability
 
