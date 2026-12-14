@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problems involving perimeter and circumference | GCSE Maths</title>
+<meta name="description" content="Problems with tracks, wheels and compound shapes that mix straight and curved edges.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Problems involving perimeter and circumference</h1>
+  <p class="lead">Solve problems that combine straight edges and curved edges.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>How far is a lap?</h2>
+      <p>A running track has two straight sides and two curved ends. The straights are 84.39 m and the curved ends are semicircles of diameter 73 m.</p>
+      <p>Without measuring it, how long is one lap?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>The two semicircles make one full circle of diameter 73 m, with circumference π × 73 ≈ 229.34 m. The straights add 2 × 84.39 = 168.78 m. The total is about 398.1 m. (A real 400 m track is measured 30 cm out from the inside edge, which accounts for the difference.)</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Build a track</h3>
+      <p>Change the straights and the ends.</p>
+      <div id="track"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <ol class="order">
+        <li><span>Sketch the shape and mark every part of the outside edge.</span></li>
+        <li><span>Deal with straight parts and curved parts separately.</span></li>
+        <li><span>A semicircle arc is half a circumference, a quarter-circle arc is a quarter.</span></li>
+        <li><span>Add the parts. Leave out any line that is inside the shape.</span></li>
+      </ol>
+      <div class="rules">
+        <div class="rule"><h4>Wheels</h4><p>One turn of a wheel moves it forward by one circumference. Distance = circumference × number of turns.</p></div>
+        <div class="rule"><h4>Rounding in context</h4><p>“How many complete turns?” rounds down. “How many laps to cover at least…?” rounds up.</p></div>
+      </div>
+      <p class="h-only" style="margin-top:1rem"><span class="tag-h" style="margin-left:0">H</span> An arc is a fraction of the circumference: arc length = <span class="frac"><span>angle</span><span>360</span></span> × 2π<i>r</i>. The perimeter of a sector is the arc plus two radii.</p>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>arc</strong>: part of the circumference of a circle</li>
+        <li><strong>sector</strong>: a “slice” of a circle, between two radii and an arc</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a track</h3>
+      <p class="q">A track has straights of 100 m and semicircular ends of diameter 60 m. Find the length of a lap, to 1 decimal place.</p>
+      <ol data-steps>
+        <li>Two semicircles make a circle: <span class="calcline">π × 60 = 188.495…</span></li>
+        <li>Straights: <span class="calcline">2 × 100 = 200</span></li>
+        <li><span class="calcline">188.495… + 200 = </span><strong>388.5 m</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: a wheel</h3>
+      <p class="q">A wheel of diameter 70 cm turns 500 times. How far does it travel, in metres?</p>
+      <ol data-steps>
+        <li>One turn: <span class="calcline">π × 70 = 219.91…</span> cm</li>
+        <li><span class="calcline">219.91… × 500 = 109 956</span> cm</li>
+        <li><strong>1100 m</strong> to the nearest metre</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: a window</h3>
+      <p class="q">A window is a 60 cm by 90 cm rectangle with a semicircle on the 60 cm top edge. Find its perimeter, to 1 decimal place.</p>
+      <ol data-steps>
+        <li>Straight edges on the outside: <span class="calcline">60 + 90 + 90 = 240</span><span class="why">The top edge of the rectangle is inside the shape.</span></li>
+        <li>Curve: <span class="calcline">π × 60 ÷ 2 = 94.247…</span></li>
+        <li><span class="calcline">240 + 94.247… = </span><strong>334.2 cm</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked h-only">
+      <h3>Example 4: a sector <span class="tag-h">H</span></h3>
+      <p class="q">A sector has radius 9 cm and angle 80°. Find its perimeter, to 1 decimal place.</p>
+      <ol data-steps>
+        <li>Arc: <span class="calcline"><span class="frac"><span>80</span><span>360</span></span> × 2 × π × 9 = 12.566…</span></li>
+        <li>Add two radii: <span class="calcline">12.566… + 18 = </span><strong>30.6 cm</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-yes">Calculator allowed</span>
+      <p style="margin-top:.8rem">A flower bed is a rectangle 5 m by 2 m with a semicircle on each of the 2 m ends.</p>
+      <ol class="parts" type="a">
+        <li>Work out the perimeter of the flower bed. Give your answer to 1 decimal place. <span class="marks">[3]</span></li>
+        <li>Edging is sold in 2 m strips. How many strips are needed? <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) Two semicircles of diameter 2 m make a circle: <span class="calcline">π × 2 = 6.283…</span><span class="why">1 method mark.</span></li>
+        <li>(a) Straight edges: <span class="calcline">2 × 5 = 10</span><span class="why">1 method mark.</span></li>
+        <li>(a) <strong>16.3 m</strong><span class="why">1 accuracy mark.</span></li>
+        <li>(b) <span class="calcline">16.3 ÷ 2 = 8.15</span><span class="why">1 method mark.</span></li>
+        <li>(b) <strong>9 strips</strong><span class="why">1 mark for rounding up.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can find the perimeter of a shape with straight and curved edges.</li>
+      <li>I can decide which lines are part of the perimeter.</li>
+      <li>I can solve problems about wheels and distance.</li>
+      <li>I can round up or down as the context requires.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 15, pos: 3, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

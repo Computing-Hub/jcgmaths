@@ -95,10 +95,10 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Finding approximate solutions by iteration (H)
   - [x] Using equations and graphs to solve problems (H)
 - **14 Algebraic formulae**
-  - [ ] Writing formulae
-  - [ ] Substituting values into formulae
-  - [ ] Changing the subject of a formula
-  - [ ] Working with formulae
+  - [x] Writing formulae
+  - [x] Substituting values into formulae
+  - [x] Changing the subject of a formula
+  - [x] Working with formulae
 - **18 Straight-line graphs**
   - [ ] Plotting graphs
   - [ ] Using the features of straight-line graphs
@@ -166,9 +166,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Angles in triangles
   - [x] Angles in polygons
 - **15 Perimeter**
-  - [ ] Perimeter of simple and composite shapes
-  - [ ] Circumference of a circle
-  - [ ] Problems involving perimeter and circumference
+  - [x] Perimeter of simple and composite shapes
+  - [x] Circumference of a circle
+  - [x] Problems involving perimeter and circumference
 - **16 Area**
   - [ ] Area of polygons
   - [ ] Area of circles and sectors
