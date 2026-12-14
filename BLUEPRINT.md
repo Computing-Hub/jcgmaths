@@ -18,6 +18,7 @@ Free, interactive OCR GCSE Mathematics (J560) site for both tiers. Chapter and s
 - Two to four worked examples reveal step by step
 - At least three generators per page, covering all three bands
 - `node test/check-questions.js <questions.js>` passes (2,000 seeds per generator per tier)
+- `node test/check-links.js` passes (folder names match the links)
 - Common misconceptions each have a targeted hint or question
 - Higher-only parts use the `h-only` class
 - Works on a phone (no sideways scroll) and with a keyboard
@@ -31,8 +32,8 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
 
 - **1 Basic calculation skills**
   - [x] Basic calculations
-  - [ ] Order of operations
-  - [ ] Inverse operations
+  - [x] Order of operations
+  - [x] Inverse operations
 - **2 Whole number theory**
   - [ ] Review of number properties
   - [ ] Prime numbers and prime factors
