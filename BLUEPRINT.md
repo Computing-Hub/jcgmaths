@@ -100,10 +100,10 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Changing the subject of a formula
   - [x] Working with formulae
 - **18 Straight-line graphs**
-  - [ ] Plotting graphs
-  - [ ] Using the features of straight-line graphs
-  - [ ] Parallel and perpendicular lines
-  - [ ] Working with straight-line graphs
+  - [x] Plotting graphs
+  - [x] Using the features of straight-line graphs
+  - [x] Parallel and perpendicular lines
+  - [x] Working with straight-line graphs
 - **19 Graphs of equations and functions**
   - [ ] Review of linear graphs
   - [ ] Graphs of quadratic functions

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working with straight-line graphs | GCSE Maths</title>
+<meta name="description" content="Equations from two points, midpoints, intersections and lengths, with two movable points.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Working with straight-line graphs</h1>
+  <p class="lead">Find equations, midpoints, crossing points and lengths, and use straight-line graphs in context.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Two points are enough</h2>
+      <p>A treasure map says the path runs in a straight line through the points (1, 3) and (5, 11).</p>
+      <p>Is (3, 7) on the path? Is (4, 8)?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>From (1, 3) to (5, 11) the path goes 4 across and 8 up: 2 up for each 1 across. From (1, 3), going 2 across gives (3, 7), which is on the path (it is in fact the midpoint). Going 3 across gives (4, 9), so (4, 8) is not. Two points fix everything about a line: its gradient, its equation and every other point on it.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Move the two points</h3>
+      <p>Everything about the line follows from A and B.</p>
+      <div id="twopoints"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Equation through two points</h4><p>Find the gradient, then substitute one point to find <i>c</i>.</p></div>
+        <div class="rule"><h4>Midpoint</h4><p>The mean of the <i>x</i>-coordinates and the mean of the <i>y</i>-coordinates.</p></div>
+        <div class="rule"><h4>Where a line crosses the axes</h4><p>Put <i>x</i> = 0 for the <i>y</i>-axis and <i>y</i> = 0 for the <i>x</i>-axis.</p></div>
+        <div class="rule"><h4>Where two lines cross</h4><p>Set the two expressions for <i>y</i> equal and solve.</p></div>
+      </div>
+      <p class="h-only" style="margin-top:1rem"><span class="tag-h" style="margin-left:0">H</span> The length of a line segment comes from Pythagoras: √((<i>x</i> difference)² + (<i>y</i> difference)²).</p>
+      <div class="watch"><strong>Watch out.</strong> In real graphs the gradient is a rate (cost per mile, metres per second) and the intercept is the starting value. Always read the axis labels.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>line segment</strong>: the part of a line between two points</li>
+        <li><strong>midpoint</strong>: the point exactly halfway along a line segment</li>
+        <li><strong>intersection</strong>: the point where two lines cross</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: equation through two points</h3>
+      <p class="q">Find the equation of the line through (1, 3) and (5, 11).</p>
+      <ol data-steps>
+        <li>Gradient: <span class="calcline">(11 − 3) ÷ (5 − 1) = 2</span></li>
+        <li><span class="calcline">3 = 2 × 1 + <i>c</i></span>, so <i>c</i> = 1</li>
+        <li><strong><span class="calcline"><i>y</i> = 2<i>x</i> + 1</span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: midpoint</h3>
+      <p class="q">Find the midpoint of (−2, 5) and (6, 1).</p>
+      <ol data-steps>
+        <li><i>x</i>: <span class="calcline">(−2 + 6) ÷ 2 = 2</span>. <i>y</i>: <span class="calcline">(5 + 1) ÷ 2 = 3</span></li>
+        <li><strong>(2, 3)</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: where two lines cross</h3>
+      <p class="q">Find where <span class="calcline"><i>y</i> = 2<i>x</i> + 1</span> meets <span class="calcline"><i>y</i> = 5 − 2<i>x</i></span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">2<i>x</i> + 1 = 5 − 2<i>x</i></span>, so <span class="calcline">4<i>x</i> = 4</span> and <i>x</i> = 1</li>
+        <li><i>y</i> = 3: the lines meet at <strong>(1, 3)</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked h-only">
+      <h3>Example 4: length <span class="tag-h">H</span></h3>
+      <p class="q">Find the length of the line from (1, 2) to (4, 6).</p>
+      <ol data-steps>
+        <li>Across 3, up 4.</li>
+        <li><span class="calcline">√(3² + 4²) = √25 = </span><strong>5</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">A is the point (2, 1) and B is the point (6, 9).</p>
+      <ol class="parts" type="a">
+        <li>Find the coordinates of the midpoint of AB. <span class="marks">[2]</span></li>
+        <li>Find the equation of the line through A and B. <span class="marks">[3]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline">(2 + 6) ÷ 2 = 4</span> and <span class="calcline">(1 + 9) ÷ 2 = 5</span><span class="why">1 method mark.</span></li>
+        <li>(a) <strong>(4, 5)</strong><span class="why">1 accuracy mark.</span></li>
+        <li>(b) Gradient: <span class="calcline">(9 − 1) ÷ (6 − 2) = 2</span><span class="why">1 mark.</span></li>
+        <li>(b) <span class="calcline">1 = 2 × 2 + <i>c</i></span>, so <i>c</i> = −3<span class="why">1 method mark.</span></li>
+        <li>(b) <strong><span class="calcline"><i>y</i> = 2<i>x</i> − 3</span></strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can find the equation of a line through two points.</li>
+      <li>I can find the midpoint of a line segment.</li>
+      <li>I can find where a line crosses the axes and where two lines cross.</li>
+      <li>I can interpret the gradient and intercept of a real-life graph.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 18, pos: 4, bands: window.SECTION_BANDS });</script>
+</body>
+</html>
