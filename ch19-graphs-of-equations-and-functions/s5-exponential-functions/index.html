@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exponential functions | GCSE Maths</title>
+<meta name="description" content="Exponential graphs: repeated multiplication, growth and decay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Exponential functions</h1>
+  <p class="lead">Recognise and use exponential growth and decay.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Rice on a chessboard</h2>
+      <p>One grain of rice is put on the first square of a chessboard, 2 on the second, 4 on the third, doubling each time.</p>
+      <p>Roughly how many grains are on the 64th square alone?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>About 9 million million million (2 to the power 63). Doubling looks slow at first and then explodes. Growth by repeated multiplication is called exponential, and its graph gets steeper and steeper.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Multiply each step</h3>
+      <p>Change the starting value and the multiplier.</p>
+      <div id="expo"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>The equation</h4><p><span class="calcline"><i>y</i> = <i>a</i> × <i>b</i><sup><i>x</i></sup></span>. <i>a</i> is the starting value and <i>b</i> is the multiplier.</p></div>
+        <div class="rule"><h4>Growth</h4><p><i>b</i> greater than 1: the curve rises faster and faster.</p></div>
+        <div class="rule"><h4>Decay</h4><p><i>b</i> between 0 and 1: the curve falls towards zero without reaching it.</p></div>
+        <div class="rule"><h4><i>y</i>-intercept</h4><p>Always <i>a</i>, because <span class="calcline"><i>b</i><sup>0</sup> = 1</span>.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> <span class="calcline">2<sup>5</sup></span> is not 2 × 5. It is 2 × 2 × 2 × 2 × 2 = 32.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>exponential</strong>: involving repeated multiplication, with the variable as a power</li>
+        <li><strong>growth factor</strong>: the number the quantity is multiplied by each step</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a value</h3>
+      <p class="q">Find <i>y</i> when <i>x</i> = 4 for <span class="calcline"><i>y</i> = 3 × 2<sup><i>x</i></sup></span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">2<sup>4</sup> = 16</span></li>
+        <li><span class="calcline">3 × 16</span> = <strong>48</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: growth or decay</h3>
+      <p class="q">Is <span class="calcline"><i>y</i> = 5 × 0.5<sup><i>x</i></sup></span> growth or decay?</p>
+      <ol data-steps>
+        <li>The multiplier 0.5 is less than 1.</li>
+        <li><strong>Decay</strong>, starting at 5.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: finding the multiplier</h3>
+      <p class="q"><span class="calcline"><i>y</i> = <i>a</i> × <i>b</i><sup><i>x</i></sup></span> passes through (0, 4) and (1, 12). Find <i>b</i>.</p>
+      <ol data-steps>
+        <li><i>a</i> = 4, so <span class="calcline">4<i>b</i> = 12</span></li>
+        <li><strong><i>b</i> = 3</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: doubling</h3>
+      <p class="q">200 bacteria double every hour. How many after 5 hours?</p>
+      <ol data-steps>
+        <li><span class="calcline">200 × 2<sup>5</sup> = 200 × 32</span></li>
+        <li><strong>6400</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">The value, £<i>V</i>, of a car after <i>t</i> years is modelled by <span class="calcline"><i>V</i> = 16 000 × 0.5<sup><i>t</i></sup></span>.</p>
+      <ol class="parts" type="a">
+        <li>Write down the value of the car when it was new. <span class="marks">[1]</span></li>
+        <li>Work out its value after 2 years. <span class="marks">[2]</span></li>
+        <li>Explain why the model says the car will never be worth nothing. <span class="marks">[1]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <strong>£16 000</strong><span class="why">1 mark.</span></li>
+        <li>(b) <span class="calcline">16 000 × 0.5² = 16 000 × 0.25</span><span class="why">1 method mark.</span></li>
+        <li>(b) <strong>£4000</strong><span class="why">1 accuracy mark.</span></li>
+        <li>(c) <strong>Halving a positive number never gives zero</strong><span class="why">1 mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can work out values of an exponential function.</li>
+      <li>I can tell growth from decay.</li>
+      <li>I can find the multiplier from two points.</li>
+      <li>I can use exponential models for doubling and halving.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 19, pos: 5, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

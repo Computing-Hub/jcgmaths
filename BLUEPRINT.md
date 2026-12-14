@@ -105,12 +105,12 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Parallel and perpendicular lines
   - [x] Working with straight-line graphs
 - **19 Graphs of equations and functions**
-  - [ ] Review of linear graphs
-  - [ ] Graphs of quadratic functions
-  - [ ] Graphs of other polynomials and reciprocals
-  - [ ] Plotting, sketching and recognising graphs (F)
-  - [ ] Exponential functions (H)
-  - [ ] Circles and their equations (H)
+  - [x] Review of linear graphs
+  - [x] Graphs of quadratic functions
+  - [x] Graphs of other polynomials and reciprocals
+  - [x] Plotting, sketching and recognising graphs (F)
+  - [x] Exponential functions (H)
+  - [x] Circles and their equations (H)
 - **39 (F37) Interpreting graphs**
   - [ ] Graphs of real-world contexts
   - [ ] Gradients
@@ -220,13 +220,13 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
 ### Probability
 
 - **23 Basic probability and experiments**
-  - [ ] The probability scale (F)
-  - [ ] Calculating probability (F)
-  - [ ] Experimental probability (F)
-  - [ ] Mixed probability questions (F)
-  - [ ] Review of probability concepts (H)
-  - [ ] Further probability (H)
-  - [ ] Working with probability (H)
+  - [x] The probability scale (F)
+  - [x] Calculating probability (F)
+  - [x] Experimental probability (F)
+  - [x] Mixed probability questions (F)
+  - [x] Review of probability concepts (H)
+  - [x] Further probability (H)
+  - [x] Working with probability (H)
 - **24 Combined events and probability diagrams**
   - [x] Representing combined events
   - [x] Theoretical probability of combined events
