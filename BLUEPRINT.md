@@ -174,13 +174,13 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Area of circles and sectors
   - [x] Area of composite shapes
 - **20 Three-dimensional shapes**
-  - [ ] Review of 3D solids
-  - [ ] Drawing 3D objects
-  - [ ] Plan and elevation views
+  - [x] Review of 3D solids
+  - [x] Drawing 3D objects
+  - [x] Plan and elevation views
 - **21 Volume and surface area**
-  - [ ] Prisms and cylinders
-  - [ ] Cones and spheres
-  - [ ] Pyramids
+  - [x] Prisms and cylinders
+  - [x] Cones and spheres
+  - [x] Pyramids
 - **28 (F27) Plane vector geometry**
   - [ ] Vector notation and representation
   - [ ] Vector arithmetic
