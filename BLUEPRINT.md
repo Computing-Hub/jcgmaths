@@ -70,16 +70,16 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
 ### Algebra
 
 - **3 Algebraic expressions**
-  - [ ] Algebraic notation
-  - [ ] Simplifying expressions
-  - [ ] Multiplying out brackets
-  - [ ] Factorising expressions
-  - [ ] Using algebra to solve problems
+  - [x] Algebraic notation
+  - [x] Simplifying expressions
+  - [x] Multiplying out brackets
+  - [x] Factorising expressions
+  - [x] Using algebra to solve problems
 - **4 Functions and sequences**
-  - [ ] Sequences and patterns
-  - [ ] Finding the nth term
-  - [ ] Functions
-  - [ ] Special sequences
+  - [x] Sequences and patterns
+  - [x] Finding the nth term
+  - [x] Functions
+  - [x] Special sequences
 - **7 Further algebraic expressions**
   - [ ] Multiplying two binomials
   - [ ] Factorising quadratic expressions

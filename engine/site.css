@@ -130,7 +130,7 @@ main { max-width: 60rem; margin: 0 auto; padding: clamp(1.2rem, 4vw, 2.5rem) cla
 .watch strong { color: var(--coral); }
 .vocab { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: .4rem 0 0; list-style: none; }
 .vocab li { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: .2rem .6rem; font-size: .9rem; }
-.calcline { font-family: var(--mono); font-size: 1.02em; white-space: nowrap; background: rgba(28, 36, 52, .06); border-radius: 5px; padding: .05em .35em; }
+.calcline { font-family: var(--mono); font-size: 1.02em; white-space: normal; box-decoration-break: clone; -webkit-box-decoration-break: clone; background: rgba(28, 36, 52, .06); border-radius: 5px; padding: .05em .35em; }
 .hook .calcline { background: rgba(255, 255, 255, .14); }
 
 /* visuals */
@@ -337,3 +337,21 @@ table.grid th { background: var(--teal-soft); }
 .bar-label { font: 700 1.25rem var(--mono); text-align: center; margin: .6rem 0 0; }
 .bar-label strong { color: var(--teal); }
 .bar-caption { font: 700 .8rem var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: .9rem 0 0; }
+
+/* chapter 3: expression rows and algebra tiles */
+.expr-rows { display: grid; gap: .45rem; margin-top: .8rem; }
+.expr-row { display: grid; grid-template-columns: 4.4rem 5.4rem 1fr 2.6rem; gap: .5rem; align-items: center; }
+.expr-name { font: 700 1.1rem var(--mono); white-space: nowrap; }
+.expr-means { font: 500 .8rem var(--mono); color: var(--muted); white-space: nowrap; }
+.expr-track { height: 1.1rem; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.expr-bar { display: block; height: 100%; background: var(--teal); transition: width .15s; }
+.expr-val { font: 800 1.05rem var(--mono); text-align: right; }
+.tile-group { margin-top: .2rem; }
+.tile-row { display: flex; flex-wrap: wrap; gap: .3rem; min-height: 2.4rem; align-items: center; }
+.tile-x { display: inline-grid; place-items: center; width: 4.2rem; height: 2.1rem; border-radius: 6px; background: var(--teal); color: #fff; font: 700 1rem var(--mono); }
+.tile-1 { display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 6px; background: var(--gold); border: 1.5px solid var(--ink); font: 700 .9rem var(--mono); }
+.ctl-cap i, .bar-label i, .calcline i, .choice i, .qtext i, .nl-say i { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+.calcline sup { font-size: .7em; }
+.stick { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+.stick-new { stroke: var(--coral); }
+.mult-head i { font-family: Georgia, serif; }

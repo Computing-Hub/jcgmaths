@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiplying out brackets | GCSE Maths</title>
+<meta name="description" content="Expanding brackets as the area of a rectangle, with worked examples and step-by-step practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Multiplying out brackets</h1>
+  <p class="lead">Expand a single bracket, and expand and simplify expressions with more than one bracket.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>A quick way to multiply</h2>
+      <p>To work out 7 × 104 in her head, Priya does 7 × 100 and 7 × 4 and adds them: 700 + 28 = 728.</p>
+      <p>Why is she allowed to split it like that? And what does it have to do with <span class="calcline">7(<i>x</i> + 4)</span>?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>104 is 100 + 4, so 7 × 104 is 7 × (100 + 4). Seven lots of “100 and 4” is seven 100s and seven 4s. In the same way <span class="calcline">7(<i>x</i> + 4)</span> is seven <i>x</i>s and seven 4s: <span class="calcline">7<i>x</i> + 28</span>. Expanding a bracket is the same idea with a letter in place of the 100.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>A bracket is a rectangle</h3>
+      <p>The number outside is the height. The bracket is the width. The area has two parts.</p>
+      <div id="area"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <p>To <strong>expand</strong> (multiply out) a bracket, multiply every term inside by the term outside.</p>
+      <p><span class="calcline">3(<i>x</i> + 4) = 3 × <i>x</i> + 3 × 4 = 3<i>x</i> + 12</span></p>
+      <div class="rules">
+        <div class="rule"><h4>Negative outside</h4><p>The signs inside change: <span class="calcline">−2(<i>x</i> − 5) = −2<i>x</i> + 10</span>, because −2 × −5 = +10.</p></div>
+        <div class="rule"><h4>More than one bracket</h4><p>Expand each bracket, then collect like terms: <span class="calcline">2(<i>x</i> + 3) + 4(<i>x</i> − 1) = 2<i>x</i> + 6 + 4<i>x</i> − 4 = 6<i>x</i> + 2</span>.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> The most common mistake is multiplying only the first term: <span class="calcline">3(<i>x</i> + 4)</span> is not <span class="calcline">3<i>x</i> + 4</span>. Both terms in the bracket are multiplied.</div>
+      <p class="h-only" style="margin-top:1rem"><span class="tag-h" style="margin-left:0">H</span> A letter outside works the same way: <span class="calcline"><i>x</i>(<i>x</i> + 3) = <i>x</i>² + 3<i>x</i></span> and <span class="calcline">2<i>x</i>(3<i>x</i> − 5) = 6<i>x</i>² − 10<i>x</i></span>.</p>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>expand</strong>: multiply out the brackets</li>
+        <li><strong>expand and simplify</strong>: multiply out, then collect like terms</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a single bracket</h3>
+      <p class="q">Expand <span class="calcline">5(<i>x</i> + 3)</span></p>
+      <ol data-steps>
+        <li><span class="calcline">5 × <i>x</i> = 5<i>x</i></span></li>
+        <li><span class="calcline">5 × 3 = 15</span></li>
+        <li><strong><span class="calcline">5<i>x</i> + 15</span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: a term with a coefficient and a minus</h3>
+      <p class="q">Expand <span class="calcline">4(2<i>x</i> − 3)</span></p>
+      <ol data-steps>
+        <li><span class="calcline">4 × 2<i>x</i> = 8<i>x</i></span></li>
+        <li><span class="calcline">4 × (−3) = −12</span></li>
+        <li><strong><span class="calcline">8<i>x</i> − 12</span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: expand and simplify</h3>
+      <p class="q">Expand and simplify <span class="calcline">3(<i>x</i> + 4) + 2(<i>x</i> − 1)</span></p>
+      <ol data-steps>
+        <li>First bracket: <span class="calcline">3<i>x</i> + 12</span></li>
+        <li>Second bracket: <span class="calcline">2<i>x</i> − 2</span></li>
+        <li>Collect like terms: <span class="calcline">3<i>x</i> + 2<i>x</i> = 5<i>x</i></span> and <span class="calcline">12 − 2 = 10</span></li>
+        <li><strong><span class="calcline">5<i>x</i> + 10</span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked h-only">
+      <h3>Example 4: subtracting a bracket <span class="tag-h">H</span></h3>
+      <p class="q">Expand and simplify <span class="calcline">5(<i>x</i> + 2) − 3(<i>x</i> − 4)</span></p>
+      <ol data-steps>
+        <li>First bracket: <span class="calcline">5<i>x</i> + 10</span></li>
+        <li>Second bracket, multiplying by −3: <span class="calcline">−3<i>x</i> + 12</span><span class="why">−3 × −4 = +12.</span></li>
+        <li>Collect: <span class="calcline">5<i>x</i> − 3<i>x</i> = 2<i>x</i></span> and <span class="calcline">10 + 12 = 22</span></li>
+        <li><strong><span class="calcline">2<i>x</i> + 22</span></strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>Expand <span class="calcline">6(<i>x</i> − 2)</span> <span class="marks">[1]</span></li>
+        <li>Expand and simplify <span class="calcline">4(<i>x</i> + 3) + 2(<i>x</i> + 5)</span> <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <strong><span class="calcline">6<i>x</i> − 12</span></strong><span class="why">1 mark.</span></li>
+        <li>(b) <span class="calcline">4<i>x</i> + 12 + 2<i>x</i> + 10</span><span class="why">1 method mark for both brackets expanded with at most one error.</span></li>
+        <li>(b) <strong><span class="calcline">6<i>x</i> + 22</span></strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can expand a single bracket.</li>
+      <li>I can expand brackets with a negative term.</li>
+      <li>I can expand two brackets and simplify.</li>
+      <li>I can check an expansion by substituting a number.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 3, pos: 3, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

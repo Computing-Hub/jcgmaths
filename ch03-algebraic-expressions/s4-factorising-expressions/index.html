@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factorising expressions | GCSE Maths</title>
+<meta name="description" content="Factorising as the reverse of expanding: choose the common factor and see the rectangle change. Worked examples and step-by-step practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Factorising expressions</h1>
+  <p class="lead">Factorise an expression by taking out the highest common factor.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Mental maths with a shortcut</h2>
+      <p>Work out 37 × 64 + 37 × 36 in your head.</p>
+      <p>It looks hard. Is there anything the two parts have in common?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Both parts are multiplied by 37, so take it outside a bracket: 37 × (64 + 36) = 37 × 100 = 3700. Taking out a common factor is called factorising. It is expanding in reverse.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Choose the common factor</h3>
+      <p>Set an expression, then choose which common factor to take outside the bracket. The rectangle keeps the same area.</p>
+      <div id="factor"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <p><strong>Factorising</strong> puts the brackets back. It is the reverse of expanding.</p>
+      <ol class="order">
+        <li><span>Find the highest common factor of all the terms.</span></li>
+        <li><span>Write it outside a bracket.</span></li>
+        <li><span>Divide each term by it to get the terms inside.</span></li>
+        <li><span>Check by expanding.</span></li>
+      </ol>
+      <p><span class="calcline">12<i>x</i> + 18</span>: the HCF of 12 and 18 is 6, so <span class="calcline">12<i>x</i> + 18 = 6(2<i>x</i> + 3)</span>.</p>
+      <div class="watch"><strong>Watch out.</strong> <span class="calcline">2(6<i>x</i> + 9)</span> and <span class="calcline">3(4<i>x</i> + 6)</span> both expand to <span class="calcline">12<i>x</i> + 18</span>, but they are not fully factorised: the terms inside still share a factor. “Factorise fully” needs the highest common factor outside.</div>
+      <p class="h-only" style="margin-top:1rem"><span class="tag-h" style="margin-left:0">H</span> Letters can be common factors too: <span class="calcline">6<i>x</i>² + 9<i>x</i> = 3<i>x</i>(2<i>x</i> + 3)</span>. Take out the highest common factor of the numbers and the lowest power of the letter.</p>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>factorise</strong>: write as a product using brackets</li>
+        <li><strong>common factor</strong>: a factor shared by every term</li>
+        <li><strong>fully factorised</strong>: nothing more can be taken out of the bracket</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a number factor</h3>
+      <p class="q">Factorise <span class="calcline">8<i>x</i> + 20</span></p>
+      <ol data-steps>
+        <li>The HCF of 8 and 20 is 4.</li>
+        <li>Divide each term by 4: <span class="calcline">8<i>x</i> ÷ 4 = 2<i>x</i></span> and <span class="calcline">20 ÷ 4 = 5</span></li>
+        <li><strong><span class="calcline">4(2<i>x</i> + 5)</span></strong><span class="why">Check: 4 × 2<i>x</i> = 8<i>x</i> and 4 × 5 = 20.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: with a subtraction</h3>
+      <p class="q">Factorise <span class="calcline">15<i>x</i> − 10</span></p>
+      <ol data-steps>
+        <li>The HCF of 15 and 10 is 5.</li>
+        <li><span class="calcline">15<i>x</i> ÷ 5 = 3<i>x</i></span> and <span class="calcline">−10 ÷ 5 = −2</span></li>
+        <li><strong><span class="calcline">5(3<i>x</i> − 2)</span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: fully or not?</h3>
+      <p class="q">Is <span class="calcline">2(6<i>x</i> + 9)</span> a full factorisation of <span class="calcline">12<i>x</i> + 18</span>?</p>
+      <ol data-steps>
+        <li>It expands correctly: <span class="calcline">12<i>x</i> + 18</span>.</li>
+        <li>But inside the bracket, 6 and 9 still share the factor 3.</li>
+        <li>Take out 3 as well: 2 × 3 = 6, giving <strong><span class="calcline">6(2<i>x</i> + 3)</span></strong>. So no, it was not fully factorised.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked h-only">
+      <h3>Example 4: a letter factor <span class="tag-h">H</span></h3>
+      <p class="q">Factorise fully <span class="calcline">6<i>x</i>² + 9<i>x</i></span></p>
+      <ol data-steps>
+        <li>Numbers: the HCF of 6 and 9 is 3. Letters: both terms contain <i>x</i>. The common factor is <span class="calcline">3<i>x</i></span>.</li>
+        <li><span class="calcline">6<i>x</i>² ÷ 3<i>x</i> = 2<i>x</i></span> and <span class="calcline">9<i>x</i> ÷ 3<i>x</i> = 3</span></li>
+        <li><strong><span class="calcline">3<i>x</i>(2<i>x</i> + 3)</span></strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>Factorise <span class="calcline">9<i>x</i> + 12</span> <span class="marks">[1]</span></li>
+        <li>Factorise fully <span class="calcline">20<i>x</i> − 30</span> <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <strong><span class="calcline">3(3<i>x</i> + 4)</span></strong><span class="why">1 mark.</span></li>
+        <li>(b) A correct partial factorisation such as <span class="calcline">2(10<i>x</i> − 15)</span> or <span class="calcline">5(4<i>x</i> − 6)</span><span class="why">1 mark for any correct partial factorisation.</span></li>
+        <li>(b) <strong><span class="calcline">10(2<i>x</i> − 3)</span></strong><span class="why">2 marks for the full factorisation.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can find the highest common factor of the terms in an expression.</li>
+      <li>I can factorise an expression into a single bracket.</li>
+      <li>I can tell whether an expression is fully factorised.</li>
+      <li>I can check a factorisation by expanding.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 3, pos: 4, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

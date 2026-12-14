@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequences and patterns | GCSE Maths</title>
+<meta name="description" content="Sequences and growing patterns made visual, with worked examples and step-by-step practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Sequences and patterns</h1>
+  <p class="lead">Continue a sequence, describe its term-to-term rule, and use patterns to predict later terms.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>How many matchsticks?</h2>
+      <p>One square takes 4 matchsticks. Two squares joined in a row take 7. Three take 10.</p>
+      <p>Without drawing them, how many matchsticks make a row of 20 squares?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>61. Each new square needs only 3 more matchsticks, because it shares a side with the square before. So a row of 20 squares needs 20 lots of 3, plus the 1 extra stick that closes the first square: 20 × 3 + 1 = 61.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>A growing pattern</h3>
+      <p>Slide to make the row longer. Watch how many sticks are added each time.</p>
+      <div id="pattern"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <p>A <strong>sequence</strong> is a list of numbers in a set order. Each number is a <strong>term</strong>.</p>
+      <div class="rules">
+        <div class="rule"><h4>Term-to-term rule</h4><p>How to get from one term to the next. For 4, 7, 10, 13 ... the rule is “add 3”.</p></div>
+        <div class="rule"><h4>Arithmetic sequences</h4><p>Go up or down by the same amount each time. That amount is the common difference. It can be negative: 20, 16, 12 ... has difference −4.</p></div>
+        <div class="rule"><h4>Other rules</h4><p>Some sequences multiply each time (3, 6, 12, 24 ...) or use two steps (“double, then subtract 1”).</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> To describe a sequence fully you need a starting term as well as a rule. “Add 3” describes 4, 7, 10 ... and also 1, 4, 7 ...</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>term</strong>: one number in a sequence</li>
+        <li><strong>term-to-term rule</strong>: how to get from each term to the next</li>
+        <li><strong>common difference</strong>: the constant amount added in an arithmetic sequence</li>
+        <li><strong>arithmetic (linear) sequence</strong>: one with a common difference</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: continuing a sequence</h3>
+      <p class="q">Find the next two terms of 5, 9, 13, 17, ...</p>
+      <ol data-steps>
+        <li>Differences: 9 − 5 = 4, 13 − 9 = 4, 17 − 13 = 4. The rule is “add 4”.</li>
+        <li><span class="calcline">17 + 4 = 21</span> and <span class="calcline">21 + 4 = 25</span></li>
+        <li>The next two terms are <strong>21 and 25</strong>.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: a decreasing sequence</h3>
+      <p class="q">Find the next term of 11, 7, 3, −1, ...</p>
+      <ol data-steps>
+        <li>Each term is 4 less than the one before. The rule is “subtract 4”.</li>
+        <li><span class="calcline">−1 − 4 = −5</span><span class="why">Carry on past zero in the same way.</span></li>
+        <li>The next term is <strong>−5</strong>.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: a pattern</h3>
+      <p class="q">A pattern of tiles uses 5, 8, 11 tiles for patterns 1, 2 and 3. How many tiles in pattern 10?</p>
+      <ol data-steps>
+        <li>Each pattern uses 3 more tiles than the one before.</li>
+        <li>Pattern 1 is 1 × 3 + 2. Pattern 2 is 2 × 3 + 2. So: pattern number × 3, plus 2.</li>
+        <li>Pattern 10: <span class="calcline">10 × 3 + 2 = <strong>32</strong></span><span class="why">Much quicker than adding 3 nine times.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">Here are the first four terms of a sequence. &nbsp; <span class="calcline">3, 10, 17, 24, ...</span></p>
+      <ol class="parts" type="a">
+        <li>Write down the next two terms of the sequence. <span class="marks">[2]</span></li>
+        <li>Explain why 100 cannot be a term of this sequence. <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) The rule is “add 7”. <span class="calcline">24 + 7 = 31</span> and <span class="calcline">31 + 7 = 38</span><span class="why">1 mark for each term: <strong>31 and 38</strong>.</span></li>
+        <li>(b) Every term is 3 more than a multiple of 7.<span class="why">1 mark for describing the structure.</span></li>
+        <li>(b) <span class="calcline">100 − 3 = 97</span>, and 97 is not a multiple of 7 (7 × 13 = 91, 7 × 14 = 98). So <strong>100 is not in the sequence</strong>.<span class="why">1 mark for the conclusion. Listing terms up to 94 and 101 also earns the marks.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can continue a sequence that goes up or down in equal steps.</li>
+      <li>I can describe a sequence with a term-to-term rule.</li>
+      <li>I can find a missing term.</li>
+      <li>I can use the structure of a pattern to find a later term without listing them all.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 4, pos: 1, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

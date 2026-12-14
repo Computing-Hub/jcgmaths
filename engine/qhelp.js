@@ -29,6 +29,26 @@
       while (i < list.length) { var j = i; while (list[j] === list[i]) j++; parts.push(list[i] + (j - i > 1 ? sup[j - i] : '')); i = j; }
       return parts.join(' \u00d7 ');
     },
+    // algebra: italic letters in a maths string, e.g. it('3(x + 4)')
+    it: function (str) { return String(str).replace(/[a-z]/g, function (m) { return '<i>' + m + '</i>'; }); },
+    // a sum of terms from [coefficient, letters] pairs: expr([[3,'x'],[-2,'y'],[5,'']]) -> 3x − 2y + 5
+    expr: function (terms) {
+      var out = '';
+      terms.forEach(function (t) {
+        var c = t[0], v = t[1] || '';
+        if (c === 0) return;
+        var size = Math.abs(c), body = (size === 1 && v ? '' : size) + v;
+        out += out ? (c < 0 ? ' − ' : ' + ') + body : (c < 0 ? '−' : '') + body;
+      });
+      return Q.it(out || '0');
+    },
+    // multiple choice from one right answer and several wrong ones (duplicates removed)
+    mc: function (r, right, wrongs) {
+      var seen = [right], keep = [];
+      wrongs.forEach(function (w) { if (seen.indexOf(w) === -1 && keep.length < 3) { seen.push(w); keep.push(w); } });
+      var opts = r.shuffle([right].concat(keep));
+      return { choices: opts, answer: opts.indexOf(right) };
+    },
     list: function (arr) { return arr.length < 2 ? arr.join('') : arr.slice(0, -1).join(', ') + ' and ' + arr[arr.length - 1]; },
     NAMES: ['Amira', 'Beth', 'Chloe', 'Dara', 'Esme', 'Farah', 'Grace', 'Hana', 'Isla', 'Jaya', 'Kira', 'Lena', 'Maya', 'Nia']
   };

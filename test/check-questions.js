@@ -31,6 +31,7 @@ for (const file of files) {
         } else if (q.kind === 'choice') {
           if (!(q.answer >= 0 && q.answer < q.choices.length)) problem = 'answer index out of range';
           else if (new Set(q.choices).size !== q.choices.length) problem = 'duplicate choices';
+          else if (q.choices.length < 3) problem = 'fewer than 3 choices';
         } else problem = 'unknown kind';
       }
       if (problem) { fails++; if (fails <= 15) console.log(`FAIL ${band.id}/${gen.name} tier ${tier} seed ${seed}: ${problem}`); }
