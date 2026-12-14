@@ -19,6 +19,7 @@ for (const file of files) {
         const last = strip(q.steps[q.steps.length - 1]);
         if (!q.text || !q.steps || q.steps.length < 2) problem = 'missing text or steps';
         else if (/NaN|undefined|Infinity/.test(strip(q.text) + q.steps.map(strip).join(' '))) problem = 'bad value in text';
+        else if (/<<i>|<i>i<\/i>>/.test([q.text].concat(q.steps, q.choices || []).join(' '))) problem = 'broken markup';
         else if (q.kind === 'number') {
           if (!Number.isFinite(q.answer)) problem = 'answer not finite';
           else if (!last.includes(fmt(q.answer)) && !last.includes(String(Math.abs(q.answer)))) problem = 'last step lacks answer ' + q.answer + ': ' + last;

@@ -30,7 +30,12 @@
       return parts.join(' \u00d7 ');
     },
     // algebra: italic letters in a maths string, e.g. it('3(x + 4)')
-    it: function (str) { return String(str).replace(/[a-z]/g, function (m) { return '<i>' + m + '</i>'; }); },
+    // italicise single letters for algebra; HTML tags, entities and letters that are already italic are left alone
+    it: function (str) {
+      return String(str).split(/(<i>[^<]*<\/i>|<[^>]+>|&[a-z]+;)/).map(function (part, i) {
+        return i % 2 ? part : part.replace(/[a-z]/g, function (m) { return '<i>' + m + '</i>'; });
+      }).join('');
+    },
     // a sum of terms from [coefficient, letters] pairs: expr([[3,'x'],[-2,'y'],[5,'']]) -> 3x − 2y + 5
     expr: function (terms) {
       var out = '';

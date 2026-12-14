@@ -395,7 +395,7 @@
             feedback.textContent = 'Type a number, for example −7 or 3/4.';
             return;
           }
-          mark(sameNumber(v, q.answer), v);
+          mark(q.tol ? Math.abs(v - q.answer) <= q.tol : sameNumber(v, q.answer), v);
         });
         card.appendChild(form);
         card.appendChild(keypad(input, form, q.kind === 'fraction'));
@@ -518,7 +518,7 @@
   // A small graph plotter for section visuals.
   // plot({ xmin, xmax, ymin, ymax, width, height }) returns { svg, curve, line, hline, vline, point, label, sx, sy }.
   function plot(o) {
-    var W = o.width || 320, H = o.height || 260, pad = 26;
+    var W = o.width || 320, H = o.height || 260, pad = 30;
     function sx(x) { return pad + (x - o.xmin) / (o.xmax - o.xmin) * (W - 2 * pad); }
     function sy(y) { return H - pad - (y - o.ymin) / (o.ymax - o.ymin) * (H - 2 * pad); }
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'bar-svg plot-svg', role: 'img', 'aria-label': o.label || 'Graph' });
@@ -531,7 +531,7 @@
     }
     for (v = Math.ceil(o.ymin / ys) * ys; v <= o.ymax + 1e-9; v += ys) {
       svg.appendChild(svgEl('line', { x1: sx(o.xmin), y1: sy(v), x2: sx(o.xmax), y2: sy(v), class: Math.abs(v) < 1e-9 ? 'plot-axis' : 'plot-grid' }));
-      if (Math.abs(v) > 1e-9 && Math.round(v / ys) % (o.ylabel || 1) === 0) { t = svgEl('text', { x: Math.max(12, Math.min(W - 12, sx(0) - 9)), y: sy(v) + 4, class: 'plot-num' }); t.textContent = String(Math.round(v * 100) / 100).replace('-', '−'); svg.appendChild(t); }
+      if (Math.abs(v) > 1e-9 && Math.round(v / ys) % (o.ylabel || 1) === 0) { t = svgEl('text', { x: Math.max(pad - 4, Math.min(W - 12, sx(0) - 5)), y: sy(v) + 4, class: 'plot-num', style: 'text-anchor:end' }); t.textContent = String(Math.round(v * 100) / 100).replace('-', '−'); svg.appendChild(t); }
     }
     var api = {
       svg: svg, sx: sx, sy: sy,
