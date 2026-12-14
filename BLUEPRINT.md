@@ -150,16 +150,16 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
 ### Geometry and measures
 
 - **5 Properties of shapes and solids**
-  - [ ] Types of shapes
-  - [ ] Symmetry
-  - [ ] Triangles
-  - [ ] Quadrilaterals
-  - [ ] Properties of 3D objects
+  - [x] Types of shapes
+  - [x] Symmetry
+  - [x] Triangles
+  - [x] Quadrilaterals
+  - [x] Properties of 3D objects
 - **6 Construction and loci**
-  - [ ] Geometrical instruments
-  - [ ] Bisectors and perpendiculars
-  - [ ] Loci
-  - [ ] More complex problems
+  - [x] Geometrical instruments
+  - [x] Bisectors and perpendiculars
+  - [x] Loci
+  - [x] More complex problems
 - **9 Angles**
   - [ ] Angle facts
   - [ ] Parallel lines and angles

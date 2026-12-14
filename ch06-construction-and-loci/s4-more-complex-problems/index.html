@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>More complex problems | GCSE Maths</title>
+<meta name="description" content="Combining two loci on a scale drawing, with worked examples and step-by-step practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>More complex problems</h1>
+  <p class="lead">Combine loci and scale drawings to solve problems.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Where should the mast go?</h2>
+      <p>A phone company wants a new mast. It must be within 7 km of town A, but nearer to town B than to town A. The towns are 10 km apart.</p>
+      <p>Is there anywhere the mast can go?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Yes. “Within 7 km of A” is the inside of a circle of radius 7 km round A. “Nearer to B than A” is B’s side of the perpendicular bisector of AB, which is 5 km from A. The circle reaches 2 km past the bisector, so there is a small region that satisfies both rules. If the limit were 5 km or less, there would be nowhere.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Two conditions at once</h3>
+      <p>Change the distance from A and choose which town the point must be nearer to.</p>
+      <div id="combine"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <p>Harder problems put two or more conditions together, usually on a scale drawing.</p>
+      <ol class="order">
+        <li><span>Convert every real distance to a length on the drawing, using the scale.</span></li>
+        <li><span>Draw the boundary for the first condition and decide which side satisfies it.</span></li>
+        <li><span>Do the same for the second condition.</span></li>
+        <li><span>Shade the region where both are satisfied. Leave all construction lines in.</span></li>
+      </ol>
+      <div class="watch"><strong>Watch out.</strong> Shade only the part that satisfies <strong>every</strong> condition. A common slip is to shade the whole circle and forget that part of it is on the wrong side of the bisector.</div>
+      <p class="h-only" style="margin-top:1rem"><span class="tag-h" style="margin-left:0">H</span> A line that passes a circle’s centre at distance <i>h</i> cuts off a chord. Half the chord, <i>h</i> and the radius form a right-angled triangle, so Pythagoras gives the length of line inside the circle.</p>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>boundary</strong>: the edge of a region</li>
+        <li><strong>satisfy</strong>: obey a condition</li>
+        <li><strong>chord</strong>: a line joining two points on a circle</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: using the scale</h3>
+      <p class="q">A map has a scale of 1 cm to 2 km. A helicopter can fly up to 9 km from its base. What radius circle shows this on the map?</p>
+      <ol data-steps>
+        <li>The region is a circle centred on the base.</li>
+        <li><span class="calcline">9 ÷ 2 = 4.5</span></li>
+        <li>Draw a circle of radius <strong>4.5 cm</strong>.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: two conditions</h3>
+      <p class="q">A tree must be planted more than 3 m from a wall and nearer to gatepost A than to gatepost B. Describe the region.</p>
+      <ol data-steps>
+        <li>“More than 3 m from the wall”: draw a line parallel to the wall, 3 m from it. The tree goes on the far side.</li>
+        <li>“Nearer to A than B”: draw the perpendicular bisector of AB. The tree goes on A’s side.</li>
+        <li>The region is <strong>beyond the parallel line and on A’s side of the bisector</strong>.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: how many points?</h3>
+      <p class="q">X is 5 cm from a point P on a line, and 3 cm from the line. How many positions can X have?</p>
+      <ol data-steps>
+        <li>5 cm from P is a circle round P. 3 cm from the line is two parallel lines, one each side.</li>
+        <li>The parallel lines are 3 cm from the centre, less than the radius 5 cm, so each cuts the circle twice.</li>
+        <li>There are <strong>4</strong> positions.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked h-only">
+      <h3>Example 4: a road and a mast <span class="tag-h">H</span></h3>
+      <p class="q">A mast has a range of 13 km. A straight road passes 5 km from it. What length of road is in range?</p>
+      <ol data-steps>
+        <li>Half the chord, the 5 km perpendicular and the 13 km radius make a right-angled triangle.</li>
+        <li><span class="calcline">√(13² − 5²) = √144 = 12</span></li>
+        <li>The length in range is <span class="calcline">2 × 12</span> = <strong>24 km</strong>.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">Two towns, A and B, are 12 km apart. A map of the area uses a scale of 1 cm to 4 km.</p>
+      <ol class="parts" type="a">
+        <li>Work out the radius, in centimetres, of the circle that shows the region within 8 km of A. <span class="marks">[1]</span></li>
+        <li>Describe the boundary that separates the points nearer to A from the points nearer to B. <span class="marks">[1]</span></li>
+        <li>A new school must be within 8 km of A and nearer to B than to A. Explain whether this is possible. <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline">8 ÷ 4</span> = <strong>2 cm</strong><span class="why">1 mark.</span></li>
+        <li>(b) The <strong>perpendicular bisector of AB</strong><span class="why">1 mark.</span></li>
+        <li>(c) The bisector is 6 km from A, and the circle reaches 8 km from A.<span class="why">1 mark for comparing 6 km with 8 km.</span></li>
+        <li>(c) The circle extends 2 km beyond the bisector, so <strong>yes, it is possible</strong>.<span class="why">1 mark for the conclusion.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can convert distances with a scale before drawing a locus.</li>
+      <li>I can find the region that satisfies two conditions at once.</li>
+      <li>I can work out how many points satisfy two exact conditions.</li>
+      <li>I can explain whether a set of conditions can all be met.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 6, pos: 4, bands: window.SECTION_BANDS });</script>
+</body>
+</html>
