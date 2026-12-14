@@ -192,12 +192,12 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [ ] Rotations
   - [ ] Combined transformations (H)
 - **30 (F29) Congruent triangles**
-  - [ ] Congruent triangles
-  - [ ] Applying congruency
+  - [x] Congruent triangles
+  - [x] Applying congruency
 - **31 (F30) Similarity**
-  - [ ] Similar triangles
-  - [ ] Enlargements
-  - [ ] Similar shapes and objects
+  - [x] Similar triangles
+  - [x] Enlargements
+  - [x] Similar shapes and objects
 - **32 (F31) Pythagoras’ theorem**
   - [ ] Finding the length of the hypotenuse (F)
   - [ ] Finding the length of any side (F)
