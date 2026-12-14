@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Index notation | GCSE Maths</title>
+<meta name="description" content="Powers, roots, and zero and negative indices, with a table that shows the pattern.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Index notation</h1>
+  <p class="lead">Use index notation for powers, and find square roots and cube roots.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Folding paper</h2>
+      <p>Fold a sheet of paper in half, then in half again, and again. Each fold doubles the number of layers.</p>
+      <p>How many layers are there after 10 folds?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>1024. The layers go 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024. Writing 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 is slow and easy to miscount, so it is written <span class="calcline">2<sup>10</sup></span>: the small raised number, the index, counts the 2s.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Up and down the powers</h3>
+      <p>Change the base and the index.</p>
+      <div id="powers"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Index notation</h4><p><span class="calcline">5<sup>3</sup> = 5 × 5 × 5 = 125</span>. 5 is the base, 3 is the index (or power).</p></div>
+        <div class="rule"><h4>Square roots</h4><p><span class="calcline">√49 = 7</span> because 7 × 7 = 49.</p></div>
+        <div class="rule"><h4>Cube roots</h4><p><span class="calcline">∛64 = 4</span> because 4 × 4 × 4 = 64.</p></div>
+        <div class="rule"><h4>Index 1 and index 0</h4><p><span class="calcline">7<sup>1</sup> = 7</span> and <span class="calcline">7<sup>0</sup> = 1</span>. Any non-zero number to the power 0 is 1.</p></div>
+        <div class="rule"><h4>Negative indices</h4><p><span class="calcline">2<sup>−3</sup> = <span class="frac"><span>1</span><span>2<sup>3</sup></span></span> = <span class="frac"><span>1</span><span>8</span></span></span>. A negative index means “one over”.</p></div>
+      </div>
+      <p class="h-only" style="margin-top:1rem"><span class="tag-h" style="margin-left:0">H</span> Fractional indices are roots: <span class="calcline">9<sup><span class="frac"><span>1</span><span>2</span></span></sup> = √9 = 3</span> and <span class="calcline">8<sup><span class="frac"><span>1</span><span>3</span></span></sup> = ∛8 = 2</span>. For <span class="calcline">8<sup><span class="frac"><span>2</span><span>3</span></span></sup></span>, take the cube root and then square: 2² = 4.</p>
+      <div class="watch"><strong>Watch out.</strong> <span class="calcline">2<sup>5</sup></span> is not 2 × 5. It is five 2s multiplied together, 32.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>index (power)</strong>: the raised number that says how many times the base is multiplied by itself</li>
+        <li><strong>base</strong>: the number being multiplied</li>
+        <li><strong>reciprocal</strong>: 1 divided by the number</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: evaluating a power</h3>
+      <p class="q">Work out <span class="calcline">3<sup>4</sup></span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">3 × 3 × 3 × 3</span></li>
+        <li>9, 27, <strong>81</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: roots</h3>
+      <p class="q">Work out <span class="calcline">√144</span> and <span class="calcline">∛27</span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">12 × 12 = 144</span>, so √144 = <strong>12</strong></li>
+        <li><span class="calcline">3 × 3 × 3 = 27</span>, so ∛27 = <strong>3</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: a negative index</h3>
+      <p class="q">Write <span class="calcline">5<sup>−2</sup></span> as a fraction.</p>
+      <ol data-steps>
+        <li><span class="frac"><span>1</span><span>5<sup>2</sup></span></span></li>
+        <li><strong><span class="frac"><span>1</span><span>25</span></span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked h-only">
+      <h3>Example 4: a fractional index <span class="tag-h">H</span></h3>
+      <p class="q">Work out <span class="calcline">27<sup><span class="frac"><span>2</span><span>3</span></span></sup></span>.</p>
+      <ol data-steps>
+        <li>Cube root: ∛27 = 3</li>
+        <li>Then square: <strong>9</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>Work out <span class="calcline">2<sup>6</sup></span>. <span class="marks">[1]</span></li>
+        <li>Work out <span class="calcline">∛125</span>. <span class="marks">[1]</span></li>
+        <li>Write <span class="calcline">7 × 7 × 7 × 7 × 7</span> in index form. <span class="marks">[1]</span></li>
+        <li>Find <i>n</i> when <span class="calcline">3<sup><i>n</i></sup> = 81</span>. <span class="marks">[1]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <strong>64</strong><span class="why">1 mark.</span></li>
+        <li>(b) <strong>5</strong><span class="why">1 mark.</span></li>
+        <li>(c) <strong><span class="calcline">7<sup>5</sup></span></strong><span class="why">1 mark.</span></li>
+        <li>(d) <strong>4</strong><span class="why">1 mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can evaluate powers.</li>
+      <li>I can find square roots and cube roots.</li>
+      <li>I can explain why a power of 0 gives 1.</li>
+      <li>I can evaluate negative indices (and fractional indices on Higher).</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 25, pos: 1, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

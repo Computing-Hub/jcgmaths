@@ -55,13 +55,13 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Approximation and estimation
   - [x] Limits of accuracy
 - **25 Powers and roots**
-  - [ ] Index notation
-  - [ ] The laws of indices
-  - [ ] Working with powers and roots
+  - [x] Index notation
+  - [x] The laws of indices
+  - [x] Working with powers and roots
 - **26 Standard form**
-  - [ ] Expressing numbers in standard form
-  - [ ] Calculators and standard form
-  - [ ] Working in standard form
+  - [x] Expressing numbers in standard form
+  - [x] Calculators and standard form
+  - [x] Working in standard form
 - **27 (Higher only) Surds**
   - [ ] Approximate and exact values
   - [ ] Manipulating surds
