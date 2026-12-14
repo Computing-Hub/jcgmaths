@@ -380,3 +380,30 @@ circle.geo-hi-stroke { fill: #fff; }
 .geo-right { fill: none; stroke: var(--ink); stroke-width: 1.5; }
 .geo-locus { fill: rgba(210, 71, 42, .08); stroke: var(--coral); stroke-width: 3; }
 .geo-locus-line { stroke: var(--coral); stroke-width: 3; }
+
+/* chapter 7 */
+.corner-missing { fill: none; stroke: var(--coral); stroke-width: 2; stroke-dasharray: 6 4; }
+.pair-list { display: grid; gap: .3rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); margin-top: .6rem; }
+.pair-row { font: 600 .95rem var(--mono); padding: .35rem .6rem; border-radius: 8px; background: var(--paper); border: 1.5px solid var(--line); }
+.pair-row.hit { background: var(--gold); border-color: var(--ink); }
+.check-table { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); margin-top: .8rem; }
+.check-row { border-radius: 12px; padding: .7rem .9rem; border: 2px solid var(--line); background: var(--paper); }
+.check-row.same { border-color: var(--teal); background: var(--teal-soft); }
+.check-row.diff { border-color: var(--coral); background: var(--coral-soft); }
+.check-row .bar-caption { margin-top: 0; }
+.check-line { font: 600 1.05rem var(--mono); margin: .35rem 0; }
+.check-verdict { font-weight: 800; margin: .2rem 0 0; }
+.same .check-verdict { color: var(--teal); }
+.diff .check-verdict { color: var(--coral); }
+
+/* graphs */
+.plot-svg { max-width: 24rem; margin: .6rem auto; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.plot-grid { stroke: #e9e3d5; stroke-width: 1; }
+.plot-axis { stroke: var(--ink); stroke-width: 1.8; }
+.plot-num { font: 500 10px var(--mono); text-anchor: middle; fill: var(--muted); }
+.plot-curve { fill: none; stroke: var(--teal); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.plot-curve.second { stroke: var(--coral); }
+.plot-curve.third { stroke: var(--plum); }
+.plot-dash { stroke: var(--plum); stroke-width: 1.8; stroke-dasharray: 5 4; }
+.plot-point { fill: var(--gold); stroke: var(--ink); stroke-width: 2; }
+.plot-label { font: 700 12px var(--mono); fill: var(--ink); text-anchor: middle; }

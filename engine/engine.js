@@ -510,8 +510,40 @@
     return n;
   }
 
+  // A small graph plotter for section visuals.
+  // plot({ xmin, xmax, ymin, ymax, width, height }) returns { svg, curve, line, hline, vline, point, label, sx, sy }.
+  function plot(o) {
+    var W = o.width || 320, H = o.height || 260, pad = 26;
+    function sx(x) { return pad + (x - o.xmin) / (o.xmax - o.xmin) * (W - 2 * pad); }
+    function sy(y) { return H - pad - (y - o.ymin) / (o.ymax - o.ymin) * (H - 2 * pad); }
+    var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'bar-svg plot-svg', role: 'img', 'aria-label': o.label || 'Graph' });
+    var clip = 'clip' + Math.floor(Math.random() * 1e9), defs = svgEl('defs'), cp = svgEl('clipPath', { id: clip });
+    cp.appendChild(svgEl('rect', { x: pad, y: pad, width: W - 2 * pad, height: H - 2 * pad })); defs.appendChild(cp); svg.appendChild(defs);
+    var xs = o.xstep || 1, ys = o.ystep || 1, v, t;
+    for (v = Math.ceil(o.xmin / xs) * xs; v <= o.xmax + 1e-9; v += xs) {
+      svg.appendChild(svgEl('line', { x1: sx(v), y1: sy(o.ymin), x2: sx(v), y2: sy(o.ymax), class: Math.abs(v) < 1e-9 ? 'plot-axis' : 'plot-grid' }));
+      if (Math.abs(v) > 1e-9 && Math.round(v / xs) % (o.xlabel || 1) === 0) { t = svgEl('text', { x: sx(v), y: Math.min(H - 6, Math.max(pad + 10, sy(0) + 13)), class: 'plot-num' }); t.textContent = String(Math.round(v * 100) / 100).replace('-', '−'); svg.appendChild(t); }
+    }
+    for (v = Math.ceil(o.ymin / ys) * ys; v <= o.ymax + 1e-9; v += ys) {
+      svg.appendChild(svgEl('line', { x1: sx(o.xmin), y1: sy(v), x2: sx(o.xmax), y2: sy(v), class: Math.abs(v) < 1e-9 ? 'plot-axis' : 'plot-grid' }));
+      if (Math.abs(v) > 1e-9 && Math.round(v / ys) % (o.ylabel || 1) === 0) { t = svgEl('text', { x: Math.max(12, Math.min(W - 12, sx(0) - 9)), y: sy(v) + 4, class: 'plot-num' }); t.textContent = String(Math.round(v * 100) / 100).replace('-', '−'); svg.appendChild(t); }
+    }
+    var api = {
+      svg: svg, sx: sx, sy: sy,
+      curve: function (fn, cls) {
+        var d = '', n = 160, pen = false;
+        for (var i = 0; i <= n; i++) { var x = o.xmin + (o.xmax - o.xmin) * i / n, y = fn(x); if (!isFinite(y) || Math.abs(y) > 1e6) { pen = false; continue; } d += (pen ? 'L' : 'M') + sx(x).toFixed(1) + ' ' + sy(y).toFixed(1); pen = true; }
+        svg.appendChild(svgEl('path', { d: d, class: 'plot-curve ' + (cls || ''), 'clip-path': 'url(#' + clip + ')' })); return api;
+      },
+      line: function (x1, y1, x2, y2, cls) { svg.appendChild(svgEl('line', { x1: sx(x1), y1: sy(y1), x2: sx(x2), y2: sy(y2), class: cls || 'plot-dash', 'clip-path': 'url(#' + clip + ')' })); return api; },
+      point: function (x, y, cls) { if (x >= o.xmin && x <= o.xmax && y >= o.ymin && y <= o.ymax) svg.appendChild(svgEl('circle', { cx: sx(x), cy: sy(y), r: 5, class: cls || 'plot-point' })); return api; },
+      label: function (x, y, text, cls) { var n = svgEl('text', { x: sx(x), y: sy(y), class: 'plot-label ' + (cls || '') }); n.textContent = text; svg.appendChild(n); return api; }
+    };
+    return api;
+  }
+
   window.Engine = {
-    slider: slider, svg: svgEl, parseFraction: parseFraction,
+    plot: plot, slider: slider, svg: svgEl, parseFraction: parseFraction,
     shell: shell, renderHome: renderHome, renderChapter: renderChapter, section: section,
     stepper: stepper, parseAnswer: parseAnswer, onTier: onTier,
     getTier: function () { return tier; }, el: el
