@@ -47,9 +47,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Calculating with decimals
   - [x] Converting recurring decimals to exact fractions (H)
 - **13 Percentages**
-  - [ ] Review of percentages
-  - [ ] Percentage calculations
-  - [ ] Percentage change
+  - [x] Review of percentages
+  - [x] Percentage calculations
+  - [x] Percentage change
 - **17 Approximation and estimation**
   - [ ] Rounding
   - [ ] Approximation and estimation
@@ -131,9 +131,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
 ### Ratio, proportion and rates of change
 
 - **12 Units and measurement**
-  - [ ] Standard units of measurement
-  - [ ] Compound units of measurement
-  - [ ] Maps, scale drawings and bearings
+  - [x] Standard units of measurement
+  - [x] Compound units of measurement
+  - [x] Maps, scale drawings and bearings
 - **22 Calculations with ratio**
   - [ ] Introducing ratios
   - [ ] Sharing in a given ratio

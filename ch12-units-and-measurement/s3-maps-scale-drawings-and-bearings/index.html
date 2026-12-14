@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maps, scale drawings and bearings | GCSE Maths</title>
+<meta name="description" content="Map scales, scale drawings and three-figure bearings, with an interactive bearing diagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Maps, scale drawings and bearings</h1>
+  <p class="lead">Use map scales and scale drawings, and measure and calculate bearings.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Which way?</h2>
+      <p>A lifeboat is told to head “north-east-ish, a bit more east”.</p>
+      <p>Why is that not good enough at sea, and what would be better?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Compass words are too vague when a small error over a long distance means missing the target. A bearing gives the direction as an exact angle: face north, turn clockwise, and state the angle with three figures, such as 062°. Everyone who uses the same rule gets the same direction.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>There and back</h3>
+      <p>Move B around A and compare the two bearings.</p>
+      <div id="bearing"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Map scales</h4><p>1 : 50 000 means 1 cm on the map is 50 000 cm in real life, which is 500 m.</p></div>
+        <div class="rule"><h4>Map to real</h4><p>Multiply by the scale number. Then convert to sensible units (÷ 100 for metres, ÷ 100 000 for kilometres).</p></div>
+        <div class="rule"><h4>Real to map</h4><p>Convert to centimetres, then divide by the scale number.</p></div>
+        <div class="rule"><h4>Bearings</h4><p>Measured from north, clockwise, written with three figures: 045°, 270°.</p></div>
+        <div class="rule"><h4>Back bearings</h4><p>The bearing of A from B differs by 180° from the bearing of B from A.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> “The bearing of B <strong>from A</strong>” is measured at A. Put your protractor, and your north line, at the place after the word “from”.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>scale</strong>: the ratio of a length on a map or drawing to the real length</li>
+        <li><strong>bearing</strong>: a direction given as a clockwise angle from north</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: map to real</h3>
+      <p class="q">On a 1 : 25 000 map, a path is 6 cm long. How long is the real path?</p>
+      <ol data-steps>
+        <li><span class="calcline">6 × 25 000 = 150 000</span> cm</li>
+        <li><span class="calcline">150 000 ÷ 100 = 1500</span> m = <strong>1.5 km</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: real to map</h3>
+      <p class="q">A road is 4 km long. How long is it on a 1 : 50 000 map?</p>
+      <ol data-steps>
+        <li>4 km = 400 000 cm</li>
+        <li><span class="calcline">400 000 ÷ 50 000 = </span><strong>8 cm</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: a back bearing</h3>
+      <p class="q">The bearing of a lighthouse from a ship is 125°. Find the bearing of the ship from the lighthouse.</p>
+      <ol data-steps>
+        <li>The opposite direction is a half turn away.</li>
+        <li><span class="calcline">125 + 180 = </span><strong>305°</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: another back bearing</h3>
+      <p class="q">The bearing of P from Q is 290°. Find the bearing of Q from P.</p>
+      <ol data-steps>
+        <li>Adding 180° would go past 360°, so subtract.</li>
+        <li><span class="calcline">290 − 180 = </span><strong>110°</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">A map has a scale of 1 : 200 000. On the map, towns A and B are 7 cm apart.</p>
+      <ol class="parts" type="a">
+        <li>Work out the real distance between the two towns, in kilometres. <span class="marks">[2]</span></li>
+        <li>The bearing of town B from town A is 072°. Write down the bearing of A from B. <span class="marks">[1]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline">7 × 200 000 = 1 400 000</span> cm<span class="why">1 method mark.</span></li>
+        <li>(a) <strong>14 km</strong><span class="why">1 accuracy mark.</span></li>
+        <li>(b) <span class="calcline">72 + 180 = </span><strong>252°</strong><span class="why">1 mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can use a map scale to find a real distance.</li>
+      <li>I can find a length on a map or scale drawing.</li>
+      <li>I can write a bearing with three figures.</li>
+      <li>I can work out a back bearing.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 12, pos: 3, bands: window.SECTION_BANDS });</script>
+</body>
+</html>
