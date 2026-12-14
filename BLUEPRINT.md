@@ -135,9 +135,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Compound units of measurement
   - [x] Maps, scale drawings and bearings
 - **22 Calculations with ratio**
-  - [ ] Introducing ratios
-  - [ ] Sharing in a given ratio
-  - [ ] Comparing ratios
+  - [x] Introducing ratios
+  - [x] Sharing in a given ratio
+  - [x] Comparing ratios
 - **35 (F33) Discrete growth and decay**
   - [ ] Simple and compound growth
   - [ ] Simple and compound decay
@@ -228,9 +228,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [ ] Further probability (H)
   - [ ] Working with probability (H)
 - **24 Combined events and probability diagrams**
-  - [ ] Representing combined events
-  - [ ] Theoretical probability of combined events
-  - [ ] Conditional probability (H)
+  - [x] Representing combined events
+  - [x] Theoretical probability of combined events
+  - [x] Conditional probability (H)
 
 ### Statistics
 

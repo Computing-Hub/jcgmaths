@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Representing combined events | GCSE Maths</title>
+<meta name="description" content="Sample space grids, two-way tables, Venn diagrams and tree diagrams, with an interactive grid for two dice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Representing combined events</h1>
+  <p class="lead">Record the outcomes of two events using sample space grids, two-way tables, Venn diagrams and tree diagrams.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Is 7 lucky?</h2>
+      <p>Roll two dice and add the scores. In many board games a total of 7 comes up more often than any other.</p>
+      <p>Is that luck, or is there a reason?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>There is a reason. There are 36 equally likely ways for two dice to land, and six of them make 7: 1+6, 2+5, 3+4, 4+3, 5+2 and 6+1. Only one way makes 2 and only one makes 12. Setting the outcomes out in a grid makes this easy to see.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Two dice</h3>
+      <p>Choose an event and see which outcomes fit.</p>
+      <div id="grid"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Sample space grid</h4><p>For two events: one along the top, one down the side. Every cell is one outcome.</p></div>
+        <div class="rule"><h4>How many outcomes?</h4><p>Multiply: a coin and a dice give 2 × 6 = 12 outcomes.</p></div>
+        <div class="rule"><h4>Two-way table</h4><p>Sorts a group by two categories at once. Rows and columns must add up to their totals.</p></div>
+        <div class="rule"><h4>Venn diagram</h4><p>Overlapping circles for two sets. The overlap is “both”; outside the circles is “neither”.</p></div>
+        <div class="rule"><h4>Tree diagram</h4><p>A branch for each outcome of the first event, then branches for the second from each of those.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> When filling in a Venn diagram, start with the overlap. If 12 play football and 5 play both, then football <em>only</em> is 12 − 5 = 7.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>sample space</strong>: the set of all possible outcomes</li>
+        <li><strong>combined event</strong>: two or more events considered together</li>
+        <li><strong>outcome</strong>: one possible result</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: counting outcomes</h3>
+      <p class="q">A coin is flipped and a dice is rolled. How many outcomes are there?</p>
+      <ol data-steps>
+        <li><span class="calcline">2 × 6 = </span><strong>12</strong><span class="why">H1, H2, … H6, T1, … T6.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: two dice</h3>
+      <p class="q">How many ways can two dice give a total of 5?</p>
+      <ol data-steps>
+        <li>(1, 4), (2, 3), (3, 2), (4, 1)</li>
+        <li><strong>4 ways</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: a Venn diagram</h3>
+      <p class="q">In a class of 30, 18 like apples, 15 like bananas and 8 like both. How many like neither?</p>
+      <ol data-steps>
+        <li>Apples only: 10. Both: 8. Bananas only: 7. That is 25.</li>
+        <li><span class="calcline">30 − 25 = </span><strong>5</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: a two-way table</h3>
+      <p class="q">Of 40 people, 22 are adults. 15 people have a ticket, of whom 9 are adults. How many children have no ticket?</p>
+      <ol data-steps>
+        <li>Children: 18. Children with a ticket: 15 − 9 = 6.</li>
+        <li><span class="calcline">18 − 6 = </span><strong>12</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">In a group of 50 students, 28 study French, 20 study Spanish and 9 study both.</p>
+      <ol class="parts" type="a">
+        <li>How many students study French only? <span class="marks">[1]</span></li>
+        <li>How many students study neither language? <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline">28 − 9 = </span><strong>19</strong><span class="why">1 mark.</span></li>
+        <li>(b) Spanish only: 11. At least one language: <span class="calcline">19 + 9 + 11 = 39</span><span class="why">1 method mark.</span></li>
+        <li>(b) <span class="calcline">50 − 39 = </span><strong>11</strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can list all the outcomes of two events in a grid.</li>
+      <li>I can work out how many outcomes there are.</li>
+      <li>I can complete a two-way table.</li>
+      <li>I can fill in and read a Venn diagram.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 24, pos: 1, bands: window.SECTION_BANDS });</script>
+</body>
+</html>
