@@ -384,6 +384,11 @@
             mark(equal, fr.n / fr.d);
             return;
           }
+          if (q.decimal && /\//.test(input.value)) {
+            feedback.className = 'feedback bad';
+            feedback.textContent = 'Give your answer as a decimal, not a fraction.';
+            return;
+          }
           var v = parseAnswer(input.value);
           if (isNaN(v)) {
             feedback.className = 'feedback bad';

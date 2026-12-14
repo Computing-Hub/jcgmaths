@@ -66,7 +66,7 @@
   function shop(tier, r) {
     var pen = r.int(2, 9) * 10, ru = r.int(2, 9) * 5, n = r.int(2, 4), r1 = r.int(1, 3), r2 = r1 + r.int(1, 3);
     return { text: n + ' pens and ' + r1 + ' ruler' + (r1 > 1 ? 's' : '') + ' cost ' + (n * pen + r1 * ru) + 'p. ' + n + ' pens and ' + r2 + ' rulers cost ' + (n * pen + r2 * ru) + 'p.<br>How much does one ruler cost?', kind: 'number', unit: 'p', answer: ru,
-      steps: ['Both purchases include the same ' + n + ' pens, so the difference in price is due to the extra rulers.', 'Subtract: ' + C((r2 - r1) + ' rulers cost ' + (n * pen + r2 * ru) + ' − ' + (n * pen + r1 * ru) + ' = ' + (r2 - r1) * ru) + 'p', 'One ruler costs ' + C((r2 - r1) * ru + ' ÷ ' + (r2 - r1)) + ' = ' + b(ru) + 'p. (Each pen costs ' + pen + 'p.)'], hint: function (given) { return given === pen ? 'That is the price of a pen.' : null; } };
+      steps: ['Both purchases include the same ' + n + ' pens, so the difference in price is due to the extra rulers.', (r2 - r1) + ' extra ruler' + (r2 - r1 > 1 ? 's cost ' : ' costs ') + Q.calc((n * pen + r2 * ru) + ' − ' + (n * pen + r1 * ru) + ' = ' + (r2 - r1) * ru) + 'p', 'One ruler costs ' + C((r2 - r1) * ru + ' ÷ ' + (r2 - r1)) + ' = ' + b(ru) + 'p. (Each pen costs ' + pen + 'p.)'], hint: function (given) { return given === pen ? 'That is the price of a pen.' : null; } };
   }
   g.SECTION_BANDS = [
     { id: 'fluency', label: 'Fluency', ao: 'AO1', blurb: 'Solve by elimination', gens: [solveFor, sumDiff] },

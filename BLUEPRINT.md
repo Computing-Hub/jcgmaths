@@ -43,9 +43,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Operations with fractions
   - [x] Fractions of quantities
 - **11 Decimals**
-  - [ ] Decimals and fractions
-  - [ ] Calculating with decimals
-  - [ ] Converting recurring decimals to exact fractions (H)
+  - [x] Decimals and fractions
+  - [x] Calculating with decimals
+  - [x] Converting recurring decimals to exact fractions (H)
 - **13 Percentages**
   - [ ] Review of percentages
   - [ ] Percentage calculations
@@ -161,10 +161,10 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Loci
   - [x] More complex problems
 - **9 Angles**
-  - [ ] Angle facts
-  - [ ] Parallel lines and angles
-  - [ ] Angles in triangles
-  - [ ] Angles in polygons
+  - [x] Angle facts
+  - [x] Parallel lines and angles
+  - [x] Angles in triangles
+  - [x] Angles in polygons
 - **15 Perimeter**
   - [ ] Perimeter of simple and composite shapes
   - [ ] Circumference of a circle
