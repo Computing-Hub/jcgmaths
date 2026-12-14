@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Area of polygons | GCSE Maths</title>
+<meta name="description" content="Areas of rectangles, triangles, parallelograms and trapezia, with a parallelogram you can lean.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Area of polygons</h1>
+  <p class="lead">Find the area of rectangles, triangles, parallelograms and trapezia.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Does leaning change it?</h2>
+      <p>Push the top of a pack of cards sideways so the pack leans over. The side view changes from a rectangle to a parallelogram.</p>
+      <p>Has the area of the side view changed?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>No. The same cards are there, each the same length, stacked to the same height. A parallelogram has the same area as the rectangle with the same base and the same perpendicular height. Only the upright height matters, not the length of the sloping side.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Lean the parallelogram</h3>
+      <p>Change the base, the height and the lean.</p>
+      <div id="shear"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Rectangle</h4><p>length × width</p></div>
+        <div class="rule"><h4>Parallelogram</h4><p>base × perpendicular height</p></div>
+        <div class="rule"><h4>Triangle</h4><p><span class="frac"><span>1</span><span>2</span></span> × base × perpendicular height</p></div>
+        <div class="rule"><h4>Trapezium</h4><p><span class="frac"><span>1</span><span>2</span></span> × (sum of the parallel sides) × perpendicular height</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> The height must be at right angles to the base. A sloping side is never the height, even when its length is printed on the diagram.</div>
+      <p>Area is measured in square units: mm², cm², m², km².</p>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>area</strong>: the amount of flat space inside a shape</li>
+        <li><strong>perpendicular height</strong>: the height measured at right angles to the base</li>
+        <li><strong>trapezium</strong>: a quadrilateral with one pair of parallel sides</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a triangle</h3>
+      <p class="q">A triangle has base 12 cm and perpendicular height 7 cm. Find its area.</p>
+      <ol data-steps>
+        <li><span class="calcline">12 × 7 = 84</span></li>
+        <li>Halve: <strong>42 cm²</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: a parallelogram</h3>
+      <p class="q">A parallelogram has base 9 cm, perpendicular height 4 cm and sloping side 5 cm. Find its area.</p>
+      <ol data-steps>
+        <li>Use the perpendicular height, not the sloping side.</li>
+        <li><span class="calcline">9 × 4 = </span><strong>36 cm²</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: a trapezium</h3>
+      <p class="q">A trapezium has parallel sides 6 cm and 10 cm, and height 5 cm. Find its area.</p>
+      <ol data-steps>
+        <li><span class="calcline">6 + 10 = 16</span></li>
+        <li><span class="calcline"><span class="frac"><span>1</span><span>2</span></span> × 16 × 5 = </span><strong>40 cm²</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: working backwards</h3>
+      <p class="q">A triangle has area 30 cm² and base 12 cm. Find its height.</p>
+      <ol data-steps>
+        <li>base × height = 2 × 30 = 60</li>
+        <li><span class="calcline">60 ÷ 12 = </span><strong>5 cm</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">A triangle has a base of 16 cm and a perpendicular height of 5 cm.</p>
+      <ol class="parts" type="a">
+        <li>Work out the area of the triangle. <span class="marks">[2]</span></li>
+        <li>A parallelogram has the same area as the triangle and a base of 10 cm. Work out its perpendicular height. <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline"><span class="frac"><span>1</span><span>2</span></span> × 16 × 5</span><span class="why">1 method mark.</span></li>
+        <li>(a) <strong>40 cm²</strong><span class="why">1 accuracy mark (units needed).</span></li>
+        <li>(b) <span class="calcline">40 ÷ 10</span><span class="why">1 method mark.</span></li>
+        <li>(b) <strong>4 cm</strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can find the area of a rectangle, triangle and parallelogram.</li>
+      <li>I can find the area of a trapezium.</li>
+      <li>I can pick out the perpendicular height.</li>
+      <li>I can find a missing length from an area.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 16, pos: 1, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

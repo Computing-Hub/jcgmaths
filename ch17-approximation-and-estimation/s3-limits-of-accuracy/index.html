@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limits of accuracy | GCSE Maths</title>
+<meta name="description" content="Upper and lower bounds and error intervals, with a number line showing every value that rounds to the measurement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Limits of accuracy</h1>
+  <p class="lead">Find the smallest and largest values a rounded measurement could have, and write them as an error interval.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Will it fit?</h2>
+      <p>A shelf gap is 80 cm wide, to the nearest centimetre. A cabinet is 80 cm wide, to the nearest centimetre.</p>
+      <p>Will the cabinet definitely fit in the gap?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Not definitely. The gap could be as narrow as 79.5 cm and the cabinet as wide as just under 80.5 cm. Two measurements that look equal can differ by almost a centimetre. A rounded measurement stands for a whole range of possible values.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Everything that rounds to it</h3>
+      <p>Change the measurement and how accurately it was recorded.</p>
+      <div id="bounds"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Bounds</h4><p>Go half a rounding unit below and above. 14 cm to the nearest centimetre: lower bound 13.5 cm, upper bound 14.5 cm.</p></div>
+        <div class="rule"><h4>Error interval</h4><p><span class="calcline">13.5 ≤ <i>x</i> &lt; 14.5</span>. The lower bound is included; the upper bound is not.</p></div>
+        <div class="rule"><h4>Other accuracies</h4><p>To the nearest 10: ± 5. To 1 decimal place: ± 0.05. To 2 decimal places: ± 0.005.</p></div>
+        <div class="rule"><h4>Truncated values</h4><p>A number truncated to 6.3 satisfies <span class="calcline">6.3 ≤ <i>x</i> &lt; 6.4</span>.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> The upper bound of 14 is 14.5, not 14.4 or 14.49. Values such as 14.499 are possible, and they can get as close to 14.5 as you like.</div>
+      <p class="h-only" style="margin-top:1rem"><span class="tag-h" style="margin-left:0">H</span> In calculations, choose the bounds that make the answer as large (or small) as possible. For the largest sum or product use both upper bounds. For the largest difference or quotient use the upper bound of the first number and the <strong>lower</strong> bound of the second.</p>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>lower bound</strong>: the smallest value a rounded quantity could have</li>
+        <li><strong>upper bound</strong>: the value that a rounded quantity must be less than</li>
+        <li><strong>error interval</strong>: the range of possible values, written with inequality signs</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: nearest whole number</h3>
+      <p class="q">A length is 27 cm to the nearest centimetre. Write its error interval.</p>
+      <ol data-steps>
+        <li>Half a centimetre either side: 26.5 and 27.5</li>
+        <li><strong><span class="calcline">26.5 ≤ <i>x</i> &lt; 27.5</span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: nearest 10</h3>
+      <p class="q">A crowd is 4630 to the nearest 10. Find the bounds.</p>
+      <ol data-steps>
+        <li>Half of 10 is 5.</li>
+        <li>Lower bound <strong>4625</strong>, upper bound <strong>4635</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: one decimal place</h3>
+      <p class="q">A mass is 3.8 kg to 1 decimal place. Write its error interval.</p>
+      <ol data-steps>
+        <li>Half of 0.1 is 0.05.</li>
+        <li><strong><span class="calcline">3.75 ≤ <i>m</i> &lt; 3.85</span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked h-only">
+      <h3>Example 4: bounds in a calculation <span class="tag-h">H</span></h3>
+      <p class="q">A rectangle is 8 cm by 5 cm, each to the nearest centimetre. Find the upper bound of its area.</p>
+      <ol data-steps>
+        <li>Upper bounds: 8.5 cm and 5.5 cm</li>
+        <li><span class="calcline">8.5 × 5.5 = </span><strong>46.75 cm²</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">The length of a rod is 46.3 cm, correct to 1 decimal place.</p>
+      <ol class="parts" type="a">
+        <li>Write down the lower bound of the length of the rod. <span class="marks">[1]</span></li>
+        <li>Write down the error interval for the length, <i>l</i> cm. <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <strong>46.25 cm</strong><span class="why">1 mark.</span></li>
+        <li>(b) 46.25 and 46.35 seen<span class="why">1 mark.</span></li>
+        <li>(b) <strong><span class="calcline">46.25 ≤ <i>l</i> &lt; 46.35</span></strong><span class="why">1 mark for the correct inequality signs.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can find the lower and upper bounds of a rounded value.</li>
+      <li>I can write an error interval with the correct inequality signs.</li>
+      <li>I can write the error interval for a truncated value.</li>
+      <li>I can use bounds in a calculation.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 17, pos: 3, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

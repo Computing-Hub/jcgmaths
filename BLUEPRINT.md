@@ -51,9 +51,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Percentage calculations
   - [x] Percentage change
 - **17 Approximation and estimation**
-  - [ ] Rounding
-  - [ ] Approximation and estimation
-  - [ ] Limits of accuracy
+  - [x] Rounding
+  - [x] Approximation and estimation
+  - [x] Limits of accuracy
 - **25 Powers and roots**
   - [ ] Index notation
   - [ ] The laws of indices
@@ -170,9 +170,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Circumference of a circle
   - [x] Problems involving perimeter and circumference
 - **16 Area**
-  - [ ] Area of polygons
-  - [ ] Area of circles and sectors
-  - [ ] Area of composite shapes
+  - [x] Area of polygons
+  - [x] Area of circles and sectors
+  - [x] Area of composite shapes
 - **20 Three-dimensional shapes**
   - [ ] Review of 3D solids
   - [ ] Drawing 3D objects

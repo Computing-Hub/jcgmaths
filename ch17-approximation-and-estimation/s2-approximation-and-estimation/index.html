@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Approximation and estimation | GCSE Maths</title>
+<meta name="description" content="Estimating calculations by rounding to 1 significant figure, with exact and estimated products side by side.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Approximation and estimation</h1>
+  <p class="lead">Estimate the answer to a calculation by rounding each number to one significant figure.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Spot the slip</h2>
+      <p>A calculator shows 38.7 × 21.2 = 8204.4.</p>
+      <p>Without redoing it properly, how can you tell that this cannot be right?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>38.7 is about 40 and 21.2 is about 20, so the answer should be about 40 × 20 = 800. The calculator answer is ten times too big: a decimal point was mistyped. (The true answer is 820.44.) A ten-second estimate catches errors of size, which are the most common calculator mistakes.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Exact against estimate</h3>
+      <p>Change the two numbers.</p>
+      <div id="estimate"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <ol class="order">
+        <li><span>Round every number in the calculation to 1 significant figure.</span></li>
+        <li><span>Do the calculation with the rounded numbers.</span></li>
+        <li><span>Use the ≈ sign to show the result is an estimate.</span></li>
+      </ol>
+      <div class="rules">
+        <div class="rule"><h4>Checking size</h4><p>An estimate tells you roughly how big the answer should be, so it shows where the decimal point belongs.</p></div>
+        <div class="rule"><h4>Over or under?</h4><p>If both numbers in a product are rounded up, the estimate is too big. If both are rounded down, it is too small.</p></div>
+        <div class="rule"><h4>Dividing by less than 1</h4><p>Dividing by 0.5 doubles: 40 ÷ 0.5 = 80.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> In an estimation question, show the rounded numbers. Working out the exact answer and then rounding it does not get the marks.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>estimate</strong>: a sensible approximate answer found by rounding</li>
+        <li><strong>≈</strong>: “is approximately equal to”</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a product</h3>
+      <p class="q">Estimate <span class="calcline">38.7 × 21.2</span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">40 × 20</span></li>
+        <li>≈ <strong>800</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: a quotient</h3>
+      <p class="q">Estimate <span class="calcline">593 ÷ 2.91</span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">600 ÷ 3</span></li>
+        <li>≈ <strong>200</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: a fraction</h3>
+      <p class="q">Estimate <span class="calcline"><span class="frac"><span>6.8 × 41.3</span><span>0.48</span></span></span>.</p>
+      <ol data-steps>
+        <li>Round: <span class="calcline"><span class="frac"><span>7 × 40</span><span>0.5</span></span></span></li>
+        <li><span class="calcline">280 ÷ 0.5 = </span><strong>560</strong><span class="why">Dividing by a half doubles.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: a square root</h3>
+      <p class="q">Estimate √87.</p>
+      <ol data-steps>
+        <li>81 and 100 are the square numbers either side, so the root is between 9 and 10.</li>
+        <li>87 is nearer 81: about <strong>9.3</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>Estimate the value of <span class="calcline"><span class="frac"><span>31.2 × 5.87</span><span>0.19</span></span></span>. Show the numbers you use. <span class="marks">[3]</span></li>
+        <li>Is your estimate bigger or smaller than the exact value of the numerator, 31.2 × 5.87? Give a reason. <span class="marks">[1]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline"><span class="frac"><span>30 × 6</span><span>0.2</span></span></span><span class="why">1 mark for at least two correct roundings.</span></li>
+        <li>(a) <span class="calcline">180 ÷ 0.2</span><span class="why">1 method mark.</span></li>
+        <li>(a) <strong>900</strong><span class="why">1 accuracy mark.</span></li>
+        <li>(b) It is hard to tell from the rounding alone, because 31.2 was rounded down and 5.87 was rounded up. (30 × 6 = 180 is slightly less than the exact 183.144.)<span class="why">1 mark for a correct reason.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can round each number in a calculation to 1 significant figure.</li>
+      <li>I can estimate products, quotients and combined calculations.</li>
+      <li>I can use an estimate to check a calculator answer.</li>
+      <li>I can say whether an estimate is too big or too small.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 17, pos: 2, bands: window.SECTION_BANDS });</script>
+</body>
+</html>
