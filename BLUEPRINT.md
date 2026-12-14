@@ -199,13 +199,13 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Enlargements
   - [x] Similar shapes and objects
 - **32 (F31) Pythagoras’ theorem**
-  - [ ] Finding the length of the hypotenuse (F)
-  - [ ] Finding the length of any side (F)
-  - [ ] Proving that a triangle is right-angled (F)
-  - [ ] Understanding Pythagoras’ theorem (H)
-  - [ ] Using Pythagoras’ theorem (H)
-  - [ ] Pythagoras in three dimensions (H)
-  - [ ] Using Pythagoras’ theorem to solve problems
+  - [x] Finding the length of the hypotenuse (F)
+  - [x] Finding the length of any side (F)
+  - [x] Proving that a triangle is right-angled (F)
+  - [x] Understanding Pythagoras’ theorem (H)
+  - [x] Using Pythagoras’ theorem (H)
+  - [x] Pythagoras in three dimensions (H)
+  - [x] Using Pythagoras’ theorem to solve problems
 - **33 (F32) Trigonometry**
   - [ ] Trigonometry in right-angled triangles
   - [ ] Exact values of trigonometric ratios
