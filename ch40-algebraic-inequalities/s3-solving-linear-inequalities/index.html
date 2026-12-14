@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solving linear inequalities | GCSE Maths</title>
+<meta name="description" content="Solving linear inequalities step by step, with a number line that checks the solution.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Solving linear inequalities</h1>
+  <p class="lead">Solve linear inequalities, including those where the symbol must be reversed.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>The same on both sides</h2>
+      <p>It is true that <span class="calcline">4 &lt; 10</span>.</p>
+      <p>Is it still true after adding 3 to both sides? After doubling both sides? After multiplying both sides by −1?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Adding 3 gives 7 &lt; 13, which is true. Doubling gives 8 &lt; 20, also true. Multiplying by −1 gives −4 &lt; −10, which is false, because −4 is to the right of −10. An inequality can be solved just like an equation, with one extra rule: multiplying or dividing by a negative number reverses the symbol.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Solve and check</h3>
+      <p>Change the numbers and the symbol.</p>
+      <div id="solve"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Solve like an equation</h4><p><span class="calcline">3<i>x</i> + 2 &lt; 14</span> gives <span class="calcline">3<i>x</i> &lt; 12</span> and then <span class="calcline"><i>x</i> &lt; 4</span>.</p></div>
+        <div class="rule"><h4>Negative multiplier</h4><p><span class="calcline">−2<i>x</i> &lt; 6</span> gives <span class="calcline"><i>x</i> &gt; −3</span>. Dividing by −2 reverses the symbol.</p></div>
+        <div class="rule"><h4>Three parts</h4><p>Do the same to every part: <span class="calcline">−1 ≤ 2<i>x</i> + 1 &lt; 7</span> gives <span class="calcline">−2 ≤ 2<i>x</i> &lt; 6</span> and then <span class="calcline">−1 ≤ <i>x</i> &lt; 3</span>.</p></div>
+        <div class="rule"><h4>Integer solutions</h4><p>Solve first, then list the integers in the range.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> Do not swap the inequality symbol for an equals sign. The answer is a range such as <span class="calcline"><i>x</i> &lt; 4</span>, not <i>x</i> = 4.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>solve</strong>: find every value that makes the statement true</li>
+        <li><strong>solution set</strong>: all the values that satisfy the inequality</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: two steps</h3>
+      <p class="q">Solve <span class="calcline">5<i>x</i> − 3 ≥ 12</span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">5<i>x</i> ≥ 15</span><span class="why">Add 3 to both sides.</span></li>
+        <li><strong><span class="calcline"><i>x</i> ≥ 3</span></strong><span class="why">Divide by 5.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: a negative coefficient</h3>
+      <p class="q">Solve <span class="calcline">7 − 2<i>x</i> &lt; 1</span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">−2<i>x</i> &lt; −6</span><span class="why">Subtract 7.</span></li>
+        <li><strong><span class="calcline"><i>x</i> &gt; 3</span></strong><span class="why">Divide by −2 and reverse the symbol.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: letters on both sides</h3>
+      <p class="q">Solve <span class="calcline">4<i>x</i> + 1 &gt; <i>x</i> + 10</span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">3<i>x</i> + 1 &gt; 10</span><span class="why">Subtract <i>x</i>.</span></li>
+        <li><span class="calcline">3<i>x</i> &gt; 9</span></li>
+        <li><strong><span class="calcline"><i>x</i> &gt; 3</span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: three parts</h3>
+      <p class="q">Solve <span class="calcline">−3 &lt; 2<i>x</i> + 1 ≤ 9</span> and list the integer solutions.</p>
+      <ol data-steps>
+        <li><span class="calcline">−4 &lt; 2<i>x</i> ≤ 8</span><span class="why">Subtract 1 from all three parts.</span></li>
+        <li><span class="calcline">−2 &lt; <i>x</i> ≤ 4</span><span class="why">Divide by 2.</span></li>
+        <li><strong>−1, 0, 1, 2, 3, 4</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>Solve <span class="calcline">4<i>x</i> − 5 &lt; 11</span>. <span class="marks">[2]</span></li>
+        <li>Solve <span class="calcline">6 − <i>x</i> ≥ 2</span>. <span class="marks">[2]</span></li>
+        <li><i>n</i> is an integer and <span class="calcline">−5 ≤ 2<i>n</i> + 1 &lt; 5</span>. List the possible values of <i>n</i>. <span class="marks">[3]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline">4<i>x</i> &lt; 16</span><span class="why">1 method mark.</span></li>
+        <li>(a) <strong><span class="calcline"><i>x</i> &lt; 4</span></strong><span class="why">1 accuracy mark.</span></li>
+        <li>(b) <span class="calcline">−<i>x</i> ≥ −4</span><span class="why">1 method mark.</span></li>
+        <li>(b) <strong><span class="calcline"><i>x</i> ≤ 4</span></strong><span class="why">1 accuracy mark, for reversing the symbol.</span></li>
+        <li>(c) <span class="calcline">−6 ≤ 2<i>n</i> &lt; 4</span><span class="why">1 method mark.</span></li>
+        <li>(c) <span class="calcline">−3 ≤ <i>n</i> &lt; 2</span><span class="why">1 method mark.</span></li>
+        <li>(c) <strong>−3, −2, −1, 0, 1</strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can solve a linear inequality.</li>
+      <li>I can reverse the symbol when multiplying or dividing by a negative number.</li>
+      <li>I can solve an inequality with three parts.</li>
+      <li>I can list the integer solutions.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 40, pos: 3, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

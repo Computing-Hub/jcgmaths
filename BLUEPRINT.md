@@ -63,9 +63,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Calculators and standard form
   - [x] Working in standard form
 - **27 (Higher only) Surds**
-  - [ ] Approximate and exact values
-  - [ ] Manipulating surds
-  - [ ] Working with surds
+  - [x] Approximate and exact values
+  - [x] Manipulating surds
+  - [x] Working with surds
 
 ### Algebra
 
@@ -116,12 +116,12 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [ ] Gradients
   - [ ] Areas under graphs (H)
 - **40 (F38) Algebraic inequalities**
-  - [ ] Expressing inequalities
-  - [ ] Number lines
-  - [ ] Solving linear inequalities
-  - [ ] Working with inequalities (F)
-  - [ ] Solving quadratic inequalities (H)
-  - [ ] Graphing linear inequalities (H)
+  - [x] Expressing inequalities
+  - [x] Number lines
+  - [x] Solving linear inequalities
+  - [x] Working with inequalities (F)
+  - [x] Solving quadratic inequalities (H)
+  - [x] Graphing linear inequalities (H)
 - **41 (Higher only) Transformations of curves and their equations**
   - [ ] Quadratic functions and parabolas
   - [ ] Trigonometric functions

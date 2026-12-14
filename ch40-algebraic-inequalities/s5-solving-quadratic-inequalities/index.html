@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solving quadratic inequalities | GCSE Maths</title>
+<meta name="description" content="Quadratic inequalities solved from the critical values and the shape of the curve.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Solving quadratic inequalities</h1>
+  <p class="lead">Solve quadratic inequalities using critical values and a sketch of the curve.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>When is a square small?</h2>
+      <p>Which numbers have a square that is less than 9?</p>
+      <p>Careful: is −2 one of them? Is −4?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>(−2)² = 4, which is less than 9, so −2 works. (−4)² = 16, so −4 does not. The answer is every number between −3 and 3, written <span class="calcline">−3 &lt; <i>x</i> &lt; 3</span>. Saying only <span class="calcline"><i>x</i> &lt; 3</span> is wrong, because it lets in −4. A quadratic inequality needs both critical values.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Above or below the axis</h3>
+      <p>Move the crossing points and choose the inequality.</p>
+      <div id="quad"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>1. Get 0 on one side and factorise</h4><p><span class="calcline"><i>x</i><sup>2</sup> − <i>x</i> − 6 &lt; 0</span> becomes <span class="calcline">(<i>x</i> − 3)(<i>x</i> + 2) &lt; 0</span>.</p></div>
+        <div class="rule"><h4>2. Find the critical values</h4><p>The values that make a bracket zero: <i>x</i> = 3 and <i>x</i> = −2.</p></div>
+        <div class="rule"><h4>3. Sketch the curve</h4><p>It is U-shaped and crosses the axis at the critical values.</p></div>
+        <div class="rule"><h4>4. Read off the region</h4><p>Below the axis (&lt; 0) is between them: <span class="calcline">−2 &lt; <i>x</i> &lt; 3</span>. Above the axis (&gt; 0) is outside them: <span class="calcline"><i>x</i> &lt; −2</span> or <span class="calcline"><i>x</i> &gt; 3</span>.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> Two separate regions cannot be written as one chain. Write <span class="calcline"><i>x</i> &lt; −2</span> or <span class="calcline"><i>x</i> &gt; 3</span>, never <span class="calcline">3 &lt; <i>x</i> &lt; −2</span>.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>critical values</strong>: the values of <i>x</i> where the expression equals zero</li>
+        <li><strong>quadratic</strong>: an expression whose highest power is <i>x</i><sup>2</sup></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a simple square</h3>
+      <p class="q">Solve <span class="calcline"><i>x</i><sup>2</sup> ≤ 25</span>.</p>
+      <ol data-steps>
+        <li>Critical values: 5 and −5.</li>
+        <li><strong><span class="calcline">−5 ≤ <i>x</i> ≤ 5</span></strong><span class="why">Below 25 between them.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: already factorised</h3>
+      <p class="q">Solve <span class="calcline">(<i>x</i> − 1)(<i>x</i> − 4) &gt; 0</span>.</p>
+      <ol data-steps>
+        <li>Critical values: 1 and 4.</li>
+        <li><strong><span class="calcline"><i>x</i> &lt; 1</span> or <span class="calcline"><i>x</i> &gt; 4</span></strong><span class="why">Above the axis outside them.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: factorising first</h3>
+      <p class="q">Solve <span class="calcline"><i>x</i><sup>2</sup> + 2<i>x</i> − 8 &lt; 0</span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">(<i>x</i> + 4)(<i>x</i> − 2) &lt; 0</span></li>
+        <li><strong><span class="calcline">−4 &lt; <i>x</i> &lt; 2</span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: rearranging first</h3>
+      <p class="q">Solve <span class="calcline"><i>x</i><sup>2</sup> ≥ 3<i>x</i> + 10</span>.</p>
+      <ol data-steps>
+        <li><span class="calcline"><i>x</i><sup>2</sup> − 3<i>x</i> − 10 ≥ 0</span></li>
+        <li><span class="calcline">(<i>x</i> − 5)(<i>x</i> + 2) ≥ 0</span></li>
+        <li><strong><span class="calcline"><i>x</i> ≤ −2</span> or <span class="calcline"><i>x</i> ≥ 5</span></strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>Solve <span class="calcline"><i>x</i><sup>2</sup> − 7<i>x</i> + 10 ≤ 0</span>. <span class="marks">[3]</span></li>
+        <li>Write down the integer values of <i>x</i> that satisfy the inequality. <span class="marks">[1]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline">(<i>x</i> − 2)(<i>x</i> − 5)</span><span class="why">1 method mark.</span></li>
+        <li>(a) Critical values 2 and 5<span class="why">1 mark.</span></li>
+        <li>(a) <strong><span class="calcline">2 ≤ <i>x</i> ≤ 5</span></strong><span class="why">1 accuracy mark.</span></li>
+        <li>(b) <strong>2, 3, 4, 5</strong><span class="why">1 mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can find the critical values of a quadratic inequality.</li>
+      <li>I can use a sketch to choose the correct region.</li>
+      <li>I can write a two-part solution using “or”.</li>
+      <li>I can rearrange an inequality before solving it.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 40, pos: 5, bands: window.SECTION_BANDS });</script>
+</body>
+</html>
