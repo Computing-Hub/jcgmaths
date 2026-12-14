@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.1 Basic calculations | GCSE Maths</title>
+<meta name="description" content="Choosing the right operation and calculating with positive and negative numbers. Interactive number line, worked examples and practice with step-by-step solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow>Chapter 1 · Section 1</p>
+  <h1>Basic calculations</h1>
+  <p class="lead">Pick the right operation for a problem, and add, subtract, multiply and divide with positive and negative numbers.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+  <!-- 1 Hook -->
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Which is it: 5 or 41?</h2>
+      <p>A freezer is at <span class="calcline">−18°C</span>. The kitchen is at <span class="calcline">23°C</span>. Two students work out the difference in temperature. One says 5 degrees. The other says 41 degrees.</p>
+      <p>Decide who is right before you open the answer.</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>41 degrees. From −18 up to 0 is 18 degrees, then from 0 up to 23 is another 23. The student who said 5 ignored the negative sign and worked out 23 − 18. The number line below shows why the sign matters.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 2 See it -->
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Adding and subtracting on a number line</h3>
+      <p>Move the sliders and switch between add and subtract. Watch which way the arrow goes, especially when the second number is negative.</p>
+      <div id="numberline"></div>
+    </div>
+    <div class="panel">
+      <h3>Why is negative × negative positive?</h3>
+      <p>Choose a number to multiply by. Read the answers from left to right and look at how they change each time.</p>
+      <div id="pattern"></div>
+    </div>
+  </section>
+
+  <!-- 3 Key idea -->
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <p>Every calculation problem has two jobs: <strong>choose the operation</strong>, then <strong>carry it out accurately</strong>. The words in a question tell you which operation to use.</p>
+      <ul>
+        <li><strong>Add</strong> to combine amounts or find a total (sum).</li>
+        <li><strong>Subtract</strong> to find what is left, or how far apart two values are (difference).</li>
+        <li><strong>Multiply</strong> when equal amounts are repeated (product).</li>
+        <li><strong>Divide</strong> to share equally or make equal groups (quotient).</li>
+      </ul>
+      <div class="rules">
+        <div class="rule">
+          <h4>Adding and subtracting negatives</h4>
+          <p>Adding a negative moves left: <span class="calcline">5 + (−3) = 5 − 3</span><br>Subtracting a negative moves right: <span class="calcline">5 − (−3) = 5 + 3</span></p>
+        </div>
+        <div class="rule">
+          <h4>Multiplying and dividing negatives</h4>
+          <p>Same signs give a positive answer: <span class="calcline">(−4) × (−2) = 8</span><br>Different signs give a negative answer: <span class="calcline">12 ÷ (−3) = −4</span></p>
+        </div>
+      </div>
+      <div class="watch">
+        <strong>Watch out.</strong> “Two negatives make a positive” is not true for <span class="calcline">−3 − 5</span>. You start at −3 and move 5 further left, so the answer is −8. The saying only works for multiplying, dividing, or subtracting a negative.
+      </div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>integer</strong>: a whole number, positive, negative or zero</li>
+        <li><strong>sum</strong>: result of adding</li>
+        <li><strong>difference</strong>: result of subtracting</li>
+        <li><strong>product</strong>: result of multiplying</li>
+        <li><strong>quotient</strong>: result of dividing</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 Worked examples -->
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: choosing the operation</h3>
+      <p class="q">A school orders 34 boxes of exercise books. Each box holds 23 books. How many books arrive?</p>
+      <ol data-steps>
+        <li>The same amount (23 books) is repeated 34 times, so multiply: <span class="calcline">34 × 23</span><span class="why">“Each” with equal groups is a signal for multiplying.</span></li>
+        <li>Split both numbers by place value and multiply every part by every part.
+          <table class="grid"><tr><th>×</th><th>20</th><th>3</th></tr><tr><th>30</th><td>600</td><td>90</td></tr><tr><th>4</th><td>80</td><td>12</td></tr></table>
+          <span class="why">Four boxes, not two. Working out only 30 × 20 and 4 × 3 misses 170 books.</span></li>
+        <li>Add the four parts: <span class="calcline">600 + 90 + 80 + 12 = 782</span></li>
+        <li><strong>782 books</strong> arrive. Check with an estimate: <span class="calcline">30 × 20 = 600</span>, and 782 is a sensible amount above that.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: subtracting a negative</h3>
+      <p class="q">Work out <span class="calcline">−7 − (−4)</span></p>
+      <ol data-steps>
+        <li>Subtracting a negative is the same as adding: <span class="calcline">−7 − (−4) = −7 + 4</span><span class="why">Taking away a debt of 4 leaves you 4 better off.</span></li>
+        <li>Start at −7 on the number line and move 4 to the right.</li>
+        <li><span class="calcline">−7 + 4 = <strong>−3</strong></span><span class="why">You have not reached zero, so the answer is still negative.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: multiplying and dividing with negatives</h3>
+      <p class="q">Work out (a) <span class="calcline">(−6) × (−3)</span> and (b) <span class="calcline">20 ÷ (−5)</span></p>
+      <ol data-steps>
+        <li>(a) Ignore the signs first: <span class="calcline">6 × 3 = 18</span></li>
+        <li>(a) Both numbers are negative. Same signs, so the answer is positive: <span class="calcline">(−6) × (−3) = <strong>18</strong></span></li>
+        <li>(b) Ignore the signs first: <span class="calcline">20 ÷ 5 = 4</span></li>
+        <li>(b) One number is positive and one is negative. Different signs, so the answer is negative: <span class="calcline">20 ÷ (−5) = <strong>−4</strong></span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: more than one step</h3>
+      <p class="q">A diver is 12 metres below sea level. She goes down another 9 metres, then comes up 15 metres. Where is she now?</p>
+      <ol data-steps>
+        <li>Sea level is 0, so 12 metres below is <span class="calcline">−12</span>.<span class="why">Decide what zero means before you start.</span></li>
+        <li>Going down is subtracting and coming up is adding: <span class="calcline">−12 − 9 + 15</span></li>
+        <li>Down 9 from −12 moves further left: <span class="calcline">−12 − 9 = −21</span></li>
+        <li>Up 15 from −21 moves right: <span class="calcline">−21 + 15 = −6</span></li>
+        <li>She is <strong>6 metres below sea level</strong>.<span class="why">Turn the number back into words that answer the question.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5 and 6 Practice with walkthroughs -->
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <!-- 7 Exam-style question -->
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">The table shows the temperature at 6 am in four towns.</p>
+      <table>
+        <tr><th>Town</th><td>A</td><td>B</td><td>C</td><td>D</td></tr>
+        <tr><th>Temperature (°C)</th><td>−7</td><td>3</td><td>−2</td><td>5</td></tr>
+      </table>
+      <ol class="parts" type="a">
+        <li>Work out the difference between the highest and lowest temperatures. <span class="marks">[1]</span></li>
+        <li>By noon the temperature in town A has risen by 11°C. Work out the temperature in town A at noon. <span class="marks">[1]</span></li>
+        <li>Work out the mean of the four temperatures at 6 am. <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) Highest is 5, lowest is −7. <span class="calcline">5 − (−7) = 5 + 7 = <strong>12°C</strong></span><span class="why">1 mark for 12.</span></li>
+        <li>(b) <span class="calcline">−7 + 11 = <strong>4°C</strong></span><span class="why">1 mark for 4.</span></li>
+        <li>(c) Add the four temperatures: <span class="calcline">−7 + 3 + (−2) + 5 = −1</span><span class="why">1 method mark for adding the four values and dividing by 4, even with one slip.</span></li>
+        <li>(c) Divide by 4: <span class="calcline">−1 ÷ 4 = <strong>−0.25°C</strong></span><span class="why">1 accuracy mark for −0.25 or −¼. Different signs, so the mean is negative.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Check-out -->
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can decide whether a worded problem needs adding, subtracting, multiplying or dividing.</li>
+      <li>I can use a written method to multiply and divide whole numbers.</li>
+      <li>I can add and subtract with negative numbers.</li>
+      <li>I can multiply and divide with negative numbers.</li>
+      <li>I can turn my answer back into words that fit the question.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 1, pos: 1, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

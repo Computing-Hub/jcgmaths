@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<title>GCSE Maths | OCR J560, interactive and visual</title>
+<meta name="description" content="Free interactive GCSE Maths for OCR J560: visual explanations, worked examples and practice with step-by-step solutions, for Foundation and Higher.">
+<link rel="stylesheet" href="engine/site.css">
+</head>
+<body>
+<main>
+  <section class="hero">
+    <p class="eyebrow">OCR GCSE (9–1) Mathematics · J560</p>
+    <h1>See the maths. <span>Then do the maths.</span></h1>
+    <p class="lead">Every section starts with something you can move, then worked examples, then practice where each question has its own step-by-step solution. Choose your tier at the top of the page.</p>
+  </section>
+  <div id="home"></div>
+</main>
+<script src="data/curriculum.js"></script>
+<script src="engine/rnd.js"></script>
+<script src="engine/engine.js"></script>
+<script>Engine.shell([]); Engine.renderHome(document.getElementById('home'));</script>
+</body>
+</html>
