@@ -12,9 +12,11 @@ data/curriculum.js          every chapter and section, tier tags, and the BUILT 
 engine/site.css             shared styles
 engine/engine.js            page shell, tier switch, step reveals, practice runner, keypad, progress
 engine/rnd.js               seeded random helper (browser and tests)
+engine/qhelp.js             formatting and number helpers for question files (fractions, primes, HCF, LCM)
 chNN-name/index.html        chapter page (folder names must match the slugs in data/curriculum.js)
 chNN-name/sN-name/          one section: index.html, visual.js, questions.js
 test/check-questions.js     checks every question generator
+test/check-links.js         checks that built sections exist under the folder names the site links to
 BLUEPRINT.md                page template, definition of done, full section list
 ```
 

@@ -3,7 +3,7 @@
    Sections: "Title" (both tiers), "Title|H" (Higher only), "Title|F" (Foundation only).
    BUILT lists finished sections as "chapter.position" (position counts every entry, starting at 1). */
 (function (g) {
-  var BUILT = ['1.1', '1.2', '1.3'];
+  var BUILT = ['1.1', '1.2', '1.3', '2.1', '2.2', '2.3', '10.1', '10.2', '10.3'];
 
   var STRANDS = [
     { id: 'number', name: 'Number' },

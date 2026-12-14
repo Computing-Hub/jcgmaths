@@ -35,13 +35,13 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Order of operations
   - [x] Inverse operations
 - **2 Whole number theory**
-  - [ ] Review of number properties
-  - [ ] Prime numbers and prime factors
-  - [ ] Multiples and factors
+  - [x] Review of number properties
+  - [x] Prime numbers and prime factors
+  - [x] Multiples and factors
 - **10 Fractions**
-  - [ ] Equivalent fractions
-  - [ ] Operations with fractions
-  - [ ] Fractions of quantities
+  - [x] Equivalent fractions
+  - [x] Operations with fractions
+  - [x] Fractions of quantities
 - **11 Decimals**
   - [ ] Decimals and fractions
   - [ ] Calculating with decimals

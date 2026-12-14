@@ -279,3 +279,61 @@ table.grid th { background: var(--teal-soft); }
 .ctl select { font: 600 1rem var(--body); padding: .45rem .5rem; border-radius: 9px; border: 1.5px solid var(--ink); background: #fff; color: var(--ink); width: 100%; }
 .pairs { display: grid; gap: .5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); margin: .6rem 0 0; padding: 0; list-style: none; }
 .pairs li { background: var(--teal-soft); border-radius: 10px; padding: .5rem .8rem; font-family: var(--mono); font-weight: 700; text-align: center; }
+
+/* chips (toggle buttons and small choices) */
+.chip-row { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: .2rem 0 .8rem; }
+.chip { font: 600 .9rem var(--body); padding: .4rem .8rem; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--card); color: var(--ink); cursor: pointer; touch-action: manipulation; }
+.chip[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.chip:hover { background: var(--gold); color: var(--ink); }
+
+/* chapter 2: number grid, factor rectangles, factor tree, Venn, multiples */
+.grid100 { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; margin: .8rem auto 0; max-width: 30rem; }
+.g-cell { aspect-ratio: 1; display: grid; place-items: center; font: 600 clamp(.62rem, 2.6vw, .9rem) var(--mono); border-radius: 6px; background: var(--paper); border: 1px solid var(--line); color: var(--muted); }
+.g-cell.on { background: var(--teal); border-color: var(--teal); color: #fff; font-weight: 800; }
+.rects { display: flex; flex-wrap: wrap; gap: .8rem; align-items: flex-end; justify-content: center; margin-top: .8rem; min-height: 6rem; }
+.rect-card { text-align: center; max-width: 100%; }
+.rect-card svg { max-width: 100%; height: auto; }
+.rect-label { font: 700 .9rem var(--mono); margin: .2rem 0 0; }
+.tile { fill: var(--teal); }
+.tile-sq { fill: var(--gold); stroke: var(--ink); stroke-width: .6; }
+.tree-stage { display: flex; justify-content: center; overflow-x: auto; padding: 1rem 0 .4rem; }
+.tnode { display: flex; flex-direction: column; align-items: center; }
+.tkids { display: flex; gap: .5rem; margin-top: 1.1rem; position: relative; align-items: flex-start; }
+.tkids::before { content: ""; position: absolute; top: -.75rem; left: 25%; right: 25%; border-top: 2px solid var(--ink); }
+.tkids > .tnode { position: relative; flex: 1 0 auto; }
+.tkids > .tnode::before { content: ""; position: absolute; top: -.75rem; height: .75rem; border-left: 2px solid var(--ink); }
+.tnode > .tval::before { content: none; }
+.tkids::after { content: ""; position: absolute; top: -1.1rem; left: 50%; height: .35rem; border-left: 2px solid var(--ink); }
+.tval { font: 800 1.1rem var(--mono); min-width: 2.5rem; padding: .35rem .5rem; text-align: center; border-radius: 9px; border: 2px solid var(--line); background: var(--paper); color: var(--ink); }
+.tsplit { border: 2px dashed var(--coral); background: var(--coral-soft); cursor: pointer; touch-action: manipulation; }
+.tsplit.topen { border-style: solid; background: var(--gold); border-color: var(--ink); }
+.tprime { border-radius: 50%; border-color: var(--teal); background: var(--teal); color: #fff; min-width: 2.4rem; }
+.tree-chooser { justify-content: center; min-height: 2.4rem; }
+.chooser-label { font-weight: 600; font-size: .9rem; }
+.venn-svg { width: 100%; max-width: 26rem; height: auto; display: block; margin: .6rem auto 0; }
+.venn-a { fill: rgba(15, 118, 110, .16); stroke: var(--teal); stroke-width: 2.5; }
+.venn-b { fill: rgba(210, 71, 42, .14); stroke: var(--coral); stroke-width: 2.5; }
+.venn-title { font: 800 18px var(--mono); text-anchor: middle; fill: var(--ink); }
+.venn-num { font: 800 20px var(--mono); text-anchor: middle; dominant-baseline: middle; fill: var(--ink); }
+.venn-mid { fill: var(--plum); }
+.mult-rows { display: grid; gap: .5rem; margin-top: .8rem; }
+.mult-row { display: flex; gap: .3rem; align-items: center; overflow-x: auto; padding-bottom: .2rem; }
+.mult-head { font: 800 .95rem var(--mono); min-width: 2.6rem; color: var(--muted); }
+.mult-chip { flex: 0 0 auto; min-width: 2.3rem; text-align: center; font: 700 .95rem var(--mono); padding: .3rem .35rem; border-radius: 8px; background: var(--paper); border: 1.5px solid var(--line); }
+.mult-chip.hit { background: var(--gold); border-color: var(--ink); }
+
+/* chapter 10: fraction layout and bars */
+.frac { font-size: .95em; line-height: 1.15; margin: 0 .12em; }
+.mixed { white-space: nowrap; font-family: var(--mono); }
+.qtext .frac, .choice .frac, .dot-title .frac { font-weight: 700; }
+.bar-svg { width: 100%; height: auto; display: block; margin: .5rem 0; }
+.bar-part { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+.bar-part.fill-a { fill: var(--teal); }
+.bar-part.fill-b { fill: var(--gold); }
+.bar-part.fill-both { fill: var(--plum); }
+.bar-sub { stroke: rgba(28, 36, 52, .35); stroke-width: 1; stroke-dasharray: 3 3; }
+.bar-text { font: 700 13px var(--mono); text-anchor: middle; dominant-baseline: middle; fill: var(--ink); }
+.bar-text.on-fill { fill: #fff; }
+.bar-label { font: 700 1.25rem var(--mono); text-align: center; margin: .6rem 0 0; }
+.bar-label strong { color: var(--teal); }
+.bar-caption { font: 700 .8rem var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: .9rem 0 0; }

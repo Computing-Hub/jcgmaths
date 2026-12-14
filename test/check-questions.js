@@ -23,6 +23,11 @@ for (const file of files) {
           if (!Number.isFinite(q.answer)) problem = 'answer not finite';
           else if (!last.includes(fmt(q.answer)) && !last.includes(String(Math.abs(q.answer)))) problem = 'last step lacks answer ' + q.answer + ': ' + last;
           else if (q.hint && typeof q.hint(q.answer + 1) === 'undefined') problem = 'hint returned undefined';
+        } else if (q.kind === 'fraction') {
+          const g = (a, b) => b ? g(b, a % b) : Math.abs(a);
+          if (!Number.isInteger(q.answer.n) || !Number.isInteger(q.answer.d) || q.answer.d <= 0) problem = 'bad fraction answer';
+          else if (g(q.answer.n, q.answer.d) !== 1) problem = 'fraction answer not in simplest form ' + q.answer.n + '/' + q.answer.d;
+          else if (!last.includes(String(Math.abs(q.answer.n)))) problem = 'last step lacks answer';
         } else if (q.kind === 'choice') {
           if (!(q.answer >= 0 && q.answer < q.choices.length)) problem = 'answer index out of range';
           else if (new Set(q.choices).size !== q.choices.length) problem = 'duplicate choices';

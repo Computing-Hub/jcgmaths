@@ -225,6 +225,17 @@
     return /^-?(\d+\.?\d*|\.\d+)$/.test(s) ? Number(s) : NaN;
   }
   function sameNumber(a, b) { return Math.abs(a - b) < 1e-9; }
+  // Accepts 3/4, -3/4, 7 and mixed numbers typed with a space: 1 3/4. Returns { n, d } or null.
+  function parseFraction(str) {
+    var s = String(str).replace(/−/g, '-').replace(/\s+/g, ' ').trim();
+    var m = s.match(/^(-?)(\d+) (\d+)\/(\d+)$/);
+    if (m) return Number(m[4]) === 0 ? null : { n: (m[1] ? -1 : 1) * (Number(m[2]) * Number(m[4]) + Number(m[3])), d: Number(m[4]), mixed: true };
+    m = s.match(/^(-?\d+)\/(\d+)$/);
+    if (m) return Number(m[2]) === 0 ? null : { n: Number(m[1]), d: Number(m[2]) };
+    m = s.match(/^-?\d+$/);
+    return m ? { n: Number(s), d: 1 } : null;
+  }
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
 
   /* ---------- practice runner ---------- */
   /* bands: [{ id, label, ao, blurb, gens: [fn(tier, rnd) -> question] }]
@@ -346,6 +357,33 @@
         ]);
         form.addEventListener('submit', function (e) {
           e.preventDefault();
+          if (q.kind === 'fraction') {
+            var fr = parseFraction(input.value);
+            if (!fr) {
+              feedback.className = 'feedback bad';
+              feedback.textContent = 'Type a fraction like 3/4. For a mixed number leave a space: 1 3/4.';
+              return;
+            }
+            if (q.mixed && !fr.mixed && fr.d !== 1) {
+              feedback.className = 'feedback bad';
+              feedback.textContent = 'Give your answer as a mixed number: the whole number, a space, then the fraction. For example 2 1/3.';
+              return;
+            }
+            if (q.improper && fr.mixed) {
+              feedback.className = 'feedback bad';
+              feedback.textContent = 'Give your answer as an improper fraction, for example 7/3.';
+              return;
+            }
+            var equal = fr.n * q.answer.d === q.answer.n * fr.d;
+            if (equal && q.simplest !== false && gcd(fr.n, fr.d) !== 1) {
+              attempts++;
+              feedback.className = 'feedback bad';
+              feedback.innerHTML = '<strong>Nearly.</strong> Your fraction has the right value. Now simplify it fully.';
+              return;
+            }
+            mark(equal, fr.n / fr.d);
+            return;
+          }
           var v = parseAnswer(input.value);
           if (isNaN(v)) {
             feedback.className = 'feedback bad';
@@ -355,7 +393,7 @@
           mark(sameNumber(v, q.answer), v);
         });
         card.appendChild(form);
-        card.appendChild(keypad(input, form));
+        card.appendChild(keypad(input, form, q.kind === 'fraction'));
       }
 
       card.appendChild(feedback);
@@ -386,15 +424,15 @@
   }
 
   /* ---------- on-screen maths keypad ---------- */
-  function keypad(input, form) {
-    var keys = ['7', '8', '9', '⌫', '4', '5', '6', '−', '1', '2', '3', '/', '0', '.'];
+  function keypad(input, form, forFractions) {
+    var keys = ['7', '8', '9', '⌫', '4', '5', '6', '−', '1', '2', '3', '/', '0', forFractions ? 'space' : '.'];
     var pad = el('div', { class: 'keypad', 'aria-label': 'Number keypad' });
     keys.forEach(function (k) {
       pad.appendChild(el('button', {
         type: 'button', text: k, 'aria-label': k === '⌫' ? 'Delete' : k === '−' ? 'Minus' : k,
         onclick: function () {
           if (k === '⌫') input.value = input.value.slice(0, -1);
-          else input.value += k;
+          else input.value += k === 'space' ? ' ' : k;
           input.focus();
         }
       }));
@@ -454,7 +492,26 @@
     }
   }
 
+  /* ---------- helpers for section visuals ---------- */
+  // A labelled range slider. onChange is called after the value updates.
+  function slider(label, min, max, value, onChange, format) {
+    var wrap = el('label', { class: 'ctl' }), cap = el('span', { class: 'ctl-cap' });
+    var range = el('input', { type: 'range', min: min, max: max, step: 1 });
+    range.value = value;
+    function paint() { cap.innerHTML = label + ' <strong>' + (format ? format(Number(range.value)) : range.value) + '</strong>'; }
+    range.addEventListener('input', function () { paint(); onChange(Number(range.value)); });
+    paint(); wrap.appendChild(cap); wrap.appendChild(range);
+    wrap.set = function (v) { range.value = v; paint(); };
+    return wrap;
+  }
+  function svgEl(tag, attrs) {
+    var n = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+    return n;
+  }
+
   window.Engine = {
+    slider: slider, svg: svgEl, parseFraction: parseFraction,
     shell: shell, renderHome: renderHome, renderChapter: renderChapter, section: section,
     stepper: stepper, parseAnswer: parseAnswer, onTier: onTier,
     getTier: function () { return tier; }, el: el
