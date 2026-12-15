@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cumulative frequency curves and histograms | GCSE Maths</title>
+<meta name="description" content="Cumulative frequency graphs, median and quartiles, and histograms with frequency density.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Cumulative frequency curves and histograms</h1>
+  <p class="lead">Draw and read cumulative frequency graphs, find quartiles, and use frequency density in histograms.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>The middle runner</h2>
+      <p>80 people run a race, and their times are recorded only in groups: 20 to 30 minutes, 30 to 40 minutes and so on.</p>
+      <p>How can you estimate the time of the runner who finished exactly halfway down the field?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Keep a running total of how many had finished by the end of each group, and plot those totals against time. The 40th runner is halfway, so read across from 40 on the running-total axis to the graph and down to the time. That time is an estimate of the median.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Reading the running total</h3>
+      <p>Choose what to read from the graph.</p>
+      <div id="cumfreq"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Cumulative frequency</h4><p>A running total of the frequencies. Plot each value at the upper end of its class.</p></div>
+        <div class="rule"><h4>Median and quartiles</h4><p>Read across from <span class="calcline"><span class="frac"><span>1</span><span>2</span></span><i>n</i></span>, <span class="calcline"><span class="frac"><span>1</span><span>4</span></span><i>n</i></span> and <span class="calcline"><span class="frac"><span>3</span><span>4</span></span><i>n</i></span> on the cumulative frequency axis.</p></div>
+        <div class="rule"><h4>Interquartile range</h4><p>Upper quartile − lower quartile. It measures the spread of the middle half.</p></div>
+        <div class="rule"><h4>Histogram</h4><p>Frequency density = frequency ÷ class width. The area of each bar is its frequency.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> In a histogram with unequal class widths, the tallest bar is not always the class with the most data. Compare areas, not heights.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>cumulative frequency</strong>: the total frequency up to a given value</li>
+        <li><strong>quartiles</strong>: the values a quarter and three quarters of the way through the data</li>
+        <li><strong>frequency density</strong>: frequency divided by class width</li>
+        <li><strong>class width</strong>: the size of a group, upper bound minus lower bound</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a running total</h3>
+      <p class="q">The frequencies for five classes are 6, 14, 28, 20 and 12. Find the cumulative frequencies.</p>
+      <ol data-steps>
+        <li><span class="calcline">6, 6 + 14, 20 + 28, 48 + 20, 68 + 12</span></li>
+        <li><strong>6, 20, 48, 68, 80</strong><span class="why">The last one is the total.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: where to read</h3>
+      <p class="q">There are 80 values. Where on the cumulative frequency axis do you read the median and the quartiles?</p>
+      <ol data-steps>
+        <li>Median: <span class="calcline">80 ÷ 2 = 40</span></li>
+        <li>Lower quartile: <span class="calcline">80 ÷ 4 = 20</span>. Upper quartile: <span class="calcline">3 × 20 = 60</span>.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: frequency density</h3>
+      <p class="q">The class <span class="calcline">20 < <i>x</i> ≤ 40</span> has a frequency of 30. Find its frequency density.</p>
+      <ol data-steps>
+        <li><span class="calcline">40 − 20 = 20</span><span class="why">The class width.</span></li>
+        <li><span class="calcline">30 ÷ 20</span> = <strong>1.5</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: frequency from a bar</h3>
+      <p class="q">A histogram bar goes from 50 to 75 and has a height of 0.8. Find the frequency.</p>
+      <ol data-steps>
+        <li><span class="calcline">25 × 0.8</span><span class="why">Width × height.</span></li>
+        <li><strong>20</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>The times of 80 runners have frequencies 6, 14, 28, 20 and 12 for the classes 0–10, 10–20, 20–30, 30–40 and 40–50 minutes. How many runners took 30 minutes or less? <span class="marks">[1]</span></li>
+        <li>How many runners took more than 30 minutes? <span class="marks">[1]</span></li>
+        <li>A histogram is drawn. Work out the frequency density for the 20–30 minute class. <span class="marks">[2]</span></li>
+        <li>The classes 30–40 and 40–50 are combined into one class, 30–50. Work out its frequency density. <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline">6 + 14 + 28</span> = <strong>48</strong><span class="why">1 mark.</span></li>
+        <li>(b) <span class="calcline">80 − 48</span> = <strong>32</strong><span class="why">1 mark.</span></li>
+        <li>(c) <span class="calcline">28 ÷ 10</span><span class="why">1 method mark.</span></li>
+        <li>(c) <strong>2.8</strong><span class="why">1 accuracy mark.</span></li>
+        <li>(d) <span class="calcline">20 + 12 = 32</span> and width 20<span class="why">1 method mark.</span></li>
+        <li>(d) <span class="calcline">32 ÷ 20</span> = <strong>1.6</strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can work out cumulative frequencies.</li>
+      <li>I can read the median and quartiles from a cumulative frequency graph.</li>
+      <li>I can find the interquartile range.</li>
+      <li>I can use frequency density to draw and read a histogram.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 37, pos: 4, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

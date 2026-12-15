@@ -235,12 +235,12 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
 ### Statistics
 
 - **37 (F35) Collecting and displaying data**
-  - [ ] Populations and samples
-  - [ ] Tables and graphs
-  - [ ] Pie charts
-  - [ ] Cumulative frequency curves and histograms (H)
-  - [ ] Line graphs for time-series data
+  - [x] Populations and samples
+  - [x] Tables and graphs
+  - [x] Pie charts
+  - [x] Cumulative frequency curves and histograms (H)
+  - [x] Line graphs for time-series data
 - **38 (F36) Analysing data**
-  - [ ] Summary statistics
-  - [ ] Misleading graphs
-  - [ ] Scatter diagrams
+  - [x] Summary statistics
+  - [x] Misleading graphs
+  - [x] Scatter diagrams
