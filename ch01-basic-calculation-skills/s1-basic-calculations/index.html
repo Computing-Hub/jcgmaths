@@ -157,23 +157,21 @@
     </div>
 
     <div class="panel worked">
-      <h3>Example 6: long division</h3>
+      <h3>Example 6: long division with the bus stop</h3>
       <p class="q">Work out <span class="calcline">884 ÷ 26</span></p>
       <ol data-steps>
-        <li>Dividing by a two-digit number is easier with the multiples written down first: <span class="calcline">26, 52, 78, 104, 130</span><span class="why">Keep adding 26. You will read every answer you need from this list.</span></li>
-        <li>Set it out like short division. 26 does not go into 8, so look at the first two digits: how many 26s in 88? <strong>3</strong>, because <span class="calcline">26 × 3 = 78</span> and 104 is too big. Write the 3 above the second 8 and write 78 underneath.
-          <table class="division" role="img" aria-label="Long division layout for 884 divided by 26"><tr><td></td><td class="ans"></td><td class="ans">3</td><td class="ans"></td><td></td></tr><tr><td class="dvsr">26</td><td class="top bar">8</td><td class="top">8</td><td class="top">4</td><td></td></tr><tr><td></td><td class="sub">7</td><td class="sub">8</td><td></td><td class="note">26 × 3</td></tr></table>
-          <span class="why">The 3 goes above the last digit you used, so it lands in the tens column.</span></li>
-        <li>Subtract to find what is left over: <span class="calcline">88 − 78 = 10</span>
-          <table class="division" role="img" aria-label="Long division layout for 884 divided by 26"><tr><td></td><td class="ans"></td><td class="ans">3</td><td class="ans"></td><td></td></tr><tr><td class="dvsr">26</td><td class="top bar">8</td><td class="top">8</td><td class="top">4</td><td></td></tr><tr><td></td><td class="sub">7</td><td class="sub">8</td><td></td><td class="note">26 × 3</td></tr><tr><td></td><td>1</td><td>0</td><td></td><td class="note">88 − 78</td></tr></table>
-          <span class="why">In long division you write the subtraction out instead of carrying a small digit. That is the only real difference from short division.</span></li>
-        <li>Bring down the next digit, the 4, to make 104.
-          <table class="division" role="img" aria-label="Long division layout for 884 divided by 26"><tr><td></td><td class="ans"></td><td class="ans">3</td><td class="ans"></td><td></td></tr><tr><td class="dvsr">26</td><td class="top bar">8</td><td class="top">8</td><td class="top">4</td><td></td></tr><tr><td></td><td class="sub">7</td><td class="sub">8</td><td></td><td class="note">26 × 3</td></tr><tr><td></td><td>1</td><td>0</td><td>4</td><td class="note">bring down the 4</td></tr></table></li>
-        <li>How many 26s in 104? Exactly <strong>4</strong>, from the list. Write the 4 above the 4 and write 104 underneath.
-          <table class="division" role="img" aria-label="Long division layout for 884 divided by 26"><tr><td></td><td class="ans"></td><td class="ans">3</td><td class="ans">4</td><td></td></tr><tr><td class="dvsr">26</td><td class="top bar">8</td><td class="top">8</td><td class="top">4</td><td></td></tr><tr><td></td><td class="sub">7</td><td class="sub">8</td><td></td><td class="note">26 × 3</td></tr><tr><td></td><td>1</td><td>0</td><td>4</td><td class="note">bring down the 4</td></tr><tr><td></td><td class="sub">1</td><td class="sub">0</td><td class="sub">4</td><td class="note">26 × 4</td></tr></table></li>
-        <li>Subtract: <span class="calcline">104 − 104 = 0</span>. There are no more digits to bring down, so the division is finished.
-          <table class="division" role="img" aria-label="Long division layout for 884 divided by 26"><tr><td></td><td class="ans"></td><td class="ans">3</td><td class="ans">4</td><td></td></tr><tr><td class="dvsr">26</td><td class="top bar">8</td><td class="top">8</td><td class="top">4</td><td></td></tr><tr><td></td><td class="sub">7</td><td class="sub">8</td><td></td><td class="note">26 × 3</td></tr><tr><td></td><td>1</td><td>0</td><td>4</td><td class="note">bring down the 4</td></tr><tr><td></td><td class="sub">1</td><td class="sub">0</td><td class="sub">4</td><td class="note">26 × 4</td></tr><tr><td></td><td></td><td></td><td>0</td><td class="note">nothing left over</td></tr></table></li>
-        <li><span class="calcline">884 ÷ 26 = <strong>34</strong></span>. Check with an estimate: <span class="calcline">900 ÷ 30 = 30</span>, so 34 is sensible.<span class="why">The steps repeat in a cycle: divide, multiply, subtract, bring down.</span></li>
+        <li>The bus stop works for a two-digit divisor too. First write down the multiples of 26: <span class="calcline">26, 52, 78, 104, 130</span><span class="why">Keep adding 26. You will read every answer you need from this list.</span></li>
+        <li>Set it out exactly as before, with 26 outside and 884 under the bus stop.
+          <table class="division" role="img" aria-label="Bus stop layout for 884 divided by 26"><tr><td></td><td class="ans"></td><td class="ans"></td><td class="ans"></td></tr><tr><td class="dvsr">26</td><td class="top bar">8</td><td class="top">8</td><td class="top">4</td></tr></table></li>
+        <li>How many 26s in 8? <strong>0</strong>, because 26 is bigger than 8. Write 0 above the 8 and carry the whole 8 in front of the next digit, making 88.
+          <table class="division" role="img" aria-label="Bus stop layout for 884 divided by 26"><tr><td></td><td class="ans">0</td><td class="ans"></td><td class="ans"></td></tr><tr><td class="dvsr">26</td><td class="top bar">8</td><td class="top"><sup>8</sup>8</td><td class="top">4</td></tr></table>
+          <span class="why">Writing the 0 keeps every answer digit in the right column.</span></li>
+        <li>How many 26s in 88? <strong>3</strong>, because <span class="calcline">26 × 3 = 78</span> and 104 is too big. That leaves <span class="calcline">88 − 78 = 10</span>. Write the 3 above and carry the 10 in front of the 4, making 104.
+          <table class="division" role="img" aria-label="Bus stop layout for 884 divided by 26"><tr><td></td><td class="ans">0</td><td class="ans">3</td><td class="ans"></td></tr><tr><td class="dvsr">26</td><td class="top bar">8</td><td class="top"><sup>8</sup>8</td><td class="top"><sup>10</sup>4</td></tr></table>
+          <span class="why">The carry can be a two-digit number. Do the subtraction at the side if you need to.</span></li>
+        <li>How many 26s in 104? Exactly <strong>4</strong>, from the list, with nothing left over.
+          <table class="division" role="img" aria-label="Bus stop layout for 884 divided by 26"><tr><td></td><td class="ans">0</td><td class="ans">3</td><td class="ans">4</td></tr><tr><td class="dvsr">26</td><td class="top bar">8</td><td class="top"><sup>8</sup>8</td><td class="top"><sup>10</sup>4</td></tr></table></li>
+        <li><span class="calcline">884 ÷ 26 = <strong>34</strong></span>. The 0 at the front is not needed. Check with an estimate: <span class="calcline">900 ÷ 30 = 30</span>, so 34 is sensible.<span class="why">It is the same routine as Example 5: divide, write the answer on top, carry what is left over.</span></li>
       </ol>
     </div>
   </section>
