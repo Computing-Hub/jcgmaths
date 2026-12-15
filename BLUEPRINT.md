@@ -112,9 +112,9 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Exponential functions (H)
   - [x] Circles and their equations (H)
 - **39 (F37) Interpreting graphs**
-  - [ ] Graphs of real-world contexts
-  - [ ] Gradients
-  - [ ] Areas under graphs (H)
+  - [x] Graphs of real-world contexts
+  - [x] Gradients
+  - [x] Areas under graphs (H)
 - **40 (F38) Algebraic inequalities**
   - [x] Expressing inequalities
   - [x] Number lines
@@ -123,10 +123,10 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Solving quadratic inequalities (H)
   - [x] Graphing linear inequalities (H)
 - **41 (Higher only) Transformations of curves and their equations**
-  - [ ] Quadratic functions and parabolas
-  - [ ] Trigonometric functions
-  - [ ] Other functions
-  - [ ] Translation and reflection problems
+  - [x] Quadratic functions and parabolas
+  - [x] Trigonometric functions
+  - [x] Other functions
+  - [x] Translation and reflection problems
 
 ### Ratio, proportion and rates of change
 
