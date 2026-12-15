@@ -47,6 +47,16 @@
       <div id="numberline"></div>
     </div>
     <div class="panel">
+      <h3>Multiplying: splitting a rectangle</h3>
+      <p>Change the two numbers. Each one is split into tens and ones, and the four small areas add up to the answer.</p>
+      <div id="gridmethod"></div>
+    </div>
+    <div class="panel">
+      <h3>Dividing: the bus stop, one step at a time</h3>
+      <p>Choose a number and what to divide it by, then press “Next step” to see each digit dealt with in turn.</p>
+      <div id="busstop"></div>
+    </div>
+    <div class="panel">
       <h3>Why is negative × negative positive?</h3>
       <p>Choose a number to multiply by. Read the answers from left to right and look at how they change each time.</p>
       <div id="pattern"></div>
@@ -74,6 +84,26 @@
           <p>Same signs give a positive answer: <span class="calcline">(−4) × (−2) = 8</span><br>Different signs give a negative answer: <span class="calcline">12 ÷ (−3) = −4</span></p>
         </div>
       </div>
+      <div class="rules">
+        <div class="rule">
+          <h4>Multiplying on paper: the grid</h4>
+          <p>Split each number into tens and ones, multiply every part by every part, then add: <span class="calcline">34 × 23 = 600 + 90 + 80 + 12 = 782</span><br>It works because multiplying is finding the area of a rectangle, and the rectangle can be cut into smaller ones.</p>
+        </div>
+        <div class="rule">
+          <h4>Dividing on paper: the bus stop</h4>
+          <p>Work from the left, one digit at a time. Write how many times the divisor goes in on top, and carry what is left over in front of the next digit.<br>Anything left over at the end is the remainder: <span class="calcline">47 ÷ 5 = 9 remainder 2</span></p>
+        </div>
+      </div>
+      <div class="rules">
+        <div class="rule">
+          <h4>Multiplying and dividing undo each other</h4>
+          <p><span class="calcline">136 × 7 = 952</span>, so <span class="calcline">952 ÷ 7 = 136</span>. Use one to check the other.</p>
+        </div>
+        <div class="rule">
+          <h4>Estimate first</h4>
+          <p>Round each number to one significant figure: <span class="calcline">34 × 23 ≈ 30 × 20 = 600</span>. If your answer is nowhere near, look for a slip.</p>
+        </div>
+      </div>
       <div class="watch">
         <strong>Watch out.</strong> “Two negatives make a positive” is not true for <span class="calcline">−3 − 5</span>. You start at −3 and move 5 further left, so the answer is −8. The saying only works for multiplying, dividing, or subtracting a negative.
       </div>
@@ -84,6 +114,8 @@
         <li><strong>difference</strong>: result of subtracting</li>
         <li><strong>product</strong>: result of multiplying</li>
         <li><strong>quotient</strong>: result of dividing</li>
+        <li><strong>divisor</strong>: the number you divide by</li>
+        <li><strong>remainder</strong>: what is left over when a division is not exact</li>
       </ul>
     </div>
   </section>
@@ -226,9 +258,11 @@
 <script src="../../data/curriculum.js"></script>
 <script src="../../engine/rnd.js"></script>
 <script src="../../engine/schema.js"></script>
+<script src="../../engine/qhelp.js"></script>
 <script src="../../engine/engine.js"></script>
 <script src="questions.js"></script>
 <script src="visual.js"></script>
+<script src="visual2.js"></script>
 <script>Engine.section({ chapter: 1, pos: 1, bands: window.SECTION_BANDS });</script>
 </body>
 </html>
