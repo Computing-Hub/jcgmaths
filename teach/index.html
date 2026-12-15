@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<title>Teacher tools | GCSE Maths</title>
+<meta name="description" content="Build a board starter or a printable worksheet with mark scheme and worked solutions from any section of the site.">
+<link rel="stylesheet" href="../engine/site.css">
+</head>
+<body class="teach">
+<main>
+  <div id="teach"></div>
+</main>
+<script src="../data/curriculum.js"></script>
+<script src="../engine/rnd.js"></script>
+<script src="../engine/schema.js"></script>
+<script src="../engine/qhelp.js"></script>
+<script src="../engine/engine.js"></script>
+<script src="teach.js"></script>
+<script>Engine.shell([{ text: 'Teacher tools' }]); Teach.start(document.getElementById('teach'));</script>
+</body>
+</html>

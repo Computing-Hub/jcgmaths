@@ -19,6 +19,9 @@ Free, interactive OCR GCSE Mathematics (J560) site for both tiers. Chapter and s
 - At least three generators per page, covering all three bands
 - `node test/check-questions.js <questions.js>` passes (2,000 seeds per generator per tier)
 - `node test/check-links.js` passes (folder names match the links)
+- Generators take all their randomness from the seeded helper, never `Math.random`, so a set code rebuilds the question
+- Wrong options in multiple choice come from named mistakes, each with its own hint, not from answer ± 1
+- Numbers are chosen so answers come out clean unless rounding is the point
 - Common misconceptions each have a targeted hint or question
 - Higher-only parts use the `h-only` class
 - Works on a phone (no sideways scroll) and with a keyboard

@@ -1,7 +1,7 @@
 /* Shared engine for every page: page shell, tier switch, home and chapter
    listings, step-by-step reveals, the practice runner with walkthroughs,
    the maths keypad, answer checking and on-device progress.
-   Pages load data/curriculum.js and engine/rnd.js before this file. */
+   Pages load data/curriculum.js, engine/rnd.js and engine/schema.js before this file. */
 (function () {
   'use strict';
 
@@ -21,7 +21,10 @@
   };
 
   /* ---------- tier ---------- */
+  var PARAMS = new URLSearchParams(location.search);
   var tier = store.get('tier', 'F') === 'H' ? 'H' : 'F';
+  // A shared link can carry the tier, so everyone who opens it sees the same questions.
+  if (PARAMS.get('tier') === 'F' || PARAMS.get('tier') === 'H') { tier = PARAMS.get('tier'); store.set('tier', tier); }
   var tierListeners = [];
   function setTier(t) {
     tier = t;
@@ -55,6 +58,11 @@
   function sectionUrl(ch, sec) { return ROOT + ch.slug + '/' + sec.slug + '/index.html'; }
   function hasBuilt(ch) { return ch.sections.some(function (s) { return s.built; }); }
   function progressKey(ch, sec) { return 'p:' + ch.n + '.' + sec.pos; }
+  function gradeText(sec) {
+    var g = sec.grade;
+    return g ? (g[0] === g[1] ? 'Grade ' + g[0] : 'Grades ' + g[0] + '–' + g[1]) : '';
+  }
+  var GRADE_NOTE = 'Approximate grade range for this section';
   function sectionSecured(ch, sec) {
     var p = store.get(progressKey(ch, sec), null);
     if (!p || !p.bands) return false;
@@ -63,7 +71,7 @@
   }
 
   /* ---------- page shell ---------- */
-  function shell(crumbs) {
+  function shell(crumbs, teachQuery) {
     var header = el('header', { class: 'site-header' });
     var brand = el('a', { class: 'brand', href: ROOT + 'index.html' }, [
       el('span', { class: 'brand-mark', 'aria-hidden': 'true', text: '∑' }),
@@ -92,7 +100,8 @@
     document.body.insertBefore(header, document.body.firstChild);
 
     document.body.appendChild(el('footer', { class: 'site-footer' }, [
-      el('p', { text: 'Follows the OCR GCSE (9–1) Mathematics J560 specification. An independent, free resource. Progress is saved on this device only.' })
+      el('p', { text: 'Follows the OCR GCSE (9–1) Mathematics J560 specification. An independent, free resource. Progress is saved on this device only.' }),
+      el('p', null, [el('a', { href: ROOT + 'teach/index.html' + (teachQuery || ''), text: 'Teacher tools: board starters and printable worksheets' })])
     ]));
   }
 
@@ -173,7 +182,7 @@
       visibleSections(ch, tier).forEach(function (s) {
         var body = [
           el('span', { class: 'sec-no', text: chapterNo(ch, tier) + '.' + sectionNo(ch, s, tier) }),
-          el('span', { class: 'sec-title', text: s.title }),
+          el('span', { class: 'sec-title' }, [s.title, el('span', { class: 'sec-grade', title: GRADE_NOTE, text: gradeText(s) })]),
           el('span', { class: 'sec-state', text: s.built ? (sectionSecured(ch, s) ? 'Secured ✓' : 'Start') : 'Coming soon' })
         ];
         var li = el('li');
@@ -240,21 +249,52 @@
   /* ---------- practice runner ---------- */
   /* bands: [{ id, label, ao, blurb, gens: [fn(tier, rnd) -> question] }]
      question: { text, kind: 'number' | 'choice', answer, choices?, unit?, calc?, steps: [html], hint?(given) } */
-  function practice(root, bands, key) {
+  function practice(root, bands, key, ctx) {
     var saved = store.get(key, { bands: {} });
+    if (!saved.slips) saved.slips = {};
     var active = 0;
-    var q = null, attempts = 0, settled = false, genIndex = {};
+    var q = null, attempts = 0, settled = false, count = {};
+    // Every question comes from a set code, so a teacher or another student can
+    // open exactly the same question: ?set=4821&band=fluency&q=3
+    var setCode = parseInt(PARAMS.get('set'), 10);
+    if (!(setCode >= 1 && setCode <= 999999)) setCode = 1000 + Math.floor(Math.random() * 9000);
+    var secKey = ctx.ch.n * 100 + ctx.sec.pos;
 
     function bandState(id) {
       if (!saved.bands[id]) saved.bands[id] = { streak: 0, secured: false, done: 0 };
       return saved.bands[id];
     }
-    bands.forEach(function (b) { bandState(b.id); genIndex[b.id] = Math.floor(Math.random() * b.gens.length); });
+    bands.forEach(function (b, i) {
+      bandState(b.id); count[b.id] = 0;
+      if (b.id === PARAMS.get('band')) {
+        active = i;
+        var startAt = parseInt(PARAMS.get('q'), 10);
+        if (startAt >= 1 && startAt <= 100000) count[b.id] = startAt - 1;
+      }
+    });
     function persist() { store.set(key, saved); }
 
     var tabs = el('div', { class: 'tabs', role: 'tablist' });
     var card = el('div', { class: 'qcard' });
-    root.appendChild(tabs); root.appendChild(card);
+    var slipBox = el('details', { class: 'slips', hidden: '' });
+    root.appendChild(tabs); root.appendChild(card); root.appendChild(slipBox);
+
+    // Misconceptions this student has met in this section, most frequent first.
+    function drawSlips() {
+      var ids = Object.keys(saved.slips).sort(function (a, b) { return saved.slips[b].n - saved.slips[a].n; });
+      slipBox.hidden = !ids.length;
+      slipBox.innerHTML = '';
+      if (!ids.length) return;
+      slipBox.appendChild(el('summary', { text: 'Slips to watch (' + ids.length + ')' }));
+      slipBox.appendChild(el('p', { class: 'slips-note', text: 'Mistakes you have made in this section and what to do about each one. Saved on this device only.' }));
+      var ul = el('ul');
+      ids.slice(0, 5).forEach(function (id) {
+        var s = saved.slips[id];
+        ul.appendChild(el('li', null, [el('span', { class: 'slip-n', text: s.n + (s.n === 1 ? ' time' : ' times') }), el('span', { html: s.text })]));
+      });
+      slipBox.appendChild(ul);
+      slipBox.appendChild(el('button', { type: 'button', class: 'btn btn-quiet', text: 'Clear this list', onclick: function () { saved.slips = {}; persist(); drawSlips(); } }));
+    }
 
     function drawTabs() {
       tabs.innerHTML = '';
@@ -276,10 +316,10 @@
     }
 
     function newQuestion() {
-      var b = bands[active];
-      genIndex[b.id] = (genIndex[b.id] + 1) % b.gens.length;
-      var seed = Math.floor(Math.random() * 4294967296);
-      q = b.gens[genIndex[b.id]](tier, window.makeRnd(seed));
+      var b = bands[active], n = ++count[b.id];
+      var gen = b.gens[(window.makeRnd.derive(setCode, secKey, active) + n) % b.gens.length];
+      var seed = window.makeRnd.derive(setCode, secKey, active, n);
+      q = window.QSchema.describe(gen(tier, window.makeRnd(seed)), { ch: ctx.ch, sec: ctx.sec, band: b, gen: gen, tier: tier, seed: seed, set: setCode, n: n });
       attempts = 0; settled = false;
       drawQuestion();
     }
@@ -289,7 +329,12 @@
       card.innerHTML = '';
       card.appendChild(el('div', { class: 'qmeta' }, [
         el('span', { class: 'calc ' + (q.calc ? 'calc-yes' : 'calc-no'), text: q.calc ? 'Calculator allowed' : 'Non-calculator' }),
-        el('span', { class: 'qblurb', text: b.blurb })
+        el('span', { class: 'qblurb', text: b.blurb }),
+        el('a', {
+          class: 'setchip', title: 'Link to this exact question, to share or come back to',
+          href: '?set=' + setCode + '&band=' + b.id + '&q=' + q.meta.n + '&tier=' + tier + '#practice',
+          text: 'Set ' + setCode + ' · Q' + q.meta.n
+        })
       ]));
       card.appendChild(el('div', { class: 'qtext', html: q.text }));
 
@@ -326,6 +371,12 @@
           attempts++;
           if (!settled) { st.streak = 0; persist(); drawTabs(); }
           var hint = q.hint ? q.hint(given) : null;
+          if (hint) {
+            // A targeted hint means a known misconception: keep a tally for this student.
+            var slipId = q.meta.band + '/' + q.meta.gen, slip = saved.slips[slipId] || { n: 0 };
+            slip.n++; slip.text = hint;
+            saved.slips[slipId] = slip; persist(); drawSlips();
+          }
           feedback.className = 'feedback bad';
           feedback.innerHTML = '<strong>Not yet.</strong> ' + (hint || 'Have another look, or press “Show me how”.');
           if (attempts >= 2) showBtn.classList.add('btn-nudge');
@@ -424,7 +475,7 @@
       card.appendChild(actions);
     }
 
-    drawTabs(); newQuestion();
+    drawTabs(); newQuestion(); drawSlips();
     onTier(function () { newQuestion(); });
   }
 
@@ -469,21 +520,22 @@
   function section(opts) {
     var ch = chapterByN(opts.chapter);
     var sec = ch.sections[opts.pos - 1];
-    shell([{ text: ch.title, href: chapterUrl(ch) }, { text: sec.title }]);
+    shell([{ text: ch.title, href: chapterUrl(ch) }, { text: sec.title }], '?s=' + ch.n + '.' + sec.pos);
 
     var eyebrow = document.querySelector('[data-eyebrow]');
     function paintEyebrow() {
       if (!eyebrow) return;
       eyebrow.textContent = inTier(sec, tier) && chapterInTier(ch, tier)
-        ? 'Chapter ' + chapterNo(ch, tier) + ' · Section ' + sectionNo(ch, sec, tier)
+        ? 'Chapter ' + chapterNo(ch, tier) + ' · Section ' + sectionNo(ch, sec, tier) + (sec.grade ? ' · ' + gradeText(sec) : '')
         : 'Higher tier only';
+      if (sec.grade) eyebrow.title = GRADE_NOTE;
     }
     paintEyebrow(); onTier(paintEyebrow);
 
     initSteps(document);
     var key = progressKey(ch, sec);
     var pr = document.querySelector('[data-practice]');
-    if (pr && opts.bands) practice(pr, opts.bands, key);
+    if (pr && opts.bands) practice(pr, opts.bands, key, { ch: ch, sec: sec });
     initIcan(document, key);
 
     // previous / next built section in this chapter
@@ -551,6 +603,7 @@
     plot: plot, slider: slider, svg: svgEl, parseFraction: parseFraction,
     shell: shell, renderHome: renderHome, renderChapter: renderChapter, section: section,
     stepper: stepper, parseAnswer: parseAnswer, onTier: onTier,
-    getTier: function () { return tier; }, el: el
+    getTier: function () { return tier; }, el: el, setTier: setTier, root: ROOT,
+    inTier: inTier, chapterInTier: chapterInTier, chapterNo: chapterNo, sectionNo: sectionNo, gradeText: gradeText
   };
 })();

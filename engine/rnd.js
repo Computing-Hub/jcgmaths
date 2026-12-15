@@ -1,6 +1,8 @@
 /* Seeded random helper shared by the browser and the Node tests.
    makeRnd(seed) returns { int, nz, pick, shuffle, bool } so a question can be
-   rebuilt exactly from its seed. */
+   rebuilt exactly from its seed.
+   makeRnd.derive(a, b, ...) mixes whole numbers into one seed, so a set code
+   plus a section, band and question number always gives the same question. */
 (function (g) {
   function makeRnd(seed) {
     var a = seed >>> 0;
@@ -28,6 +30,15 @@
     };
     return r;
   }
+  makeRnd.derive = function () {
+    var h = 0x811c9dc5;
+    for (var i = 0; i < arguments.length; i++) {
+      var v = arguments[i] >>> 0;
+      for (var k = 0; k < 4; k++) { h ^= (v >>> (8 * k)) & 255; h = Math.imul(h, 16777619); }
+    }
+    h ^= h >>> 15; h = Math.imul(h, 0x2c1b3c6d); h ^= h >>> 12; h = Math.imul(h, 0x297a2d39); h ^= h >>> 15;
+    return h >>> 0;
+  };
   g.makeRnd = makeRnd;
   if (typeof module !== 'undefined') module.exports = makeRnd;
 })(typeof window !== 'undefined' ? window : globalThis);
