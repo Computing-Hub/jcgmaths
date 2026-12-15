@@ -502,3 +502,15 @@ body[data-view="board"] main { max-width: 110rem; }
 .more-practice .ext { color: var(--muted); }
 .more-credit { font-size: .82rem; color: var(--muted); margin: .6rem 0 0; }
 @media print { .more-practice { display: none; } }
+
+/* Written division layouts in worked examples */
+table.division { width: auto; border-collapse: collapse; margin: .6rem 0 .3rem; font-family: var(--mono); font-size: 1.15rem; line-height: 1.5; }
+table.division td { width: 1.6em; min-width: 1.6em; padding: 0 .2em; text-align: center; border: 0; background: none; border-radius: 0; }
+table.division td.note, table.division td.dvsr { width: auto; }
+table.division td.dvsr { text-align: right; padding-right: .45em; }
+table.division td.top { border-top: 2px solid var(--ink, #1d2733); }
+table.division td.bar { border-left: 2px solid var(--ink, #1d2733); border-top-left-radius: 0; }
+table.division td.sub { border-bottom: 2px solid var(--ink, #1d2733); }
+table.division td.ans { font-weight: 700; color: var(--teal); }
+table.division td.note { text-align: left; padding-left: .9em; font-size: .8rem; color: var(--muted, #5b6672); white-space: nowrap; }
+table.division sup { font-size: .6em; color: var(--coral, #d2472a); font-weight: 700; margin-right: .05em; }
