@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factors in more detail | GCSE Maths</title>
+<meta name="description" content="Factors explained step by step: factor pairs, a systematic method, common factors and the highest common factor, with an interactive factor finder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow">Review of number properties · in more detail</p>
+  <h1>Factors</h1>
+  <p class="lead">What a factor is, how to find every factor of a number without missing any, and how to find common factors.</p>
+
+  <section class="part" id="meaning">
+    <h2><span class="part-no">1</span>What it means</h2>
+    <div class="panel">
+      <p>A <strong>factor</strong> of a number divides into it exactly, with no remainder. 3 is a factor of 12 because 12 ÷ 3 = 4. 5 is not a factor of 12 because 12 ÷ 5 leaves a remainder of 2.</p>
+      <p>Factors come in <strong>pairs</strong> that multiply to make the number: 3 × 4 = 12, so 3 and 4 are both factors. Every number has 1 and itself as a factor pair.</p>
+      <p>A factor that two numbers share is a <strong>common factor</strong>. The biggest one is the <strong>highest common factor</strong> (HCF). It is the largest number that divides into both.</p>
+    </div>
+  </section>
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Finding every factor, in order</h3>
+      <p>Choose a number, then try dividing by 1, 2, 3, … Each exact division gives a pair.</p>
+      <div id="x-factors"></div>
+    </div>
+  </section>
+
+  <section class="part" id="how">
+    <h2><span class="part-no">3</span>How to do it</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Work in pairs</h4><p>Try 1, 2, 3, … in order. Each time the division is exact, write down both numbers.</p></div>
+        <div class="rule"><h4>When to stop</h4><p>Stop when the number you are trying, multiplied by itself, is bigger than your number. After that the pairs just repeat.</p></div>
+        <div class="rule"><h4>Write them in order</h4><p>List the factors from smallest to largest, so you can see none are missing: <span class="calcline">1, 2, 3, 4, 6, 8, 12, 24</span></p></div>
+        <div class="rule"><h4>Highest common factor</h4><p>List the factors of both numbers and pick the largest one that is in both lists.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> Do not forget 1 and the number itself: they are always factors. And a factor can never be bigger than the number.</div>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+    <div class="panel worked">
+      <h3>Example 1: all the factors</h3>
+      <p class="q">List all the factors of 24.</p>
+      <ol data-steps>
+        <li><span class="calcline">24 ÷ 1 = 24</span>: the pair 1 and 24</li>
+        <li><span class="calcline">24 ÷ 2 = 12</span>: the pair 2 and 12</li>
+        <li><span class="calcline">24 ÷ 3 = 8</span>: the pair 3 and 8</li>
+        <li><span class="calcline">24 ÷ 4 = 6</span>: the pair 4 and 6</li>
+        <li>5 does not divide exactly, and <span class="calcline">5 × 5 = 25</span> is more than 24, so stop.<span class="why">Any bigger factor has already appeared as a partner.</span></li>
+        <li>The factors of 24 are <strong>1, 2, 3, 4, 6, 8, 12, 24</strong>.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: testing a factor</h3>
+      <p class="q">Is 7 a factor of 91?</p>
+      <ol data-steps>
+        <li>Divide: <span class="calcline">91 ÷ 7</span></li>
+        <li><span class="calcline">7 × 13 = 91</span>, so the division is exact.<span class="why">70 is 7 × 10, and the 21 left is 7 × 3.</span></li>
+        <li><strong>Yes</strong>, 7 is a factor of 91, and so is 13.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: highest common factor</h3>
+      <p class="q">Find the highest common factor of 18 and 30.</p>
+      <ol data-steps>
+        <li>Factors of 18: <span class="calcline">1, 2, 3, 6, 9, 18</span></li>
+        <li>Factors of 30: <span class="calcline">1, 2, 3, 5, 6, 10, 15, 30</span></li>
+        <li>In both lists: <span class="calcline">1, 2, 3, 6</span><span class="why">These are the common factors.</span></li>
+        <li>The highest common factor is <strong>6</strong>.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="try">
+    <h2><span class="part-no">5</span>Try these</h2>
+    <div class="panel">
+      <p>Work each one out on paper, then open the answer to check.</p>
+      <ol>
+        <li style="margin-bottom:.6rem">List all the factors of 20.<details><summary>Show the answer</summary><p><strong>1, 2, 4, 5, 10, 20</strong></p></details></li>
+        <li style="margin-bottom:.6rem">How many factors does 36 have?<details><summary>Show the answer</summary><p>1, 2, 3, 4, 6, 9, 12, 18, 36: <strong>9 factors</strong>. It is an odd number of factors because 36 is a square number (6 pairs with itself).</p></details></li>
+        <li style="margin-bottom:.6rem">Find the highest common factor of 12 and 20.<details><summary>Show the answer</summary><p>Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 20: 1, 2, 4, 5, 10, 20. The HCF is <strong>4</strong>.</p></details></li>
+        <li style="margin-bottom:.6rem">Is 6 a factor of 84?<details><summary>Show the answer</summary><p><span class="calcline">84 ÷ 6 = 14</span> exactly, so <strong>yes</strong>.</p></details></li>
+      </ol>
+    </div>
+  </section>
+  <p style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem"><a class="btn" href="index.html">← Back to Review of number properties</a><a class="btn" href="multiples.html">← Multiples</a><a class="btn btn-primary" href="primes.html">Prime numbers →</a></p>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/schema.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="explain.js"></script>
+<script>
+Engine.shell([{ text: 'Whole number theory', href: '../index.html' }, { text: 'Review of number properties', href: 'index.html' }, { text: 'Factors' }]);
+Array.prototype.forEach.call(document.querySelectorAll('ol[data-steps]'), function (ol) { Engine.stepper(ol); });
+</script>
+</body>
+</html>

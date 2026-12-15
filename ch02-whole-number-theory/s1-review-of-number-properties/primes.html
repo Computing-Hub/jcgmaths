@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime numbers in more detail | GCSE Maths</title>
+<meta name="description" content="Prime numbers explained step by step: the definition, the sieve of Eratosthenes and how to test a number, with interactive tools.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow">Review of number properties · in more detail</p>
+  <h1>Prime numbers</h1>
+  <p class="lead">What makes a number prime, how to find the primes, and how to test whether a number is prime.</p>
+
+  <section class="part" id="meaning">
+    <h2><span class="part-no">1</span>What it means</h2>
+    <div class="panel">
+      <p>A <strong>prime number</strong> has exactly two factors: 1 and itself. 7 is prime because nothing divides into it except 1 and 7. 6 is not prime because 2 and 3 also divide into it.</p>
+      <p>The number 1 is <strong>not prime</strong>. It has only one factor, not two. The number 2 is prime, and it is the only even prime, because every other even number has 2 as a factor.</p>
+      <p>Primes matter because every whole number bigger than 1 is either prime or can be built by multiplying primes together. They are the building blocks of all the other numbers.</p>
+    </div>
+  </section>
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Finding all the primes up to 100</h3>
+      <p>Press the button to cross out the multiples of each prime in turn. What is left at the end?</p>
+      <div id="x-sieve"></div>
+    </div>
+    <div class="panel">
+      <h3>Testing one number</h3>
+      <p>Choose a number. It is divided by each prime in turn until one goes in exactly, or there are none left to try.</p>
+      <div id="x-primetest"></div>
+    </div>
+  </section>
+
+  <section class="part" id="how">
+    <h2><span class="part-no">3</span>How to do it</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>The primes to know</h4><p>Learn the primes under 30: <span class="calcline">2, 3, 5, 7, 11, 13, 17, 19, 23, 29</span></p></div>
+        <div class="rule"><h4>Testing a number</h4><p>Try dividing by the primes 2, 3, 5, 7, … If any divides exactly, the number is not prime.</p></div>
+        <div class="rule"><h4>When to stop</h4><p>Stop when the prime you are trying, multiplied by itself, is bigger than the number. If nothing has worked by then, the number is prime.</p></div>
+        <div class="rule"><h4>Quick checks first</h4><p>Even? Ends in 5? Digits add to a multiple of 3? Then it has a factor of 2, 5 or 3 and is not prime (unless it is 2, 5 or 3 itself).</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> Odd does not mean prime. 9, 15, 21, 27 and 33 are all odd but none is prime. And numbers such as 51, 57, 87 and 91 look prime but are not: 51 = 3 × 17, 57 = 3 × 19, 87 = 3 × 29, 91 = 7 × 13.</div>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+    <div class="panel worked">
+      <h3>Example 1: primes in a range</h3>
+      <p class="q">List the prime numbers between 20 and 30.</p>
+      <ol data-steps>
+        <li>Cross out the even numbers: 20, 22, 24, 26, 28, 30.</li>
+        <li>Cross out 25, which ends in 5.</li>
+        <li>Check the rest: <span class="calcline">21 = 3 × 7</span> and <span class="calcline">27 = 3 × 9</span>, so they are not prime.<span class="why">Their digits add up to 3 and 9, which are multiples of 3.</span></li>
+        <li>That leaves <strong>23 and 29</strong>.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: testing a larger number</h3>
+      <p class="q">Is 97 a prime number?</p>
+      <ol data-steps>
+        <li>It is odd, so 2 is not a factor. It does not end in 0 or 5, so 5 is not a factor.</li>
+        <li><span class="calcline">9 + 7 = 16</span>, which is not a multiple of 3, so 3 is not a factor.</li>
+        <li><span class="calcline">7 × 13 = 91</span> and <span class="calcline">7 × 14 = 98</span>, so 7 is not a factor.</li>
+        <li>The next prime is 11, and <span class="calcline">11 × 11 = 121</span> is more than 97, so stop.</li>
+        <li>97 is <strong>prime</strong>.</li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: looks prime but is not</h3>
+      <p class="q">Explain why 51 is not a prime number.</p>
+      <ol data-steps>
+        <li>Add the digits: <span class="calcline">5 + 1 = 6</span></li>
+        <li>6 is a multiple of 3, so 3 is a factor of 51.</li>
+        <li><span class="calcline">51 = 3 × 17</span>, so 51 has factors other than 1 and itself. It is <strong>not prime</strong>.<span class="why">To show a number is not prime, one extra factor is enough.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="try">
+    <h2><span class="part-no">5</span>Try these</h2>
+    <div class="panel">
+      <p>Work each one out on paper, then open the answer to check.</p>
+      <ol>
+        <li style="margin-bottom:.6rem">List the prime numbers less than 20.<details><summary>Show the answer</summary><p><strong>2, 3, 5, 7, 11, 13, 17, 19</strong></p></details></li>
+        <li style="margin-bottom:.6rem">Is 57 prime?<details><summary>Show the answer</summary><p><span class="calcline">5 + 7 = 12</span>, a multiple of 3, and <span class="calcline">57 = 3 × 19</span>. <strong>Not prime</strong>.</p></details></li>
+        <li style="margin-bottom:.6rem">Is 61 prime?<details><summary>Show the answer</summary><p>It is not divisible by 2, 3, 5 or 7, and 11 × 11 = 121 is more than 61. <strong>Prime</strong>.</p></details></li>
+        <li style="margin-bottom:.6rem">What is the next prime number after 31?<details><summary>Show the answer</summary><p>33 = 3 × 11 and 35 = 5 × 7, so the next prime is <strong>37</strong>.</p></details></li>
+      </ol>
+    </div>
+  </section>
+  <p style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem"><a class="btn" href="index.html">← Back to Review of number properties</a><a class="btn" href="factors.html">← Factors</a><a class="btn btn-primary" href="squares.html">Square numbers and square roots →</a></p>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/schema.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="explain.js"></script>
+<script>
+Engine.shell([{ text: 'Whole number theory', href: '../index.html' }, { text: 'Review of number properties', href: 'index.html' }, { text: 'Prime numbers' }]);
+Array.prototype.forEach.call(document.querySelectorAll('ol[data-steps]'), function (ol) { Engine.stepper(ol); });
+</script>
+</body>
+</html>

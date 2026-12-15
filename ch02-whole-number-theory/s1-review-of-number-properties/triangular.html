@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triangular numbers in more detail | GCSE Maths</title>
+<meta name="description" content="Triangular numbers explained step by step, with a dot staircase, the halving shortcut and worked examples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow">Review of number properties · in more detail</p>
+  <h1>Triangular numbers</h1>
+  <p class="lead">What triangular numbers are, how the sequence grows, and a quick way to find any one of them.</p>
+
+  <section class="part" id="meaning">
+    <h2><span class="part-no">1</span>What it means</h2>
+    <div class="panel">
+      <p>A <strong>triangular number</strong> is the number of dots in a triangle built row by row: 1 dot in the first row, 2 in the second, 3 in the third, and so on.</p>
+      <p>So the triangular numbers come from adding the counting numbers in order: 1, then 1 + 2 = 3, then 1 + 2 + 3 = 6, then 1 + 2 + 3 + 4 = 10.</p>
+      <p>They turn up whenever things are counted in pairs or stacked in rows: the pins in ten-pin bowling (10), the balls in a snooker triangle (15), or the number of handshakes when everyone in a room shakes hands once.</p>
+    </div>
+  </section>
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>A staircase of dots</h3>
+      <p>Change the number of rows, then switch view to see the shortcut.</p>
+      <div id="x-triangular"></div>
+    </div>
+  </section>
+
+  <section class="part" id="how">
+    <h2><span class="part-no">3</span>How to do it</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>The sequence</h4><p><span class="calcline">1, 3, 6, 10, 15, 21, 28, 36, 45, 55</span> are the first ten.</p></div>
+        <div class="rule"><h4>Getting the next one</h4><p>Add one more than you added last time: the gaps are 2, 3, 4, 5, …</p></div>
+        <div class="rule"><h4>The shortcut</h4><p>For the <span class="calcline"><i>n</i></span>th triangular number, multiply <span class="calcline"><i>n</i></span> by one more than itself and halve: the 10th is <span class="calcline">10 × 11 ÷ 2 = 55</span>.</p></div>
+        <div class="rule"><h4>A link to squares</h4><p>Two triangular numbers next to each other add up to a square number: <span class="calcline">10 + 15 = 25</span>.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> The gaps are not all the same. The sequence does not go up in 2s or 3s: each gap is one bigger than the last.</div>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+    <div class="panel worked">
+      <h3>Example 1: listing them</h3>
+      <p class="q">Write down the first six triangular numbers.</p>
+      <ol data-steps>
+        <li>Start at 1, then add 2: <span class="calcline">1, 3</span></li>
+        <li>Then add 3, then 4, then 5, then 6: <span class="calcline">6, 10, 15, 21</span></li>
+        <li><strong>1, 3, 6, 10, 15, 21</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: using the shortcut</h3>
+      <p class="q">Find the 20th triangular number.</p>
+      <ol data-steps>
+        <li>Multiply 20 by one more than itself: <span class="calcline">20 × 21 = 420</span><span class="why">Two staircases make a 20 by 21 rectangle.</span></li>
+        <li>Halve it: <span class="calcline">420 ÷ 2</span> = <strong>210</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: is it triangular?</h3>
+      <p class="q">Is 36 a triangular number?</p>
+      <ol data-steps>
+        <li>Carry on the sequence: <span class="calcline">21, 28, 36</span><span class="why">Adding 7, then 8.</span></li>
+        <li><strong>Yes</strong>, 36 is the 8th triangular number. Check: <span class="calcline">8 × 9 ÷ 2 = 36</span><span class="why">36 is also a square number, which is unusual.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="try">
+    <h2><span class="part-no">5</span>Try these</h2>
+    <div class="panel">
+      <p>Work each one out on paper, then open the answer to check.</p>
+      <ol>
+        <li style="margin-bottom:.6rem">What is the 7th triangular number?<details><summary>Show the answer</summary><p><span class="calcline">7 × 8 ÷ 2</span> = <strong>28</strong></p></details></li>
+        <li style="margin-bottom:.6rem">What is the next triangular number after 45?<details><summary>Show the answer</summary><p>45 is the 9th, so add 10: <strong>55</strong>.</p></details></li>
+        <li style="margin-bottom:.6rem">Is 50 a triangular number?<details><summary>Show the answer</summary><p>The sequence goes 45, 55, so <strong>no</strong>.</p></details></li>
+        <li style="margin-bottom:.6rem">Add the 4th and 5th triangular numbers. What kind of number do you get?<details><summary>Show the answer</summary><p><span class="calcline">10 + 15 = 25</span>, a <strong>square number</strong>.</p></details></li>
+      </ol>
+    </div>
+  </section>
+  <p style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem"><a class="btn" href="index.html">← Back to Review of number properties</a><a class="btn" href="cubes.html">← Cube numbers and cube roots</a></p>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/schema.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="explain.js"></script>
+<script>
+Engine.shell([{ text: 'Whole number theory', href: '../index.html' }, { text: 'Review of number properties', href: 'index.html' }, { text: 'Triangular numbers' }]);
+Array.prototype.forEach.call(document.querySelectorAll('ol[data-steps]'), function (ol) { Engine.stepper(ol); });
+</script>
+</body>
+</html>
