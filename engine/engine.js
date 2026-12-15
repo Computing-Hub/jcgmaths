@@ -538,6 +538,28 @@
     if (pr && opts.bands) practice(pr, opts.bands, key, { ch: ch, sec: sec });
     initIcan(document, key);
 
+    // Extra practice on Corbettmaths, from data/corbett.js (loaded here so section pages need no change).
+    if (pr) {
+      var extra = document.createElement('script');
+      extra.src = ROOT + 'data/corbett.js';
+      extra.onload = function () {
+        var links = (window.CORBETT || {})[ch.n + '.' + sec.pos];
+        if (!links || !links.length) return;
+        var box = el('div', { class: 'panel more-practice' }, [
+          el('h3', { text: 'More practice on Corbettmaths' }),
+          el('p', { text: 'Longer sets of written questions, with answers, on the Corbettmaths website. Each link opens a page with “Questions” and “Answers”.' })
+        ]);
+        var ul = el('ul');
+        links.forEach(function (l) {
+          ul.appendChild(el('li', null, [el('a', { href: l[1], target: '_blank', rel: 'noopener', text: l[0] }), el('span', { class: 'ext', 'aria-hidden': 'true', text: ' ↗' })]));
+        });
+        box.appendChild(ul);
+        box.appendChild(el('p', { class: 'more-credit', text: 'These worksheets are made and owned by Corbettmaths (corbettmaths.com) and are free under their terms of use. This site only links to them.' }));
+        pr.parentNode.appendChild(box);
+      };
+      document.head.appendChild(extra);
+    }
+
     // previous / next built section in this chapter
     var navEl = document.querySelector('[data-secnav]');
     if (navEl) {

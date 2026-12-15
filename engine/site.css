@@ -493,3 +493,12 @@ body[data-view="board"] main { max-width: 110rem; }
 }
 .t-go { position: sticky; bottom: .6rem; z-index: 5; }
 @media print { .t-go { position: static; } }
+
+/* ---------- more practice (external links) ---------- */
+.more-practice { margin-top: 1rem; }
+.more-practice h3 { margin-top: 0; }
+.more-practice ul { margin: .6rem 0; padding-left: 1.2rem; display: grid; gap: .35rem; }
+.more-practice a { font-weight: 600; }
+.more-practice .ext { color: var(--muted); }
+.more-credit { font-size: .82rem; color: var(--muted); margin: .6rem 0 0; }
+@media print { .more-practice { display: none; } }

@@ -37,5 +37,16 @@ for (const ch of C.chapters) {
 for (const d of fs.readdirSync(root)) {
   if (/^ch\d\d-/.test(d) && !C.chapters.some(c => c.slug === d)) { fails++; console.log('UNKNOWN FOLDER ' + d); }
 }
-console.log(built + ' built sections checked, ' + fails + ' problems');
+// Corbettmaths links: every key is a built section, every link is a topic page on corbettmaths.com, never a PDF
+const CORBETT = require('../data/corbett.js');
+let extLinks = 0;
+for (const ref of Object.keys(CORBETT)) {
+  const [n, pos] = ref.split('.').map(Number), ch = C.chapters.find(c => c.n === n), sec = ch && ch.sections[pos - 1];
+  if (!sec || !sec.built) { fails++; console.log('CORBETT key ' + ref + ' is not a built section'); }
+  for (const l of CORBETT[ref]) {
+    extLinks++;
+    if (!Array.isArray(l) || !l[0] || !/^https:\/\/corbettmaths\.com\/[^\s]*\/$/.test(l[1])) { fails++; console.log('CORBETT bad link in ' + ref + ': ' + JSON.stringify(l)); }
+  }
+}
+console.log(built + ' built sections checked, ' + extLinks + ' Corbettmaths links, ' + fails + ' problems');
 process.exit(fails ? 1 : 0);

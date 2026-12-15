@@ -9,6 +9,7 @@ Plain HTML, CSS and JavaScript. No build step, no login, no personal data. Progr
 ```
 index.html                  home page (built from data/curriculum.js)
 data/curriculum.js          every chapter and section, tier tags, and the BUILT list
+data/corbett.js             links from each section to its Corbettmaths topic pages (link only; one switch turns them off)
 engine/site.css             shared styles
 engine/engine.js            page shell, tier switch, step reveals, practice runner, keypad, progress
 engine/rnd.js               seeded random helper and seed mixing (browser and tests)
