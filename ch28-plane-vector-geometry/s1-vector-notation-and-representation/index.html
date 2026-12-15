@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vector notation and representation | GCSE Maths</title>
+<meta name="description" content="Column vectors as movements on a grid: reading, drawing and finding the vector between two points.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Vector notation and representation</h1>
+  <p class="lead">Write and draw vectors as movements on a grid.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Directions without a map</h2>
+      <p>A treasure hunt clue says: “From the oak tree, go 3 paces east and 2 paces north.”</p>
+      <p>Would the same clue work if you started from the gate instead of the oak tree? Would you end up in the same place?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>The clue still works, because it only describes a movement, but you would end up somewhere different. A vector is exactly this: a movement with a size and a direction, and no fixed starting point. Written as a column vector, this one is <span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span>3</span><span>2</span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span>.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>A vector is a movement</h3>
+      <p>Change the two numbers, then slide the starting point.</p>
+      <div id="vector"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Column vector</h4><p><span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span><i>x</i></span><span><i>y</i></span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span> means <i>x</i> across and <i>y</i> up.</p></div>
+        <div class="rule"><h4>Signs</h4><p>Right and up are positive. Left and down are negative.</p></div>
+        <div class="rule"><h4>Between two points</h4><p><span style="text-decoration:overline;font-style:italic;font-family:Georgia,serif">AB</span> is the journey from <i>A</i> to <i>B</i>: subtract the coordinates of <i>A</i> from those of <i>B</i>.</p></div>
+        <div class="rule"><h4>Length</h4><p>The length of <span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span><i>x</i></span><span><i>y</i></span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span> is <span class="calcline">√(<i>x</i>² + <i>y</i>²)</span>.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> A column vector is not a coordinate. <span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span>3</span><span>2</span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span> is a movement; (3, 2) is a place. A vector has no comma and no fraction line.</div>
+      <div class="watch"><strong>Watch out.</strong> <span style="text-decoration:overline;font-style:italic;font-family:Georgia,serif">AB</span> and <span style="text-decoration:overline;font-style:italic;font-family:Georgia,serif">BA</span> are opposite journeys. Check which letter comes first.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>vector</strong>: a quantity with both size and direction</li>
+        <li><strong>column vector</strong>: a vector written as two numbers, one above the other</li>
+        <li><strong>magnitude</strong>: the length of a vector</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: reading</h3>
+      <p class="q">Describe the movement <span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span>−4</span><span>3</span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span>.</p>
+      <ol data-steps>
+        <li>Top: 4 left. Bottom: 3 up.</li>
+        <li><strong>4 left and 3 up</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: moving a point</h3>
+      <p class="q">A point at (2, 5) moves by <span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span>3</span><span>−7</span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span>. Where does it finish?</p>
+      <ol data-steps>
+        <li><span class="calcline">(2 + 3, 5 − 7)</span></li>
+        <li><strong>(5, −2)</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: between two points</h3>
+      <p class="q"><i>A</i> is (1, 4) and <i>B</i> is (6, 2). Find <span style="text-decoration:overline;font-style:italic;font-family:Georgia,serif">AB</span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">6 − 1 = 5</span> and <span class="calcline">2 − 4 = −2</span></li>
+        <li><strong><span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span>5</span><span>−2</span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span></strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: length</h3>
+      <p class="q">Find the length of <span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span>6</span><span>8</span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span>.</p>
+      <ol data-steps>
+        <li><span class="calcline">√(6² + 8²) = √100</span></li>
+        <li><strong>10</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem"><i>P</i> is the point (−1, 2) and <i>Q</i> is the point (2, 6).</p>
+      <ol class="parts" type="a">
+        <li>Write <span style="text-decoration:overline;font-style:italic;font-family:Georgia,serif">PQ</span> as a column vector. <span class="marks">[2]</span></li>
+        <li>Write <span style="text-decoration:overline;font-style:italic;font-family:Georgia,serif">QP</span> as a column vector. <span class="marks">[1]</span></li>
+        <li>Work out the length of <i>PQ</i>. <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <span class="calcline">2 − (−1) = 3</span> and <span class="calcline">6 − 2 = 4</span><span class="why">1 method mark.</span></li>
+        <li>(a) <strong><span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span>3</span><span>4</span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span></strong><span class="why">1 accuracy mark.</span></li>
+        <li>(b) <strong><span style="display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em"><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">(</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.15;font-family:ui-monospace,monospace;font-weight:600"><span>−3</span><span>−4</span></span><span style="font-size:2.1em;font-weight:200;line-height:1;transform:scaleX(.7)">)</span></span></strong><span class="why">1 mark.</span></li>
+        <li>(c) <span class="calcline">√(3² + 4²)</span><span class="why">1 method mark.</span></li>
+        <li>(c) <strong>5</strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can describe the movement a column vector gives.</li>
+      <li>I can write the vector shown by an arrow.</li>
+      <li>I can find the vector from one point to another.</li>
+      <li>I can find the length of a vector.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 28, pos: 1, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

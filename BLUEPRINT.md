@@ -182,15 +182,15 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Cones and spheres
   - [x] Pyramids
 - **28 (F27) Plane vector geometry**
-  - [ ] Vector notation and representation
-  - [ ] Vector arithmetic
-  - [ ] Mixed practice (F)
-  - [ ] Using vectors in geometric proofs (H)
+  - [x] Vector notation and representation
+  - [x] Vector arithmetic
+  - [x] Mixed practice (F)
+  - [x] Using vectors in geometric proofs (H)
 - **29 (F28) Plane isometric transformations**
-  - [ ] Reflections
-  - [ ] Translations
-  - [ ] Rotations
-  - [ ] Combined transformations (H)
+  - [x] Reflections
+  - [x] Translations
+  - [x] Rotations
+  - [x] Combined transformations (H)
 - **30 (F29) Congruent triangles**
   - [x] Congruent triangles
   - [x] Applying congruency

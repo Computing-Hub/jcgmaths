@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotations | GCSE Maths</title>
+<meta name="description" content="Rotations on a coordinate grid: angle, direction and centre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Rotations</h1>
+  <p class="lead">Rotate shapes about a point and describe rotations.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>The hands of a clock</h2>
+      <p>At 3 o’clock the minute hand points straight up. Fifteen minutes later it points to the right.</p>
+      <p>What three things would you need to tell someone to describe that movement exactly?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>How far it turned (90°), which way (clockwise) and what it turned about (the centre of the clock). Every rotation needs those three things: angle, direction and centre.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Turn a triangle</h3>
+      <p>Change the angle and move the centre.</p>
+      <div id="rotate"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Describing</h4><p>Give the angle, the direction and the centre of rotation.</p></div>
+        <div class="rule"><h4>180° about the origin</h4><p>(<i>x</i>, <i>y</i>) → (−<i>x</i>, −<i>y</i>).</p></div>
+        <div class="rule"><h4>90° clockwise about the origin</h4><p>(<i>x</i>, <i>y</i>) → (<i>y</i>, −<i>x</i>).</p></div>
+        <div class="rule"><h4>90° anticlockwise about the origin</h4><p>(<i>x</i>, <i>y</i>) → (−<i>y</i>, <i>x</i>).</p></div>
+        <div class="rule"><h4>Another centre</h4><p>Work out the journey from the centre to the point, rotate that journey, then measure from the centre again.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> Tracing paper is allowed in the exam. Trace the shape, hold a pencil point on the centre and turn the paper.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>centre of rotation</strong>: the point the shape turns about</li>
+        <li><strong>clockwise</strong>: the direction the hands of a clock move</li>
+        <li><strong>anticlockwise</strong>: the opposite direction</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: a half-turn</h3>
+      <p class="q">Rotate (3, −2) through 180° about the origin.</p>
+      <ol data-steps>
+        <li>Both coordinates change sign.</li>
+        <li><strong>(−3, 2)</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: a quarter-turn</h3>
+      <p class="q">Rotate (4, 1) through 90° clockwise about the origin.</p>
+      <ol data-steps>
+        <li>(<i>x</i>, <i>y</i>) → (<i>y</i>, −<i>x</i>)</li>
+        <li><strong>(1, −4)</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: another centre</h3>
+      <p class="q">Rotate (5, 3) through 180° about (2, 1).</p>
+      <ol data-steps>
+        <li>From the centre: 3 right, 2 up. After a half-turn: 3 left, 2 down.</li>
+        <li><strong>(−1, −1)</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: finding the centre</h3>
+      <p class="q">A half-turn takes (1, 2) to (5, 6). Find the centre.</p>
+      <ol data-steps>
+        <li>The midpoint.</li>
+        <li><strong>(3, 4)</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-no">Non-calculator</span>
+      <p style="margin-top:.8rem">A triangle has vertices (1, 1), (4, 1) and (1, 3).</p>
+      <ol class="parts" type="a">
+        <li>Write down the vertices of the image after a rotation of 90° anticlockwise about the origin. <span class="marks">[3]</span></li>
+        <li>Describe fully the single transformation that takes the image back to the original triangle. <span class="marks">[3]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) <strong>(−1, 1), (−1, 4), (−3, 1)</strong><span class="why">3 marks; 1 for each vertex.</span></li>
+        <li>(b) <strong>Rotation</strong><span class="why">1 mark.</span></li>
+        <li>(b) <strong>90° clockwise</strong><span class="why">1 mark.</span></li>
+        <li>(b) <strong>about (0, 0)</strong><span class="why">1 mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can rotate a point about the origin.</li>
+      <li>I can rotate about a centre that is not the origin.</li>
+      <li>I can describe a rotation fully.</li>
+      <li>I can find the centre of a half-turn.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 29, pos: 3, bands: window.SECTION_BANDS });</script>
+</body>
+</html>
