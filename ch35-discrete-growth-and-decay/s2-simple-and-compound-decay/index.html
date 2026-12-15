@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple and compound decay | GCSE Maths</title>
+<meta name="description" content="Depreciation and repeated percentage decrease, shown as shrinking bars with a decay multiplier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Simple and compound decay</h1>
+  <p class="lead">Use multipliers for depreciation and other repeated percentage decreases.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Worth nothing in five years?</h2>
+      <p>A new car loses 20% of its value every year.</p>
+      <p>Five lots of 20% make 100%. So is the car worth nothing after five years?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>No. Each year it loses 20% of what it is worth at the start of that year, not 20% of the original price. Its value is multiplied by 0.8 each time, and 0.8⁵ is about 0.33. After five years it is still worth about a third of its original price.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Watching a value fall</h3>
+      <p>Change the starting value, the percentage lost and the number of years.</p>
+      <div id="decay"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Decay multiplier</h4><p>A decrease of 15% leaves 85%, so multiply by 0.85.</p></div>
+        <div class="rule"><h4>Repeated decay</h4><p>After <i>n</i> years: starting value × multiplier<sup><i>n</i></sup>.</p></div>
+        <div class="rule"><h4>Going backwards</h4><p>To find the value before a decrease, divide by the multiplier.</p></div>
+        <div class="rule"><h4>How long?</h4><p>Multiply one year at a time until the value passes the target.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> To undo a 20% decrease, divide by 0.8. Adding 20% back on does not work, because it is 20% of a different amount.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>depreciation</strong>: a fall in value over time</li>
+        <li><strong>decay</strong>: repeated decrease by the same percentage</li>
+        <li><strong>multiplier</strong>: the single number you multiply by to make a percentage change</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: one year</h3>
+      <p class="q">A £900 phone loses 30% of its value in a year. Find its value.</p>
+      <ol data-steps>
+        <li>70% is left, so the multiplier is 0.7.</li>
+        <li><span class="calcline">900 × 0.7</span> = <strong>£630</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: several years</h3>
+      <p class="q">A £15 000 car loses 20% of its value each year. Find its value after 3 years.</p>
+      <ol data-steps>
+        <li><span class="calcline">15 000 × 0.8³ = 15 000 × 0.512</span></li>
+        <li><strong>£7680</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: working backwards</h3>
+      <p class="q">After falling by 25%, a bike is worth £360. Find its original value.</p>
+      <ol data-steps>
+        <li>£360 is 75% of the original.</li>
+        <li><span class="calcline">360 ÷ 0.75</span> = <strong>£480</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: an overall decrease</h3>
+      <p class="q">A value falls by 10% a year for 2 years. Find the overall percentage decrease.</p>
+      <ol data-steps>
+        <li><span class="calcline">0.9² = 0.81</span><span class="why">81% is left.</span></li>
+        <li><span class="calcline">100 − 81</span> = <strong>19%</strong><span class="why">Not 20%.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-yes">Calculator allowed</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>A car costs £18 000. Its value falls by 15% each year. Work out its value after 2 years. <span class="marks">[3]</span></li>
+        <li>After how many whole years will the car first be worth less than half its original price? <span class="marks">[3]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) Multiplier 0.85<span class="why">1 mark.</span></li>
+        <li>(a) <span class="calcline">18 000 × 0.85²</span><span class="why">1 method mark.</span></li>
+        <li>(a) <strong>£13 005</strong><span class="why">1 accuracy mark.</span></li>
+        <li>(b) Half the price is £9000.<span class="why">1 mark.</span></li>
+        <li>(b) After 4 years: <span class="calcline">18 000 × 0.85⁴ ≈ 9396</span>. After 5 years: <span class="calcline">18 000 × 0.85⁵ ≈ 7987</span>.<span class="why">1 method mark for trying years either side.</span></li>
+        <li>(b) <strong>5 years</strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can write the multiplier for a percentage decrease.</li>
+      <li>I can find a value after several years of depreciation.</li>
+      <li>I can find an original value by dividing by the multiplier.</li>
+      <li>I can find how long it takes for a value to fall below a target.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 35, pos: 2, bands: window.SECTION_BANDS });</script>
+</body>
+</html>

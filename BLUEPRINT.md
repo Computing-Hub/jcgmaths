@@ -139,13 +139,13 @@ Chapter numbers are Higher, with Foundation in brackets where different. (H) and
   - [x] Sharing in a given ratio
   - [x] Comparing ratios
 - **35 (F33) Discrete growth and decay**
-  - [ ] Simple and compound growth
-  - [ ] Simple and compound decay
+  - [x] Simple and compound growth
+  - [x] Simple and compound decay
 - **36 (F34) Direct and inverse proportion**
-  - [ ] Direct proportion
-  - [ ] Algebraic and graphical representations
-  - [ ] Proportional to the square, square root and other expressions (H)
-  - [ ] Inverse proportion
+  - [x] Direct proportion
+  - [x] Algebraic and graphical representations
+  - [x] Proportional to the square, square root and other expressions (H)
+  - [x] Inverse proportion
 
 ### Geometry and measures
 

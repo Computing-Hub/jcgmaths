@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple and compound growth | GCSE Maths</title>
+<meta name="description" content="Simple and compound interest compared year by year, with multipliers for repeated percentage increase.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/site.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow" data-eyebrow></p>
+  <h1>Simple and compound growth</h1>
+  <p class="lead">Work out simple and compound interest, and use multipliers for repeated percentage growth.</p>
+  <ul class="toc">
+    <li><a href="#hook">Hook</a></li>
+    <li><a href="#see">See it</a></li>
+    <li><a href="#idea">Key idea</a></li>
+    <li><a href="#examples">Worked examples</a></li>
+    <li><a href="#practice">Practice</a></li>
+    <li><a href="#exam">Exam-style question</a></li>
+    <li><a href="#check">Check-out</a></li>
+  </ul>
+
+
+  <section class="part" id="hook">
+    <div class="panel hook">
+      <h2>Two banks, thirty years</h2>
+      <p>Bank A pays 5% simple interest a year. Bank B pays 5% compound interest a year. You put £1000 in each and leave it for 30 years.</p>
+      <p>How different could the two totals be?</p>
+      <details>
+        <summary>Show the answer</summary>
+        <p>Very different. Bank A adds £50 every year, giving £2500. Bank B adds 5% of whatever is in the account, so the interest itself earns interest: 1000 × 1.05³⁰ is about £4322. Same rate, same time, and about £1800 more.</p>
+      </details>
+    </div>
+  </section>
+
+
+  <section class="part" id="see">
+    <h2><span class="part-no">2</span>See it</h2>
+    <div class="panel">
+      <h3>Simple against compound</h3>
+      <p>Change the amount, the rate and the number of years.</p>
+      <div id="growth"></div>
+    </div>
+  </section>
+
+  <section class="part" id="idea">
+    <h2><span class="part-no">3</span>Key idea</h2>
+    <div class="panel keyidea">
+      <div class="rules">
+        <div class="rule"><h4>Simple interest</h4><p>The interest is worked out on the original amount only, so it is the same every year. Total interest = one year’s interest × number of years.</p></div>
+        <div class="rule"><h4>Compound interest</h4><p>Each year’s interest is worked out on the new total, so it grows.</p></div>
+        <div class="rule"><h4>Multiplier</h4><p>An increase of 4% means multiplying by 1.04. For <i>n</i> years, multiply by <span class="calcline">1.04<sup><i>n</i></sup></span>.</p></div>
+        <div class="rule"><h4>Formula</h4><p>Final amount = starting amount × multiplier<sup><i>n</i></sup>.</p></div>
+      </div>
+      <div class="watch"><strong>Watch out.</strong> The multiplier for 5% is 1.05, not 1.5. And 1.05 × 3 is not the same as 1.05³: repeated growth needs a power.</div>
+      <h4 style="margin-top:1rem">Words to know</h4>
+      <ul class="vocab">
+        <li><strong>principal</strong>: the amount first invested or borrowed</li>
+        <li><strong>simple interest</strong>: interest paid only on the original amount</li>
+        <li><strong>compound interest</strong>: interest paid on the original amount and on the interest already earned</li>
+        <li><strong>per annum</strong>: each year</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="examples">
+    <h2><span class="part-no">4</span>Worked examples</h2>
+
+    <div class="panel worked">
+      <h3>Example 1: simple interest</h3>
+      <p class="q">£600 is invested at 4% simple interest for 5 years. Find the total amount.</p>
+      <ol data-steps>
+        <li><span class="calcline">4% of 600 = 24</span><span class="why">One year’s interest.</span></li>
+        <li><span class="calcline">24 × 5 = 120</span><span class="why">The same each year.</span></li>
+        <li><span class="calcline">600 + 120</span> = <strong>£720</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 2: compound interest</h3>
+      <p class="q">£2000 is invested at 5% compound interest for 3 years. Find its value.</p>
+      <ol data-steps>
+        <li>The multiplier is 1.05.</li>
+        <li><span class="calcline">2000 × 1.05³ = 2000 × 1.157625</span></li>
+        <li><strong>£2315.25</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 3: a growing population</h3>
+      <p class="q">A town of 8000 people grows by 10% a year. Find the population after 2 years.</p>
+      <ol data-steps>
+        <li><span class="calcline">8000 × 1.1²</span></li>
+        <li><span class="calcline">8000 × 1.21</span> = <strong>9680</strong></li>
+      </ol>
+    </div>
+
+    <div class="panel worked">
+      <h3>Example 4: an overall increase</h3>
+      <p class="q">A price rises by 20%, then by 20% again. Find the overall percentage increase.</p>
+      <ol data-steps>
+        <li><span class="calcline">1.2 × 1.2 = 1.44</span><span class="why">Multiply the multipliers.</span></li>
+        <li>The price is now 144% of the original: an increase of <strong>44%</strong>, not 40%.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="practice">
+    <h2><span class="part-no">5</span>Practice</h2>
+    <p>New numbers every time. Get five in a row right at the first attempt to secure a band. Stuck? “Show me how” walks through this exact question one step at a time.</p>
+    <div data-practice></div>
+  </section>
+
+  <section class="part" id="exam">
+    <h2><span class="part-no">6</span>Exam-style question</h2>
+    <div class="panel exam">
+      <span class="calc calc-yes">Calculator allowed</span>
+      <ol class="parts" type="a" style="margin-top:.8rem">
+        <li>£4000 is invested at 3% compound interest per year. Work out the value of the investment after 3 years. <span class="marks">[3]</span></li>
+        <li>How much interest has been earned? <span class="marks">[1]</span></li>
+        <li>How much less would it have earned with 3% simple interest? <span class="marks">[2]</span></li>
+      </ol>
+      <h4>Solution, marked like a mark scheme</h4>
+      <ol data-steps>
+        <li>(a) Multiplier 1.03<span class="why">1 mark.</span></li>
+        <li>(a) <span class="calcline">4000 × 1.03³</span><span class="why">1 method mark.</span></li>
+        <li>(a) <strong>£4370.91</strong><span class="why">1 accuracy mark (4370.908 rounded to the nearest penny).</span></li>
+        <li>(b) <span class="calcline">4370.91 − 4000</span> = <strong>£370.91</strong><span class="why">1 mark.</span></li>
+        <li>(c) Simple interest: <span class="calcline">3 × 120 = 360</span><span class="why">1 method mark.</span></li>
+        <li>(c) <span class="calcline">370.91 − 360</span> = <strong>£10.91</strong><span class="why">1 accuracy mark.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="part" id="check">
+    <h2><span class="part-no">7</span>Check-out</h2>
+    <p>Tick each one when you could do it without help.</p>
+    <ul class="ican" data-ican>
+      <li>I can work out simple interest.</li>
+      <li>I can write the multiplier for a percentage increase.</li>
+      <li>I can work out compound interest using a power.</li>
+      <li>I can explain why compound interest gives more than simple interest.</li>
+    </ul>
+    <div class="secnav" data-secnav></div>
+  </section>
+</main>
+
+<script src="../../data/curriculum.js"></script>
+<script src="../../engine/rnd.js"></script>
+<script src="../../engine/qhelp.js"></script>
+<script src="../../engine/engine.js"></script>
+<script src="questions.js"></script>
+<script src="visual.js"></script>
+<script>Engine.section({ chapter: 35, pos: 1, bands: window.SECTION_BANDS });</script>
+</body>
+</html>
