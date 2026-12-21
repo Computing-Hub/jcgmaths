@@ -5,10 +5,10 @@
 const fs = require('fs'), path = require('path');
 const C = require('../data/curriculum.js');
 const root = path.join(__dirname, '..');
-const HELPERS = require('../teach/teach.js').HELPERS;
+const HELPERS = C.helpers;
 let fails = 0, built = 0;
 // Every section page must load the shared engine files, and any extra helper its
-// questions need must be listed in teach/teach.js so the teacher tools load it too.
+// questions need must be listed in data/curriculum.js so the teacher tools and Ready? check load it too.
 function checkScripts(ch, s) {
   const file = path.join(root, ch.slug, s.slug, 'index.html');
   if (!fs.existsSync(file)) return;
@@ -20,7 +20,7 @@ function checkScripts(ch, s) {
   if (order.every(i => i >= 0) && !(order[0] < order[1] && order[1] < order[2])) { fails++; console.log('SCRIPT ORDER in ' + ch.slug + '/' + s.slug); }
   const extra = srcs.filter(x => !x.includes('/') && x !== 'questions.js' && x !== 'visual.js');
   const listed = HELPERS[ch.n + '.' + s.pos] || [];
-  extra.forEach(x => { if (!listed.includes(x)) { fails++; console.log('HELPER ' + x + ' of ' + ch.n + '.' + s.pos + ' is not listed in teach/teach.js'); } });
+  extra.forEach(x => { if (!listed.includes(x)) { fails++; console.log('HELPER ' + x + ' of ' + ch.n + '.' + s.pos + ' is not listed in data/curriculum.js (helpers)'); } });
   listed.forEach(x => need(ch.slug + '/' + s.slug + '/' + x));
 }
 const need = p => { if (!fs.existsSync(path.join(root, p))) { fails++; console.log('MISSING ' + p); } };
@@ -48,5 +48,34 @@ for (const ref of Object.keys(CORBETT)) {
     if (!Array.isArray(l) || !l[0] || !/^https:\/\/corbettmaths\.com\/[^\s]*\/$/.test(l[1])) { fails++; console.log('CORBETT bad link in ' + ref + ': ' + JSON.stringify(l)); }
   }
 }
-console.log(built + ' built sections checked, ' + extLinks + ' Corbettmaths links, ' + fails + ' problems');
+
+// Links between sections (data/prereqs.js): every key and link is a real section, no section lists itself,
+// no loops, and in each tier a section that lists prerequisites has at least one the student can see.
+const P = require('../data/prereqs.js');
+const refs = {};
+C.chapters.forEach(c => c.sections.forEach(s => { refs[c.n + '.' + s.pos] = { c, s }; }));
+const visible = (x, t) => (x.s.tier === 'B' || x.s.tier === t) && (t === 'H' || x.c.f !== null);
+let preLinks = 0;
+for (const ref of Object.keys(refs)) if (!(ref in P.builds)) { fails++; console.log('PREREQS has no entry for ' + ref); }
+for (const [ref, list] of Object.entries(P.builds)) {
+  if (!refs[ref]) { fails++; console.log('PREREQS key ' + ref + ' is not a section'); continue; }
+  for (const x of list) {
+    preLinks++;
+    if (!refs[x]) { fails++; console.log('PREREQS ' + ref + ' lists unknown section ' + x); }
+    if (x === ref) { fails++; console.log('PREREQS ' + ref + ' lists itself'); }
+  }
+  for (const t of ['F', 'H']) {
+    if (list.length && visible(refs[ref], t) && !list.some(x => refs[x] && visible(refs[x], t))) { fails++; console.log('PREREQS ' + ref + ' has no prerequisite visible in tier ' + t); }
+  }
+}
+(function loops() {
+  const state = {};
+  const visit = (r, path) => {
+    if (state[r] === 2) return;
+    if (state[r] === 1) { fails++; console.log('PREREQS loop: ' + path.concat(r).join(' > ')); return; }
+    state[r] = 1; (P.builds[r] || []).forEach(x => visit(x, path.concat(r))); state[r] = 2;
+  };
+  Object.keys(P.builds).forEach(r => visit(r, []));
+})();
+console.log(built + ' built sections checked, ' + extLinks + ' Corbettmaths links, ' + preLinks + ' section links, ' + fails + ' problems');
 process.exit(fails ? 1 : 0);

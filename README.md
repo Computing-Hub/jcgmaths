@@ -10,6 +10,7 @@ Plain HTML, CSS and JavaScript. No build step, no login, no personal data. Progr
 index.html                  home page (built from data/curriculum.js)
 data/curriculum.js          every chapter and section, tier tags, and the BUILT list
 data/corbett.js             links from each section to its Corbettmaths topic pages (link only; one switch turns them off)
+data/prereqs.js             the sections each section builds on; drives the Builds on / Used in links and the Ready? check
 engine/site.css             shared styles
 engine/engine.js            page shell, tier switch, step reveals, practice runner, keypad, progress
 engine/rnd.js               seeded random helper and seed mixing (browser and tests)
@@ -28,8 +29,18 @@ BLUEPRINT.md                page template, definition of done, full section list
 
 1. Copy an existing section folder and rename it to the slug shown in `data/curriculum.js`.
 2. Write the content in `index.html`, the visual in `visual.js`, and the generators in `questions.js`.
-3. Run `node test/check-questions.js path/to/questions.js` and `node test/check-links.js`. If `questions.js` needs another file from its folder, list it in `HELPERS` in `teach/teach.js`.
+3. Run `node test/check-questions.js path/to/questions.js` and `node test/check-links.js`. If `questions.js` needs another file from its folder, list it in `HELPERS` in `data/curriculum.js`.
 4. Add the section to `BUILT` in `data/curriculum.js` (for example `'1.2'`).
+5. List the sections it builds on in `data/prereqs.js`. "Used in" links on the other pages update by themselves.
+
+## Links between sections and the Ready? check
+
+`data/prereqs.js` lists, for every section, the sections it builds on. The engine reads it on every section page (the pages themselves need no change) and adds:
+
+- **Ready?** above the hook: links to the sections it builds on, and a button for three quick fluency questions drawn from them. A wrong answer shows the answer and its method, and the summary links back to the section to revisit. Nothing is saved.
+- **Where this is used next** in the check-out: the sections that list this one as a prerequisite.
+
+Only sections in the student's tier are shown. Where Foundation and Higher cover the same idea in different sections, list both. `node test/check-links.js` checks that every link is a real section, that there are no loops, and that each tier sees at least one prerequisite.
 
 ## Set codes
 

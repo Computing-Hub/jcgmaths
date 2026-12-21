@@ -246,6 +246,26 @@
   }
   function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
 
+  /* Judge a typed answer to a number or fraction question.
+     Returns { result: 'right' | 'wrong', given } or { result: 'format' | 'nearly', msg }.
+     'format' means the answer could not be read (no attempt used); 'nearly' means the
+     right value in the wrong form. Shared by the practice runner and the Ready? check. */
+  function judge(q, raw) {
+    if (q.kind === 'fraction') {
+      var fr = parseFraction(raw);
+      if (!fr) return { result: 'format', msg: 'Type a fraction like 3/4. For a mixed number leave a space: 1 3/4.' };
+      if (q.mixed && !fr.mixed && fr.d !== 1) return { result: 'format', msg: 'Give your answer as a mixed number: the whole number, a space, then the fraction. For example 2 1/3.' };
+      if (q.improper && fr.mixed) return { result: 'format', msg: 'Give your answer as an improper fraction, for example 7/3.' };
+      var equal = fr.n * q.answer.d === q.answer.n * fr.d;
+      if (equal && q.simplest !== false && gcd(fr.n, fr.d) !== 1) return { result: 'nearly', msg: 'Your fraction has the right value. Now simplify it fully.' };
+      return { result: equal ? 'right' : 'wrong', given: fr.n / fr.d };
+    }
+    if (q.decimal && /\//.test(raw)) return { result: 'format', msg: 'Give your answer as a decimal, not a fraction.' };
+    var v = parseAnswer(raw);
+    if (isNaN(v)) return { result: 'format', msg: 'Type a number, for example −7 or 3/4.' };
+    return { result: (q.tol ? Math.abs(v - q.answer) <= q.tol : sameNumber(v, q.answer)) ? 'right' : 'wrong', given: v };
+  }
+
   /* ---------- practice runner ---------- */
   /* bands: [{ id, label, ao, blurb, gens: [fn(tier, rnd) -> question] }]
      question: { text, kind: 'number' | 'choice', answer, choices?, unit?, calc?, steps: [html], hint?(given) } */
@@ -408,45 +428,10 @@
         ]);
         form.addEventListener('submit', function (e) {
           e.preventDefault();
-          if (q.kind === 'fraction') {
-            var fr = parseFraction(input.value);
-            if (!fr) {
-              feedback.className = 'feedback bad';
-              feedback.textContent = 'Type a fraction like 3/4. For a mixed number leave a space: 1 3/4.';
-              return;
-            }
-            if (q.mixed && !fr.mixed && fr.d !== 1) {
-              feedback.className = 'feedback bad';
-              feedback.textContent = 'Give your answer as a mixed number: the whole number, a space, then the fraction. For example 2 1/3.';
-              return;
-            }
-            if (q.improper && fr.mixed) {
-              feedback.className = 'feedback bad';
-              feedback.textContent = 'Give your answer as an improper fraction, for example 7/3.';
-              return;
-            }
-            var equal = fr.n * q.answer.d === q.answer.n * fr.d;
-            if (equal && q.simplest !== false && gcd(fr.n, fr.d) !== 1) {
-              attempts++;
-              feedback.className = 'feedback bad';
-              feedback.innerHTML = '<strong>Nearly.</strong> Your fraction has the right value. Now simplify it fully.';
-              return;
-            }
-            mark(equal, fr.n / fr.d);
-            return;
-          }
-          if (q.decimal && /\//.test(input.value)) {
-            feedback.className = 'feedback bad';
-            feedback.textContent = 'Give your answer as a decimal, not a fraction.';
-            return;
-          }
-          var v = parseAnswer(input.value);
-          if (isNaN(v)) {
-            feedback.className = 'feedback bad';
-            feedback.textContent = 'Type a number, for example −7 or 3/4.';
-            return;
-          }
-          mark(q.tol ? Math.abs(v - q.answer) <= q.tol : sameNumber(v, q.answer), v);
+          var j = judge(q, input.value);
+          if (j.result === 'format') { feedback.className = 'feedback bad'; feedback.textContent = j.msg; return; }
+          if (j.result === 'nearly') { attempts++; feedback.className = 'feedback bad'; feedback.innerHTML = '<strong>Nearly.</strong> ' + j.msg; return; }
+          mark(j.result === 'right', j.given);
         });
         card.appendChild(form);
         card.appendChild(keypad(input, form, q.kind === 'fraction'));
@@ -516,6 +501,192 @@
     });
   }
 
+  /* ---------- links between sections and the Ready? check ---------- */
+  function findRef(ref) {
+    var p = String(ref).split('.'), ch = chapterByN(Number(p[0])), sec = ch && ch.sections[Number(p[1]) - 1];
+    return sec ? { ch: ch, sec: sec, ref: ref } : null;
+  }
+  function visibleRef(x) { return x && x.sec.built && inTier(x.sec, tier) && chapterInTier(x.ch, tier); }
+  function refLink(x) {
+    return el('a', { href: sectionUrl(x.ch, x.sec) }, [
+      el('span', { class: 'link-no', text: chapterNo(x.ch, tier) + '.' + sectionNo(x.ch, x.sec, tier) }),
+      ' ' + x.sec.title
+    ]);
+  }
+  function linkList(refs) {
+    var ul = el('ul', { class: 'sec-links' });
+    refs.forEach(function (x) { ul.appendChild(el('li', null, [refLink(x)])); });
+    return ul;
+  }
+
+  // Each questions.js sets window.SECTION_BANDS, so files load one at a time and the page's own bands are put back after.
+  var bandCache = {};
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var sc = document.createElement('script');
+      sc.src = src;
+      sc.onload = function () { sc.remove(); resolve(); };
+      sc.onerror = function () { sc.remove(); reject(new Error('Could not load ' + src)); };
+      document.head.appendChild(sc);
+    });
+  }
+  function loadBands(x) {
+    if (bandCache[x.ref]) return Promise.resolve(bandCache[x.ref]);
+    var base = ROOT + x.ch.slug + '/' + x.sec.slug + '/', own = window.SECTION_BANDS;
+    return ((CUR.helpers || {})[x.ref] || []).reduce(function (p, f) { return p.then(function () { return loadScript(base + f); }); }, Promise.resolve())
+      .then(function () { window.SECTION_BANDS = undefined; return loadScript(base + 'questions.js'); })
+      .then(function () {
+        var b = window.SECTION_BANDS; window.SECTION_BANDS = own;
+        if (!b) throw new Error('No questions in ' + x.sec.title);
+        bandCache[x.ref] = b; return b;
+      }, function (err) { window.SECTION_BANDS = own; throw err; });
+  }
+
+  var READY_COUNT = 3;
+  function sectionLinks(ch, sec, P) {
+    var me = ch.n + '.' + sec.pos;
+    var builds = (P.builds[me] || []).map(findRef);
+    var usedIn = (P.usedIn[me] || []).map(findRef);
+
+    // "Builds on" and the Ready? check go just before the hook.
+    var hook = document.getElementById('hook');
+    var ready = el('section', { class: 'part ready', id: 'ready' });
+    if (hook) hook.parentNode.insertBefore(ready, hook);
+    // "Used in" goes in the check-out, above the section navigation.
+    var nav = document.querySelector('[data-secnav]');
+    var onward = el('div', { class: 'onward' });
+    if (nav) nav.parentNode.insertBefore(onward, nav);
+
+    function paint() {
+      var before = builds.filter(visibleRef), after = usedIn.filter(visibleRef);
+      ready.innerHTML = ''; ready.hidden = !before.length;
+      if (before.length) ready.appendChild(readyPanel(before));
+      onward.innerHTML = ''; onward.hidden = !after.length;
+      if (after.length) {
+        onward.appendChild(el('h3', { text: 'Where this is used next' }));
+        onward.appendChild(el('p', { class: 'muted', text: 'These sections build on what you learned here.' }));
+        onward.appendChild(linkList(after));
+      }
+    }
+    paint(); onTier(paint);
+  }
+
+  function readyPanel(before) {
+    var panel = el('div', { class: 'panel ready-panel' });
+    panel.appendChild(el('h2', { text: 'Ready?' }));
+    panel.appendChild(el('p', { text: 'This section builds on:' }));
+    panel.appendChild(linkList(before));
+    var body = el('div', { class: 'ready-body' });
+    var start = el('button', { type: 'button', class: 'btn btn-primary', text: 'Check I’m ready: ' + READY_COUNT + ' quick questions' });
+    start.addEventListener('click', function () { run(); });
+    body.appendChild(start);
+    panel.appendChild(body);
+
+    // Take the fluency band from the first sections listed, sharing the questions out in turn.
+    function run() {
+      body.innerHTML = '';
+      body.appendChild(el('p', { class: 'muted', text: 'Loading questions…' }));
+      var use = before.slice(0, READY_COUNT);
+      use.reduce(function (p, x) {
+        return p.then(function (acc) {
+          return loadBands(x).then(function (b) { acc.push({ x: x, band: b[0] }); return acc; }, function () { return acc; });
+        });
+      }, Promise.resolve([])).then(function (srcs) {
+        srcs = srcs.filter(function (s) { return s.band && s.band.gens && s.band.gens.length; });
+        if (!srcs.length) { body.innerHTML = ''; body.appendChild(el('p', { text: 'The questions could not be loaded. Use the links above to look back instead.' })); return; }
+        var qs = [], seen = {};
+        for (var i = 0; qs.length < READY_COUNT && i < READY_COUNT * 8; i++) {
+          var s = srcs[qs.length % srcs.length];
+          var gen = s.band.gens[Math.floor(Math.random() * s.band.gens.length)];
+          var q = gen(tier, window.makeRnd(1 + Math.floor(Math.random() * 999999)));
+          if (seen[q.text]) continue;
+          seen[q.text] = true; qs.push({ q: q, x: s.x });
+        }
+        ask(qs, 0, []);
+      });
+    }
+
+    function ask(qs, i, missed) {
+      body.innerHTML = '';
+      if (i >= qs.length) return summary(qs, missed);
+      var item = qs[i], q = item.q, done = false;
+      var card = el('div', { class: 'ready-card' });
+      card.appendChild(el('p', { class: 'ready-count', text: 'Question ' + (i + 1) + ' of ' + qs.length + ' · from ' + chapterNo(item.x.ch, tier) + '.' + sectionNo(item.x.ch, item.x.sec, tier) + ' ' + item.x.sec.title }));
+      card.appendChild(el('div', { class: 'qtext', html: q.text }));
+      var feedback = el('div', { class: 'feedback', 'aria-live': 'polite' });
+      var next = el('button', { type: 'button', class: 'btn btn-primary', text: i + 1 < qs.length ? 'Next question' : 'See how I did', hidden: '' });
+      next.addEventListener('click', function () { ask(qs, i + 1, missed); });
+
+      function finish(right) {
+        if (done) return; done = true;
+        if (!right) missed.push(item);
+        Array.prototype.forEach.call(card.querySelectorAll('button.choice, input, .check'), function (b) { b.disabled = true; });
+        var kp = card.querySelector('.keypad'); if (kp) kp.hidden = true;
+        feedback.className = 'feedback ' + (right ? 'good' : 'bad');
+        feedback.innerHTML = right ? 'Correct.' : '<strong>Not quite.</strong> The answer is ' +
+          (q.kind === 'choice' ? q.choices[q.answer] : window.QSchema.answerHtml(q)) + '.';
+        if (!right) {
+          var steps = el('details', { class: 'ready-method' }, [el('summary', { text: 'Show the method' })]);
+          var ol = el('ol', { class: 'steps' });
+          q.steps.forEach(function (st) { ol.appendChild(el('li', { html: st })); });
+          steps.appendChild(ol); feedback.appendChild(steps);
+        }
+        next.hidden = false; next.focus();
+      }
+
+      if (q.kind === 'choice') {
+        var group = el('div', { class: 'choices' });
+        q.choices.forEach(function (c, k) {
+          var btn = el('button', { type: 'button', class: 'choice', html: c, onclick: function () {
+            btn.classList.add(k === q.answer ? 'right' : 'wrong'); finish(k === q.answer);
+          } });
+          group.appendChild(btn);
+        });
+        card.appendChild(group);
+      } else {
+        var input = el('input', { type: 'text', inputmode: 'none', autocomplete: 'off', 'aria-label': 'Your answer', class: 'ans' });
+        var form = el('form', { class: 'answer' }, [
+          el('label', { class: 'ans-wrap' }, [
+            q.prefix ? el('span', { class: 'unit', text: q.prefix }) : null, input,
+            q.unit ? el('span', { class: 'unit', text: q.unit }) : null
+          ]),
+          el('button', { type: 'submit', class: 'btn btn-primary check', text: 'Check' })
+        ]);
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (done) return;
+          var j = judge(q, input.value);
+          // An answer that cannot be read, or the right value in the wrong form, gets another go.
+          if (j.result === 'format' || j.result === 'nearly') { feedback.className = 'feedback bad'; feedback.textContent = j.msg; return; }
+          finish(j.result === 'right');
+        });
+        card.appendChild(form);
+        card.appendChild(keypad(input, form, q.kind === 'fraction'));
+      }
+      card.appendChild(feedback);
+      card.appendChild(el('div', { class: 'qactions' }, [next]));
+      body.appendChild(card);
+    }
+
+    function summary(qs, missed) {
+      var right = qs.length - missed.length;
+      var box = el('div', { class: 'ready-summary' });
+      if (!missed.length) {
+        box.appendChild(el('p', { class: 'feedback good', text: right + ' out of ' + qs.length + '. You’re ready: carry on to the hook below.' }));
+      } else {
+        box.appendChild(el('p', { class: 'feedback bad', text: right + ' out of ' + qs.length + '. Have a quick look back at ' + (missed.length === 1 ? 'this section' : 'these sections') + ' first, or carry on and use the worked examples.' }));
+        var refs = [];
+        missed.forEach(function (m) { if (refs.indexOf(m.x) === -1) refs.push(m.x); });
+        box.appendChild(linkList(refs));
+      }
+      var again = el('button', { type: 'button', class: 'btn btn-quiet', text: 'Try three more' });
+      again.addEventListener('click', function () { run(); });
+      box.appendChild(again);
+      body.appendChild(box);
+    }
+    return panel;
+  }
+
   /* ---------- section page ---------- */
   function section(opts) {
     var ch = chapterByN(opts.chapter);
@@ -559,6 +730,12 @@
       };
       document.head.appendChild(extra);
     }
+
+    // Builds on / Used in links and the Ready? check, from data/prereqs.js (loaded here so section pages need no change).
+    var links = document.createElement('script');
+    links.src = ROOT + 'data/prereqs.js';
+    links.onload = function () { if (window.PREREQS) sectionLinks(ch, sec, window.PREREQS); };
+    document.head.appendChild(links);
 
     // previous / next built section in this chapter
     var navEl = document.querySelector('[data-secnav]');

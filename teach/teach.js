@@ -11,9 +11,8 @@
   var BAND_IDS = ['fluency', 'reasoning', 'solving'];
   var BAND_NAMES = { fluency: 'Fluency', reasoning: 'Reasoning', solving: 'Problem solving' };
   var COUNTS = [4, 6, 8, 10, 12, 16, 20];
-  // Sections whose questions.js needs another file from the same folder loaded first.
-  // test/check-links.js fails if a section page loads a helper that is not listed here.
-  var HELPERS = { '1.2': ['bidmas.js'] };
+  // Extra files some questions.js need first: listed once, in data/curriculum.js.
+  var HELPERS = (node ? require('../data/curriculum.js') : g.CURRICULUM).helpers;
 
   /* secs: [{ ch, sec, bands }]   opts: { tier, n, bands: [ids], calc: 'any' | 'no' | 'yes', set }
      Sections take turns; bands run from the first chosen to the last across the

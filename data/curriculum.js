@@ -108,6 +108,10 @@
     return ch;
   });
 
-  g.CURRICULUM = { strands: STRANDS, chapters: chapters };
+  // Sections whose questions.js needs another file from the same folder loaded first.
+  // Used by the teacher tools and the Ready? check; test/check-links.js checks this list.
+  var HELPERS = { '1.2': ['bidmas.js'] };
+
+  g.CURRICULUM = { strands: STRANDS, chapters: chapters, helpers: HELPERS };
   if (typeof module !== 'undefined') module.exports = g.CURRICULUM;
 })(typeof window !== 'undefined' ? window : globalThis);

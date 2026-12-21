@@ -4,6 +4,7 @@ Free, interactive OCR GCSE Mathematics (J560) site for both tiers. Chapter and s
 
 ## Section page template
 
+0. **Ready?** (added by the engine from `data/prereqs.js`): links to the sections this one builds on, and three quick questions from them.
 1. **Hook**: one short question that makes the idea worth having.
 2. **See it**: an interactive visual the student can move before any rule is stated.
 3. **Key idea**: the rule in a few sentences, with vocabulary and the common mistake.
@@ -26,6 +27,7 @@ Free, interactive OCR GCSE Mathematics (J560) site for both tiers. Chapter and s
 - Higher-only parts use the `h-only` class
 - Works on a phone (no sideways scroll) and with a keyboard
 - The section is added to `BUILT` in `data/curriculum.js`
+- Its prerequisites are listed in `data/prereqs.js`
 
 ## Chapters and sections
 
